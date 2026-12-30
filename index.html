@@ -3,472 +3,268 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Naeem MCQs - Islamic Studies</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naeem MCQs | Competitive Exam Preparation</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f1f5f9;color:#172033;font-family:Arial,sans-serif}
-header{background:#102b50;color:white;text-align:center;padding:22px 10px}
-header h1{margin:0;font-size:28px}
-header p{margin:8px 0 0;color:#dbeafe}
-.container{max-width:850px;margin:22px auto;padding:12px}
-.panel{background:white;border-radius:12px;padding:20px;box-shadow:0 3px 12px #0001}
-.info{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap;margin:15px 0}
-.info div{background:#eaf1fa;padding:12px;border-radius:8px;text-align:center;flex:1;min-width:90px}
-.info strong{display:block;font-size:21px;color:#174a7e}
-select{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:7px;font-size:16px;background:white}
-button{background:#174a7e;color:white;border:0;border-radius:7px;padding:13px 20px;font-size:16px;font-weight:bold;cursor:pointer}
-button:hover{opacity:.9}
-.start{text-align:center;padding:25px 15px}
-.start h2{color:#174a7e}
-#testArea,#resultArea{display:none}
-#timer{color:#16804a}
-#timer.danger{color:#dc2626}
-#progress{height:8px;background:#e5e7eb;border-radius:10px;overflow:hidden;margin-bottom:18px}
-#progressBar{height:100%;width:0;background:#16804a;transition:width .2s}
-.question{padding:16px 0;border-bottom:1px solid #e5e7eb}
-.question h3{font-size:16px;line-height:1.6}
-.topic{font-size:12px;color:#64748b;font-weight:bold;text-transform:uppercase}
-.option{display:block;background:#f5f7fa;border:1px solid #e4e9f0;margin:9px 0;padding:12px;border-radius:7px;cursor:pointer;line-height:1.5}
-.option:hover{background:#e9f1fc}
-.option:has(input:checked){background:#e4efff;border-color:#467bb6}
-.option input{margin-right:9px}
-.submit{background:#14804a}
-.review{padding:14px 0;border-bottom:1px solid #ddd;line-height:1.7}
-.correct{color:#16804a;font-weight:bold}
-.wrong{color:#dc2626;font-weight:bold}
-.explain{background:#f1f5f9;padding:11px;border-radius:7px;margin-top:7px}
-footer{text-align:center;padding:22px;color:#64748b}
-@media(max-width:550px){.panel{padding:14px}.container{padding:9px}}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fa;color:#172033}
+header{background:#102c54;color:white;padding:22px 15px;text-align:center}
+header h1{margin:0;font-size:29px}
+header p{margin:8px 0 0;color:#dce8f7}
+nav{background:#173d6d;display:flex;justify-content:center;flex-wrap:wrap}
+nav button{background:none;border:0;color:white;padding:14px 17px;font-size:15px;cursor:pointer}
+nav button:hover{background:#28568c}
+.container{max-width:1000px;margin:auto;padding:20px}
+.section{display:none}
+.section.active{display:block}
+.hero{background:#173d6d;color:white;padding:35px 20px;text-align:center;border-radius:12px;margin-bottom:22px}
+.hero h2{font-size:27px;margin:0 0 10px}
+.hero p{line-height:1.6}
+.btn{background:#087b50;color:white;border:0;padding:12px 20px;border-radius:7px;cursor:pointer;font-size:15px}
+.btn:hover{background:#05613e}
+.subject-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.subject{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 8px #0001}
+.subject h3{margin-top:0}
+.subject p{color:#64748b;font-size:14px}
+.subject button{width:100%}
+.coming{background:#e5e7eb;color:#596273;cursor:not-allowed}
+.card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 8px #0001;margin-bottom:18px}
+#timer{font-size:23px;font-weight:bold;color:#087b50;text-align:right}
+#timer.danger{color:red}
+.option{display:block;background:#f1f5f9;padding:12px;margin:9px 0;border-radius:7px;cursor:pointer}
+.option:hover{background:#e1ebf7}
+.option input{margin-right:8px}
+.question{padding:15px 0;border-bottom:1px solid #e5e7eb}
+.question h3{font-size:16px;line-height:1.5}
+#result{display:none}
+footer{text-align:center;background:#102c54;color:white;padding:20px;margin-top:30px}
+.small{color:#64748b;font-size:13px}
 </style>
 </head>
 <body>
 
 <header>
 <h1>NAEEM MCQs</h1>
-<p>Islamic Studies | Advanced Competitive Examination Preparation</p>
-<p>BPSC | FPSC | SPSC | CSS | PMS</p>
+<p>Competitive Exam Preparation Platform</p>
 </header>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('subjects')">Subjects</button>
+<button onclick="showSection('mock')">Mock Tests</button>
+<button onclick="showSection('about')">About Us</button>
+</nav>
 
 <div class="container">
 
-<div class="panel start" id="startArea">
-<h2>Islamic Studies Mock Test</h2>
-<p>Test your conceptual and analytical knowledge.</p>
-
-<div class="info">
-<div><strong>100</strong>Question Bank</div>
-<div><strong>20</strong>Questions/Test</div>
-<div><strong>05:00</strong>Minutes</div>
+<section id="home" class="section active">
+<div class="hero">
+<h2>Welcome to Naeem MCQs</h2>
+<p>Prepare for BPSC, FPSC, SPSC, CSS, PMS and other competitive examinations through conceptual and challenging multiple-choice questions.</p>
+<button class="btn" onclick="showSection('subjects')">Explore Subjects</button>
 </div>
-
-<label for="topicSelect"><b>Select Topic</b></label>
-<select id="topicSelect" style="margin:10px 0 18px">
-<option value="ALL">All Topics - Mixed Test</option>
-</select>
-
-<p class="small" id="bankInfo">100 advanced questions available.</p>
-
-<ul style="text-align:left;line-height:1.9">
-<li>20 randomly selected questions per test.</li>
-<li>Five minutes total time.</li>
-<li>One mark for each correct answer.</li>
-<li>No negative marking.</li>
-<li>Automatic submission when time expires.</li>
-<li>Correct answers and explanations after submission.</li>
-</ul>
-
-<button onclick="startTest()">START TEST</button>
+<div class="card">
+<h2>Our Mission</h2>
+<p>To provide quality, conceptual and exam-oriented MCQs to students preparing for competitive examinations.</p>
 </div>
+</section>
 
-<div class="panel" id="testArea">
-<div class="info">
-<div><strong id="attempted">0/20</strong>Attempted</div>
-<div><strong id="timer">05:00</strong>Remaining</div>
-<div><strong id="testTopic">Mixed</strong>Test Type</div>
+<section id="subjects" class="section">
+<h2>Our Subjects</h2>
+<div class="subject-grid" id="subjectGrid"></div>
+</section>
+
+<section id="mock" class="section">
+<h2>Mock Tests</h2>
+<div class="card">
+<h3>Islamic Studies – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest()">Start Mock Test</button>
 </div>
-<div id="progress"><div id="progressBar"></div></div>
+</section>
+
+<section id="about" class="section">
+<div class="card">
+<h2>About Naeem MCQs</h2>
+<p>Naeem MCQs is an educational platform designed to help candidates prepare for competitive examinations through high-quality conceptual MCQs.</p>
+<p>Our target examinations include BPSC, FPSC, SPSC, CSS, PMS and other recruitment tests.</p>
+<p>New subjects and question banks will be added progressively.</p>
+</div>
+</section>
+
+<section id="test" class="section">
+<div class="card">
+<div id="timer">05:00</div>
+<h2>Islamic Studies Test</h2>
+<p class="small">20 questions – 5 minutes</p>
 <div id="questions"></div>
-<div style="text-align:center;margin-top:22px">
-<button class="submit" onclick="submitTest()">SUBMIT TEST</button>
+<button class="btn" onclick="submitTest()">Submit Test</button>
 </div>
-</div>
-
-<div class="panel" id="resultArea">
-<h2 style="text-align:center">Your Test Result</h2>
-<h1 id="score" style="text-align:center;color:#174a7e"></h1>
-<p id="percentage" style="text-align:center"></p>
-<p id="summary" style="text-align:center;line-height:1.8"></p>
-<hr>
-<h3>Answer Review and Explanations</h3>
-<div id="review"></div>
-<div style="text-align:center;margin-top:22px">
-<button onclick="startTest()">ATTEMPT ANOTHER TEST</button>
-</div>
-</div>
+<div class="card" id="result"></div>
+</section>
 
 </div>
 
-<footer>NAEEM MCQs | Knowledge • Understanding • Excellence</footer>
+<footer>
+<p>© 2026 Naeem MCQs | All Rights Reserved</p>
+<p>Learn • Practice • Succeed</p>
+</footer>
 
 <script>
-
-// Each question: topic, question, four options, correct option index, explanation.
-const bank = [
- 
-// 1-15: QURANIC STUDIES
-
-["Quranic Studies","The Quran describes itself as Al-Furqan. What is the principal implication of this title?","It is exclusively a historical record","It provides a criterion for distinguishing truth from falsehood","It replaces all human reasoning","It is limited to ritual instructions",1,"Al-Furqan means the criterion by which truth and falsehood are distinguished."],
-["Quranic Studies","What is the strongest explanation for the gradual revelation of the Quran over approximately 23 years?","To preserve different authorship styles","To respond to circumstances, strengthen the Prophet and facilitate implementation","To postpone the establishment of worship","To restrict its circulation to Madinah",1,"Gradual revelation strengthened the Prophet, addressed emerging situations and facilitated understanding and practice."],
-["Quranic Studies","Which Surah does not begin with Bismillah al-Rahman al-Rahim?","Al-Anfal","At-Tawbah","Al-Ma'idah","Al-Hujurat",1,"Surah At-Tawbah is the only Surah without Bismillah at its beginning."],
-["Quranic Studies","Which Surah contains a second Bismillah within its verses, in addition to its opening?","Al-Naml","Al-Baqarah","Yusuf","Al-Kahf",0,"Surah Al-Naml contains Bismillah in verse 30, in the letter of Prophet Sulayman."],
-["Quranic Studies","The longest verse of the Quran primarily deals with which subject?","Inheritance","Documentation of deferred debts and financial transactions","Rules of pilgrimage","Distribution of war booty",1,"Al-Baqarah 2:282 is the longest verse and gives guidance on documenting deferred debts."],
-["Quranic Studies","Ayat al-Kursi is located in which Surah and verse?","Al-Imran, 26","Al-Baqarah, 255","Al-Nisa, 11","Al-Ma'idah, 3",1,"Ayat al-Kursi is Surah Al-Baqarah, verse 255."],
-["Quranic Studies","Which Quranic principle most directly prohibits discrimination in justice because of personal hostility?","Justice must be maintained even towards those one dislikes","Justice is conditional upon friendship","Tribal loyalty overrides justice","Economic status determines legal rights",0,"Al-Ma'idah 5:8 instructs believers not to let hatred lead them away from justice."],
-["Quranic Studies","The instruction 'La ikraha fid-din' establishes which principle?","Compulsory religious conversion","No compulsion in religion","A prohibition on religious discussion","The abolition of religious education",1,"Al-Baqarah 2:256 states that there is no compulsion in religion."],
-["Quranic Studies","Which Surah contains the instruction to verify information brought by an unreliable person?","Al-Hujurat","Al-Kawthar","Al-Fil","Al-Qadr",0,"Al-Hujurat 49:6 directs believers to verify reports before acting upon them."],
-["Quranic Studies","What is the principal purpose of Tadabbur al-Quran?","Memorising page numbers only","Deep reflection upon Quranic meanings and guidance","Studying calligraphy exclusively","Replacing translation with poetry",1,"Tadabbur means thoughtful reflection upon the meanings and implications of the Quran."],
-["Quranic Studies","Which Surah contains the account of the People of the Cave?","Al-Kahf","Al-Anbiya","Al-Qasas","Al-Fajr",0,"Surah Al-Kahf narrates the story of the young believers who sought refuge in a cave."],
-["Quranic Studies","What is the central theological message of Surah Al-Ikhlas?","The history of pilgrimage","Absolute divine oneness and uniqueness","The rules of inheritance","The chronology of revelation",1,"Surah Al-Ikhlas establishes Tawhid and rejects any concept of divine equivalence or offspring."],
-["Quranic Studies","Which classification is commonly used to distinguish Makki revelation from Madani revelation?","Length of verses","Revelation before or after Hijrah","Place where the Prophet was born","Number of chapters in a section",1,"The widely accepted classification identifies Makki revelation as before Hijrah and Madani revelation as after Hijrah."],
-["Quranic Studies","Which Surah is named after consultation, a principle relevant to collective decision-making?","Al-Shura","Al-Mujadilah","Al-Mumtahanah","Al-Hashr",0,"Surah Al-Shura refers to consultation, including the principle mentioned in verse 38."],
-["Quranic Studies","Which Quranic principle establishes that individuals are accountable for their own deeds?","No bearer of burdens bears the burden of another","Family status determines accountability","Wealth transfers moral responsibility","Social rank determines forgiveness",0,"The Quran repeatedly establishes individual moral accountability, including in Al-An'am 6:164."],
-
-// 16-25: HADITH
-
-["Hadith Studies","In Hadith terminology, what does Isnad refer to?","The actual wording of a report","The chain of narrators","The legal ruling derived from a report","The chapter title",1,"Isnad is the chain of transmitters through whom a hadith is reported."],
-["Hadith Studies","What is the Matn of a hadith?","The chain of narrators","The actual text or content of the report","The narrator's birthplace","The date of compilation",1,"Matn refers to the wording or content of a hadith."],
-["Hadith Studies","Which combination is essential to the classification of a hadith as Sahih?","A famous narrator and a short text","Connected chain, reliable and accurate narrators, and freedom from serious defects and irregularity","A report appearing in every collection","A report concerning only worship",1,"A Sahih hadith must meet conditions relating to continuity, narrator integrity, precision and absence of serious defects."],
-["Hadith Studies","What distinguishes Hadith Qudsi from the Quran?","Hadith Qudsi is recited as Quran in Salah","It conveys a message attributed to Allah but does not have the Quran's distinctive status and recitation","It is always transmitted without a chain","It has no religious significance",1,"Hadith Qudsi is a divine message conveyed through the Prophet, but it is not Quran."],
-["Hadith Studies","What is the defining feature of a Mutawatir report?","It is transmitted by one narrator only","It is transmitted by numerous independent narrators at relevant levels, making collusion on falsehood ordinarily inconceivable","Its chain contains an unknown narrator","It is necessarily about a battle",1,"Mutawatir transmission involves such numerous narrators that deliberate agreement on fabrication is ordinarily inconceivable."],
-["Hadith Studies","A Mursal hadith, in its common technical definition, is one in which:","A Companion reports directly from another Companion","A Successor attributes a report directly to the Prophet without naming the Companion","The Prophet reports a statement from a ruler","The chain has no narrators",1,"A Tabi'i reports directly from the Prophet without mentioning the Companion in the chain."],
-["Hadith Studies","Which scholar compiled Al-Muwatta?","Imam Muslim","Imam Malik ibn Anas","Imam Abu Hanifah","Imam Ahmad ibn Hanbal",1,"Imam Malik compiled Al-Muwatta, an early influential work of hadith and jurisprudence."],
-["Hadith Studies","Which Companion is especially renowned for transmitting a large number of hadith?","Abu Hurairah","Khalid ibn al-Walid","Abu Sufyan","Abu Lahab",0,"Abu Hurairah is among the most prolific transmitters of hadith."],
-["Hadith Studies","The famous hadith 'Actions are judged by intentions' principally establishes the importance of:","Public reputation","Intention in determining the moral and religious value of actions","Wealth in worship","Social approval",1,"The hadith 'Innamal a'malu bin-niyyat' establishes the central role of intention."],
-["Hadith Studies","What is the principal purpose of Asma al-Rijal?","Study of Quranic calligraphy","Biographical and critical evaluation of hadith narrators","Study of inheritance mathematics","Classification of Arabic poetry",1,"Asma al-Rijal examines narrators' biographies, reliability and transmission characteristics."],
-
-// 26-40: LIFE OF THE HOLY PROPHET
-
-["Life of Holy Prophet","The first revelation came to Prophet Muhammad ﷺ in which place?","Cave Thawr","Cave Hira","Mount Uhud","Masjid al-Aqsa",1,"The first revelation came in Cave Hira near Makkah."],
-["Life of Holy Prophet","Who was the first person to accept the Prophet's message?","Abu Bakr","Khadijah bint Khuwaylid","Ali ibn Abi Talib","Umar ibn al-Khattab",1,"Khadijah was the first person to accept the Prophet's message and supported him from the beginning."],
-["Life of Holy Prophet","The migration to Abyssinia primarily demonstrates which early Islamic strategy?","Military expansion","Seeking protection under a just ruler when religious freedom was threatened","Establishing the Hijri calendar","Preparing to conquer Syria",1,"Muslims migrated to Abyssinia to escape persecution and seek protection under the just Negus."],
-["Life of Holy Prophet","Which two major deaths are associated with Aam al-Huzn, the Year of Sorrow?","Hamzah and Abu Talib","Khadijah and Abu Talib","Abu Bakr and Umar","Aminah and Abdullah",1,"The Year of Sorrow refers to the deaths of Khadijah and Abu Talib."],
-["Life of Holy Prophet","Who accompanied the Prophet ﷺ during the Hijrah and was with him in the Cave of Thawr?","Ali ibn Abi Talib","Abu Bakr","Uthman ibn Affan","Zayd ibn Harithah",1,"Abu Bakr accompanied the Prophet during the migration and was with him in the cave."],
-["Life of Holy Prophet","What was the main political and social significance of the Constitution of Madinah?","It established a hereditary monarchy","It regulated relations and mutual responsibilities among diverse communities","It abolished all tribal identities immediately","It transferred authority to Quraysh",1,"The Charter of Madinah set out principles and arrangements for the diverse community of Madinah."],
-["Life of Holy Prophet","The brotherhood established between the Muhajirun and Ansar primarily aimed to:","Create separate political communities","Build social solidarity and provide practical support to migrants","Replace all commercial activity","End all family relationships",1,"The Mu'akhah established bonds of brotherhood and mutual assistance between migrants and helpers."],
-["Life of Holy Prophet","Which event is most closely associated with the change of Qiblah?","The migration to Abyssinia","The direction of prayer changing from Jerusalem towards the Ka'bah","The Treaty of Hudaybiyyah","The conquest of Makkah",1,"The Qiblah was changed from Bayt al-Maqdis towards the Ka'bah in Makkah."],
-["Life of Holy Prophet","The Treaty of Hudaybiyyah was concluded in which Hijri year?","2 AH","4 AH","6 AH","8 AH",2,"The Treaty of Hudaybiyyah was concluded in 6 AH."],
-["Life of Holy Prophet","Why is the Treaty of Hudaybiyyah often considered a strategic diplomatic success?","It immediately ended every conflict permanently","It created a period of peace that enabled wider peaceful engagement","It abolished all treaties","It transferred Madinah to Quraysh",1,"The treaty created a period of relative peace and allowed the Muslim community to strengthen its position."],
-["Life of Holy Prophet","The conquest of Makkah took place in which year?","5 AH","6 AH","8 AH","10 AH",2,"Makkah was conquered in 8 AH."],
-["Life of Holy Prophet","The Prophet's general amnesty at the conquest of Makkah most clearly demonstrated:","Collective revenge","Mercy, restraint and forgiveness","Forced displacement","Economic isolation",1,"The general amnesty demonstrated forgiveness despite years of persecution."],
-["Life of Holy Prophet","The Farewell Sermon is historically significant because it strongly emphasised:","Tribal superiority","Human dignity, equality, rights and moral responsibility","The abolition of all trade","The superiority of one language",1,"The Farewell Sermon emphasised human equality, sanctity of life and property, and responsibilities."],
-["Life of Holy Prophet","The Prophet's final Hajj took place in which Hijri year?","8 AH","9 AH","10 AH","11 AH",2,"The Prophet performed the Farewell Pilgrimage in 10 AH."],
-["Life of Holy Prophet","Which lesson is most strongly illustrated by the Prophet's conduct after the victory at Makkah?","Victory justifies unlimited punishment","Moral restraint and reconciliation can be stronger than revenge","Political authority removes ethical duties","Forgiveness is incompatible with justice",1,"The Prophet's conduct demonstrated mercy, restraint and reconciliation after victory."],
-
-// 41-52: KHULAFA-E-RASHIDEEN
-
-["Khulafa-e-Rashideen","Who was the first Caliph after the death of Prophet Muhammad ﷺ?","Umar ibn al-Khattab","Abu Bakr al-Siddiq","Uthman ibn Affan","Ali ibn Abi Talib",1,"Abu Bakr became the first Rightly Guided Caliph in 11 AH."],
-["Khulafa-e-Rashideen","The Ridda Wars under Abu Bakr primarily aimed to:","Conquer the Byzantine capital","Restore the unity of the Muslim community and address rebellion and refusal of Zakat","Establish the Abbasid dynasty","Transfer the capital to Damascus",1,"The Ridda campaigns addressed apostasy, rebellion and refusal to recognise the central authority and Zakat obligations."],
-["Khulafa-e-Rashideen","Who played a central role in proposing the first official compilation of the Quran after the Battle of Yamamah?","Ali ibn Abi Talib","Umar ibn al-Khattab","Khalid ibn al-Walid","Abu Ubaidah",1,"Umar suggested compilation after concern arose over the loss of Quran memorizers; Abu Bakr commissioned Zayd ibn Thabit."],
-["Khulafa-e-Rashideen","Who was appointed to lead the collection of Quranic material during Abu Bakr's caliphate?","Zayd ibn Thabit","Abdullah ibn Masud","Muawiyah ibn Abi Sufyan","Amr ibn al-As",0,"Abu Bakr entrusted Zayd ibn Thabit with the collection of the Quran."],
-["Khulafa-e-Rashideen","Which administrative development is particularly associated with Umar ibn al-Khattab?","Establishment of the Ottoman Empire","Organisation of the Diwan and formalisation of the Hijri calendar","Construction of the Taj Mahal","Compilation of Sahih al-Bukhari",1,"Umar developed administrative institutions, including the Diwan, and formalised the Hijri calendar."],
-["Khulafa-e-Rashideen","The Battle of Yarmouk was a major turning point in the Muslim struggle against which empire?","Sassanian Persian Empire","Byzantine Empire","Mongol Empire","Roman Republic",1,"Yarmouk was a decisive battle against the Byzantine forces in the Levant."],
-["Khulafa-e-Rashideen","Which Caliph is associated with the standardisation and distribution of official copies of the Quran?","Abu Bakr","Umar","Uthman","Ali",2,"Uthman ordered standardised copies of the Quran to be prepared and distributed to major centres."],
-["Khulafa-e-Rashideen","Why was the standardisation of the Quranic codex under Uthman historically important?","It introduced new Quranic chapters","It helped prevent disputes arising from differences in recitation and written copies","It replaced Arabic with Persian","It ended the practice of memorisation",1,"The standardised codices helped maintain textual unity as Islam spread across regions."],
-["Khulafa-e-Rashideen","Which Caliph moved the administrative centre of the caliphate to Kufa?","Abu Bakr","Umar","Uthman","Ali",3,"Ali made Kufa his principal political centre during his caliphate."],
-["Khulafa-e-Rashideen","The Battle of Siffin occurred during the caliphate of:","Abu Bakr","Umar","Uthman","Ali",3,"The Battle of Siffin took place during Ali's caliphate in the first Islamic civil conflict."],
-["Khulafa-e-Rashideen","The arbitration following Siffin is historically associated with which wider consequence?","Immediate permanent unity","Deepening political divisions within the Muslim community","The start of the Umayyad dynasty under Muawiyah immediately","The conquest of Constantinople",1,"The arbitration intensified divisions and contributed to the emergence of the Kharijite movement."],
-["Khulafa-e-Rashideen","Which sequence correctly lists the four Rightly Guided Caliphs?","Abu Bakr, Umar, Uthman, Ali","Umar, Abu Bakr, Ali, Uthman","Uthman, Ali, Abu Bakr, Umar","Ali, Uthman, Umar, Abu Bakr",0,"The conventional order is Abu Bakr, Umar, Uthman and Ali."],
-
-// 53-62: GHAZWAT
-
-["Ghazwat","Which battle was the first major armed confrontation between Muslims and Quraysh?","Uhud","Badr","Khandaq","Hunayn",1,"The Battle of Badr took place in 2 AH and was the first major battle between the Muslims and Quraysh."],
-["Ghazwat","What strategic factor contributed significantly to the Muslim setback at Uhud?","The absence of any defensive position","Some archers leaving their assigned position","The use of naval forces","A treaty with the Byzantines",1,"Some archers left their assigned position, allowing a counterattack against the Muslim forces."],
-["Ghazwat","Which battle is also known as the Battle of the Trench?","Badr","Uhud","Khandaq","Tabuk",2,"Khandaq is named after the defensive trench dug around Madinah."],
-["Ghazwat","Who suggested digging a trench as a defensive strategy during the Battle of Khandaq?","Khalid ibn al-Walid","Salman al-Farsi","Abu Hurairah","Bilal ibn Rabah",1,"Salman al-Farsi suggested the trench strategy, drawing on a defensive method familiar to him."],
-["Ghazwat","Which expedition is generally regarded as the last major military expedition led by Prophet Muhammad ﷺ?","Hunayn","Tabuk","Badr","Khaybar",1,"The expedition to Tabuk in 9 AH was the last major expedition led by the Prophet."],
-["Ghazwat","The Battle of Hunayn took place after which major event?","The first revelation","The conquest of Makkah","The migration to Abyssinia","The Treaty of Madinah",1,"Hunayn occurred in 8 AH, after the conquest of Makkah."],
-["Ghazwat","Which battle is associated with the destruction of the military power of Banu Qurayzah following the Battle of the Trench?","Badr","The expedition against Banu Qurayzah","Mu'tah","Tabuk",1,"The events involving Banu Qurayzah followed the Battle of the Trench and are discussed in Seerah accounts."],
-["Ghazwat","The Battle of Mu'tah is historically significant because it was fought against forces connected with which power?","The Byzantine Empire and its allied forces","The Mongol Empire","The Ottoman Empire","The Mughal Empire",0,"Mu'tah in 8 AH involved Muslim forces against Byzantine-associated forces and their Arab allies."],
-["Ghazwat","Which Companion assumed command after the martyrdom of the appointed commanders at Mu'tah?","Abu Bakr","Khalid ibn al-Walid","Abdullah ibn Umar","Abu Hurairah",1,"Khalid ibn al-Walid took command and organised the withdrawal of the Muslim army."],
-["Ghazwat","Which battle is most directly associated with the strategic importance of controlling access to water wells?","Badr","Tabuk","Hunayn","Mu'tah",0,"The Battle of Badr involved strategic positioning around the wells in the area."],
-
-// 63-70: ARKAN-E-ISLAM
-
-["Arkan-e-Islam","Which of the following is NOT one of the five pillars of Islam?","Shahadah","Salah","Jihad","Zakat",2,"The five pillars are Shahadah, Salah, Zakat, Sawm and Hajj. Jihad is an important concept but is not listed as one of the five pillars."],
-["Arkan-e-Islam","The declaration of Shahadah primarily combines which two fundamental beliefs?","Prophethood and pilgrimage","Oneness of Allah and the prophethood of Muhammad ﷺ","Charity and fasting","Prayer and inheritance",1,"Shahadah affirms that none is worthy of worship except Allah and Muhammad is His Messenger."],
-["Arkan-e-Islam","The spiritual objective of Salah is most closely connected with:","Social prestige","Remembrance of Allah and moral discipline","Commercial success","Political authority",1,"Salah establishes remembrance of Allah and is intended to restrain indecency and wrongdoing."],
-["Arkan-e-Islam","What is the commonly prescribed Zakat rate on qualifying cash and trade wealth held for a lunar year?","1%","2.5%","5%","10%",1,"The commonly prescribed rate on qualifying cash and trade wealth is 2.5%, subject to conditions."],
-["Arkan-e-Islam","The Quran links fasting in Ramadan most directly with the development of:","Taqwa","Political influence","Wealth accumulation","Tribal identity",0,"Al-Baqarah 2:183 identifies attaining Taqwa as the objective of fasting."],
-["Arkan-e-Islam","Which Hajj rite is regarded as indispensable to the validity of Hajj?","Buying a souvenir","Wuquf at Arafat","Visiting Madinah","Giving a voluntary gift",1,"Wuquf at Arafat is a fundamental pillar of Hajj; the Prophet stated that Hajj is Arafat."],
-["Arkan-e-Islam","Which condition is central to the obligation of Hajj?","Owning a business","Having the prescribed ability and means to undertake the journey","Being a resident of Makkah","Having memorised the entire Quran",1,"Hajj is obligatory once in a lifetime for Muslims who meet the conditions of ability."],
-["Arkan-e-Islam","Which statement best distinguishes Zakat from voluntary Sadaqah?","Zakat has prescribed legal conditions and eligible recipients, while voluntary Sadaqah is broader","Sadaqah is always obligatory","Zakat can only be given to relatives","There is no distinction",0,"Zakat is an obligatory form of worship with defined rules, while voluntary Sadaqah is broader in scope."],
-
-// 71-78: AQAID-E-ISLAM
-
-["Aqaid-e-Islam","Which concept is the foundation of Islamic belief and affirms the absolute oneness of Allah?","Tawhid","Shirk","Nifaq","Riya",0,"Tawhid is the belief in the absolute oneness and uniqueness of Allah."],
-["Aqaid-e-Islam","What is the theological meaning of Shirk?","Sincere repentance","Associating partners with Allah in His divinity or worship","Giving voluntary charity","Seeking knowledge",1,"Shirk means associating partners with Allah and contradicts the principle of Tawhid."],
-["Aqaid-e-Islam","Which set correctly identifies the six articles of faith commonly taught in Islam?","Allah, angels, revealed books, messengers, Last Day and divine decree","Prayer, fasting, charity, Hajj, trade and inheritance","Allah, prophets, kings, scholars, wealth and power","Quran, Hadith, Fiqh, history, language and geography",0,"The six articles of Iman include belief in Allah, angels, books, messengers, the Last Day and divine decree."],
-["Aqaid-e-Islam","Belief in Risalah fundamentally means belief in:","The authority of rulers","Divinely appointed messengers who convey guidance","The infallibility of every scholar","The necessity of wealth",1,"Risalah is belief in the messengers sent by Allah to convey divine guidance."],
-["Aqaid-e-Islam","What is the Islamic understanding of Akhirah?","The temporary worldly life","The life after death and final accountability","A historical period in Madinah","A form of voluntary charity",1,"Akhirah refers to the Hereafter, including resurrection, judgement and accountability."],
-["Aqaid-e-Islam","Belief in Qadar requires understanding that:","Human beings have no responsibility for their choices","Allah's knowledge and decree encompass all things while human beings remain morally accountable","Every action is determined by social class","Good and evil have no moral meaning",1,"Islamic belief in divine decree is understood alongside human responsibility and accountability."],
-["Aqaid-e-Islam","Which angel is traditionally associated with conveying revelation to the prophets?","Mikail","Jibril","Israfil","Malik",1,"Jibril is the angel associated with conveying revelation to the prophets."],
-["Aqaid-e-Islam","What is the significance of belief in the Day of Judgement for ethical conduct?","It removes personal responsibility","It reinforces accountability for actions and intentions","It makes justice unnecessary","It limits morality to public behaviour",1,"Belief in final judgement reinforces personal accountability for actions and intentions."],
-
-// 79-86: ISLAMIC JURISPRUDENCE
-
-["Islamic Jurisprudence","What does Ijma mean in Islamic jurisprudence?","Analogical reasoning","Consensus of qualified Muslim jurists","Voluntary charity","Personal preference without evidence",1,"Ijma refers to scholarly consensus on a legal matter."],
-["Islamic Jurisprudence","Qiyas derives a ruling for a new case primarily through:","A political decree","Analogy based on a shared effective legal cause","A popular vote","A historical biography",1,"Qiyas extends an established ruling to a new case because both share the relevant effective cause."],
-["Islamic Jurisprudence","What is the meaning of Ijtihad?","Blind imitation","Qualified independent scholarly effort to derive a legal ruling","A compulsory pilgrimage","A type of charity",1,"Ijtihad is the exertion of qualified scholarly effort to derive rulings from recognised sources."],
-["Islamic Jurisprudence","Which legal maxim means that certainty is not removed by doubt?","Al-umuru bi maqasidiha","Al-yaqin la yazulu bi al-shakk","Al-mashaqqah tajlib al-taysir","Al-adah muhakkamah",1,"This maxim means an established certainty is not displaced merely by doubt."],
-["Islamic Jurisprudence","Which legal maxim means that hardship may bring facilitation?","Al-mashaqqah tajlib al-taysir","Al-yaqin la yazulu bi al-shakk","Al-adah muhakkamah","Al-kharaj bi al-daman",0,"The maxim recognises facilitation in cases of undue hardship within the limits of Islamic law."],
-["Islamic Jurisprudence","What is the principal distinction between Fard and a recommended Sunnah act?","Fard is obligatory, while a recommended Sunnah is not obligatory","Both are always identical in legal status","Sunnah means prohibited","Fard applies only to financial matters",0,"Fard is obligatory; a recommended Sunnah act is encouraged but not obligatory."],
-["Islamic Jurisprudence","Tayammum is a concession for purification when:","A person simply prefers not to use water","Water is unavailable or its use would cause harm","A person wants to avoid every prayer","A person is travelling in all circumstances",1,"Tayammum is permitted under prescribed circumstances, including lack of water or risk of harm from using it."],
-["Islamic Jurisprudence","Which of the following is an example of a recognised objective of Shariah (Maqasid al-Shariah)?","Preservation of intellect","Maximising luxury consumption","Preservation of tribal superiority","Eliminating all trade",0,"The classical higher objectives include preservation of religion, life, intellect, lineage and property."],
-
-// 87-93: ISLAMIC HISTORY AND CIVILIZATION
-
-["Islamic History and Civilization","Which dynasty established its capital at Damascus and ruled after the Rashidun period?","Abbasids","Umayyads","Ottomans","Fatimids",1,"The Umayyad Caliphate established its principal capital at Damascus."],
-["Islamic History and Civilization","Which dynasty moved the centre of the caliphate to Baghdad?","Umayyads","Abbasids","Ottomans","Ayyubids",1,"The Abbasids established Baghdad as their capital in the eighth century."],
-["Islamic History and Civilization","The House of Wisdom in Baghdad is particularly associated with:","Military recruitment only","Translation, scholarship and intellectual exchange","Agricultural taxation only","Naval warfare",1,"Bayt al-Hikmah became a major centre associated with scholarship and translation in Abbasid Baghdad."],
-["Islamic History and Civilization","Which Muslim scholar is widely associated with foundational work in algebra?","Al-Khwarizmi","Ibn Battuta","Al-Idrisi","Ibn Khaldun",0,"Al-Khwarizmi's work was foundational to the development of algebra."],
-["Islamic History and Civilization","Which scholar is particularly associated with the study of societies, historical change and social organisation?","Ibn Khaldun","Al-Bukhari","Ibn Sina","Al-Kindi",0,"Ibn Khaldun's Muqaddimah developed influential ideas about society, state formation and historical change."],
-["Islamic History and Civilization","The fall of Baghdad to the Mongols occurred in which year?","1099 CE","1258 CE","1453 CE","1492 CE",1,"Baghdad fell to the Mongols in 1258 CE, a major turning point in Islamic history."],
-["Islamic History and Civilization","The Ottoman conquest of Constantinople took place in which year?","1206 CE","1258 CE","1453 CE","1517 CE",2,"Constantinople was conquered by the Ottomans under Sultan Mehmed II in 1453 CE."],
-
-// 94-100: ISLAMIC ECONOMICS AND SOCIAL PRINCIPLES
-
-["Islamic Economics and Social Principles","What is the central economic concern behind the prohibition of Riba?","Preventing every form of profit","Preventing prohibited interest-based gain and unjust financial exploitation","Abolishing private ownership","Preventing international trade",1,"Riba is prohibited, and Islamic economic ethics seek to prevent unjust financial exploitation."],
-["Islamic Economics and Social Principles","What is Mudarabah in Islamic finance?","A guaranteed-interest loan","A partnership in which one party provides capital and another manages the business","A charitable gift","A sale without ownership transfer",1,"In Mudarabah, capital is provided by one party and management by another; profits are shared by agreement."],
-["Islamic Economics and Social Principles","What is the principal ethical concern behind the prohibition of excessive Gharar?","Preventing all commercial risk","Avoiding excessive contractual uncertainty and potential injustice","Abolishing all business partnerships","Restricting trade to one city",1,"Gharar concerns excessive uncertainty or ambiguity in contracts that can lead to disputes or unfairness."],
-["Islamic Economics and Social Principles","Which institution traditionally manages public revenues and expenditure in an Islamic state?","Bayt al-Mal","Madrasa","Dar al-Arqam","Diwan al-Harb exclusively",0,"Bayt al-Mal is the public treasury responsible for managing public funds."],
-["Islamic Economics and Social Principles","Which Quranic principle requires fulfilment of contracts and covenants?","Wafa bil-Uqud","Ghibah","Hasad","Takabbur",0,"The Quran commands believers to fulfil their contracts and covenants."],
-["Islamic Economics and Social Principles","Which principle best explains the Quranic prohibition of hoarding wealth without fulfilling its social obligations?","Wealth has no social responsibility","Wealth must be handled ethically, including fulfilment of Zakat and other obligations","All private property is prohibited","Only rulers may own wealth",1,"Islam recognises private property while imposing duties and prohibiting unjust accumulation and withholding of required obligations."],
-["Islamic Economics and Social Principles","Which Quranic principle most directly supports social solidarity and assistance to vulnerable people?","Cooperation in righteousness and Taqwa","Competition for social status","Tribal superiority","Accumulation without redistribution",0,"The Quran encourages cooperation in righteousness and Taqwa, supporting mutual assistance and social responsibility."]
+const subjects=[
+"Islamic Studies",
+"Pakistan Studies",
+"General Knowledge",
+"General Science",
+"Computer Science",
+"World Geography",
+"World History",
+"Constitution and Law",
+"International Organizations",
+"Economics"
 ];
 
-// END OF QUESTION BANK
+function showSection(id){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
 
-const TOPICS = [...new Set(bank.map(q => q[0]))];
-const TOTAL_QUESTIONS = 20;
-const TEST_SECONDS = 300;
-
-let selectedQuestions = [];
-let timeLeft = TEST_SECONDS;
-let timerInterval = null;
-let submitted = false;
-
-const topicSelect = document.getElementById("topicSelect");
-
-TOPICS.forEach(topic => {
-    const option = document.createElement("option");
-    option.value = topic;
-    option.textContent = topic + " (" + bank.filter(q => q[0] === topic).length + ")";
-    topicSelect.appendChild(option);
+function renderSubjects(){
+const grid=document.getElementById('subjectGrid');
+grid.innerHTML='';
+subjects.forEach((s,i)=>{
+const active=i===0;
+const div=document.createElement('div');
+div.className='subject';
+div.innerHTML=`
+<h3>${s}</h3>
+<p>${active?'Conceptual MCQs and timed practice tests.':'Question bank is being prepared.'}</p>
+<button class="btn ${active?'':'coming'}" ${active?'onclick="startTest()"':'disabled'}>
+${active?'Start Test':'Coming Soon'}
+</button>`;
+grid.appendChild(div);
 });
+}
 
-document.getElementById("bankInfo").textContent =
-    bank.length + " questions across " + TOPICS.length + " topics.";
+const bank=[
+{q:"Which Quranic principle establishes that human honour is based on righteousness rather than lineage?",o:["Wealth","Taqwa","Tribe","Nationality"],a:1,e:"The Quran identifies righteousness (taqwa) as the basis of honour."},
+{q:"The concept of Tawheed primarily rejects which belief?",o:["Prophethood","Life after death","Associating partners with Allah","Divine revelation"],a:2,e:"Tawheed means the absolute oneness of Allah."},
+{q:"Which Surah is commonly known as the heart of the Quran?",o:["Al-Baqarah","Yaseen","Al-Fatiha","Al-Ikhlas"],a:1,e:"Surah Yaseen is traditionally known as the heart of the Quran."},
+{q:"What is the central purpose of revelation according to Islamic belief?",o:["Political authority only","Guidance for humanity","Economic prosperity only","Historical record"],a:1,e:"Revelation provides divine guidance for human life."},
+{q:"Which concept means that the Quran was revealed gradually?",o:["Tadween","Tanzeel","Ijma","Qiyas"],a:1,e:"Tanzeel refers to the sending down of revelation."},
+{q:"Which Surah does not begin with Bismillah?",o:["Al-Naml","Al-Tawbah","Al-Rahman","Al-Mulk"],a:1,e:"Surah Al-Tawbah does not begin with Bismillah."},
+{q:"What is the literal meaning of Hadith?",o:["Opinion","Report or statement","Law","History"],a:1,e:"Hadith means a report, statement or narration."},
+{q:"Which science evaluates the reliability of narrators?",o:["Tafsir","Ilm al-Rijal","Fiqh","Tajweed"],a:1,e:"Ilm al-Rijal studies the narrators of Hadith."},
+{q:"A Hadith narrated by many independent chains at every level is called:",o:["Mursal","Ahad","Mutawatir","Daif"],a:2,e:"Mutawatir narration provides certainty through numerous independent transmitters."},
+{q:"Which is the primary source of Islamic law?",o:["Qiyas","Ijma","Quran","Custom"],a:2,e:"The Quran is the primary source of Islamic law."},
+{q:"The first revelation was received in which cave?",o:["Thawr","Hira","Uhud","Safaa"],a:1,e:"The first revelation came to Prophet Muhammad (PBUH) in Cave Hira."},
+{q:"The first revealed verses belonged to which Surah?",o:["Al-Fatiha","Al-Alaq","Al-Muddaththir","Al-Ikhlas"],a:1,e:"The first five verses of Surah Al-Alaq were revealed first."},
+{q:"The migration from Makkah to Madinah is known as:",o:["Miraj","Hijrah","Bai'at","Fatah"],a:1,e:"Hijrah refers to the migration to Madinah."},
+{q:"The Charter of Madinah is significant mainly because it:",o:["Established a trade monopoly","Organised a plural community under agreed rules","Ended all foreign trade","Introduced hereditary rule"],a:1,e:"It established principles and obligations for the diverse community of Madinah."},
+{q:"Which event is associated with the Treaty of Hudaybiyyah?",o:["Battle of Badr","Peace agreement with Quraysh","Conquest of Makkah","Battle of Uhud"],a:1,e:"Hudaybiyyah was a peace agreement between Muslims and Quraysh."},
+{q:"Who was the first Caliph after Prophet Muhammad (PBUH)?",o:["Umar (RA)","Ali (RA)","Abu Bakr (RA)","Uthman (RA)"],a:2,e:"Abu Bakr (RA) was the first Rightly Guided Caliph."},
+{q:"Which Caliph's period is particularly associated with the formal adoption of the Hijri calendar?",o:["Abu Bakr (RA)","Umar (RA)","Uthman (RA)","Ali (RA)"],a:1,e:"The Hijri calendar was formally introduced during Umar's caliphate."},
+{q:"The standardisation of the Quranic written text is associated with:",o:["Abu Bakr (RA)","Umar (RA)","Uthman (RA)","Ali (RA)"],a:2,e:"Uthman (RA) ordered standardised copies of the Quranic text."},
+{q:"Who was the fourth Rightly Guided Caliph?",o:["Umar (RA)","Ali (RA)","Uthman (RA)","Abu Bakr (RA)"],a:1,e:"Ali (RA) was the fourth Rightly Guided Caliph."},
+{q:"Which battle is known as the first major battle between Muslims and Quraysh?",o:["Uhud","Khandaq","Badr","Hunayn"],a:2,e:"The Battle of Badr was the first major battle."},
+{q:"The Battle of Khandaq is also known as the Battle of:",o:["Trench","Tabuk","Hunayn","Yarmouk"],a:0,e:"Khandaq means trench."},
+{q:"Which battle demonstrated the strategic importance of obeying the command of leadership?",o:["Uhud","Badr","Tabuk","Hunayn"],a:0,e:"The events of Uhud illustrate the consequences of disobeying orders."},
+{q:"The Battle of Mu'tah took place against forces associated with which empire?",o:["Persian","Roman/Byzantine","Mongol","Ottoman"],a:1,e:"Muslim forces fought Byzantine-aligned forces at Mu'tah."},
+{q:"Which is the first pillar of Islam?",o:["Salah","Zakat","Shahadah","Hajj"],a:2,e:"The declaration of faith is the first pillar."},
+{q:"Zakat primarily promotes which social objective?",o:["Concentration of wealth","Redistribution and social support","Elimination of trade","Private monopoly"],a:1,e:"Zakat supports those entitled to assistance and circulates wealth."},
+{q:"Fasting in Ramadan primarily develops:",o:["Social status","Taqwa and self-discipline","Political power","Commercial skill"],a:1,e:"Fasting cultivates God-consciousness and self-restraint."},
+{q:"Hajj is obligatory once in a lifetime for a Muslim who is:",o:["Wealthy only","Physically and financially able","A scholar","Above forty"],a:1,e:"Hajj is obligatory for those who meet the conditions of ability."},
+{q:"Which belief is the foundation of all other Islamic beliefs?",o:["Belief in angels","Belief in Tawheed","Belief in books","Belief in the Hereafter"],a:1,e:"Tawheed is the foundation of Islamic faith."},
+{q:"Belief in Qadar refers to belief in:",o:["Divine decree","Angelic duties","Prophetic miracles","Jurisprudential analogy"],a:0,e:"Qadar refers to divine decree and measure."},
+{q:"The belief in Akhirah emphasises:",o:["Only worldly success","Accountability after death","Rejection of deeds","Absence of judgement"],a:1,e:"Akhirah includes resurrection, judgement and accountability."},
+{q:"Ijma in Islamic jurisprudence means:",o:["Analogy","Consensus of qualified scholars","Personal opinion","Custom"],a:1,e:"Ijma is scholarly consensus on a legal matter."},
+{q:"Qiyas derives a ruling through:",o:["Analogy based on an effective cause","Popular vote","Historical preference","Personal wealth"],a:0,e:"Qiyas applies an established ruling to a new case through a shared effective cause."},
+{q:"Which term refers to permissible actions under Islamic law?",o:["Haram","Makruh","Halal","Batil"],a:2,e:"Halal means permissible."},
+{q:"The main objective of Maqasid al-Shariah is to:",o:["Preserve public welfare and essential human interests","Restrict education","Promote monopoly","Remove social responsibility"],a:0,e:"Maqasid aims to protect religion, life, intellect, lineage and property, among other interests."},
+{q:"The Hijri era begins with which historical event?",o:["Birth of Prophet Muhammad (PBUH)","First revelation","Hijrah","Conquest of Makkah"],a:2,e:"The Islamic calendar era begins with the Hijrah."},
+{q:"The Umayyad dynasty established its capital at:",o:["Baghdad","Damascus","Cairo","Cordoba"],a:1,e:"Damascus was the Umayyad capital."},
+{q:"The Abbasid Caliphate is especially associated with the flourishing of:",o:["The House of Wisdom and scholarship","European feudalism","The Crusader states","The Mongol Empire"],a:0,e:"The Abbasid period saw major developments in science and scholarship."},
+{q:"Bayt al-Hikmah is historically associated with:",o:["Baghdad","Madinah","Makkah","Damascus"],a:0,e:"The House of Wisdom was associated with Abbasid Baghdad."},
+{q:"Riba is prohibited in Islamic economic principles primarily because it:",o:["Encourages charity","Involves prohibited interest-based gain","Promotes fair trade","Supports productive work"],a:1,e:"Islamic teachings prohibit riba and emphasise just economic dealings."},
+{q:"The institution of Waqf traditionally supports:",o:["Public and charitable purposes","Private speculation only","Military conquest only","Tax evasion"],a:0,e:"Waqf dedicates assets for continuing public or charitable benefit."},
+{q:"Which principle is central to Islamic business ethics?",o:["Fraudulent pricing","Honesty and fairness","Hoarding essentials","Exploitation"],a:1,e:"Honesty, fairness and mutual consent are central to ethical trade."}
+];
 
-topicSelect.addEventListener("change", () => {
-    const topic = topicSelect.value;
-    const count = topic === "ALL"
-        ? bank.length
-        : bank.filter(q => q[0] === topic).length;
+let selected=[];
+let timerInterval=null;
+let timeLeft=300;
+let submitted=false;
 
-    document.getElementById("bankInfo").textContent =
-        count + " questions available in this selection. Each test contains up to 20 questions.";
+function startTest(){
+clearInterval(timerInterval);
+submitted=false;
+timeLeft=300;
+selected=[...bank].sort(()=>Math.random()-0.5).slice(0,20);
+showSection('test');
+document.getElementById('result').style.display='none';
+document.getElementById('timer').classList.remove('danger');
+renderQuestions();
+updateTimer();
+timerInterval=setInterval(()=>{
+timeLeft--;
+updateTimer();
+if(timeLeft<=0)submitTest();
+},1000);
+}
+
+function renderQuestions(){
+const area=document.getElementById('questions');
+area.innerHTML='';
+selected.forEach((q,i)=>{
+let html=`<div class="question"><h3>${i+1}. ${q.q}</h3>`;
+q.o.forEach((option,j)=>{
+html+=`<label class="option"><input type="radio" name="q${i}" value="${j}"> ${String.fromCharCode(65+j)}. ${option}</label>`;
 });
-
-function shuffle(array) {
-    const result = [...array];
-    for (let i = result.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [result[i], result[j]] = [result[j], result[i]];
-    }
-    return result;
+html+='</div>';
+area.innerHTML+=html;
+});
 }
 
-function startTest() {
-    clearInterval(timerInterval);
-    submitted = false;
-    timeLeft = TEST_SECONDS;
-
-    const topic = topicSelect.value;
-    const available = topic === "ALL"
-        ? bank
-        : bank.filter(q => q[0] === topic);
-
-    if (available.length < TOTAL_QUESTIONS) {
-        alert("This topic has fewer than 20 questions. Please select Mixed Test or another topic.");
-        return;
-    }
-
-    selectedQuestions = shuffle(available).slice(0, TOTAL_QUESTIONS);
-
-    document.getElementById("startArea").style.display = "none";
-    document.getElementById("resultArea").style.display = "none";
-    document.getElementById("testArea").style.display = "block";
-
-    document.getElementById("testTopic").textContent =
-        topic === "ALL" ? "Mixed" : topic;
-
-    renderQuestions();
-    updateTimer();
-    updateProgress();
-
-    timerInterval = setInterval(() => {
-        timeLeft--;
-        updateTimer();
-
-        if (timeLeft <= 0) {
-            submitTest(true);
-        }
-    }, 1000);
-
-    window.scrollTo(0, 0);
+function updateTimer(){
+let min=Math.floor(timeLeft/60);
+let sec=timeLeft%60;
+document.getElementById('timer').textContent=
+String(min).padStart(2,'0')+':'+String(sec).padStart(2,'0');
+if(timeLeft<=60)document.getElementById('timer').classList.add('danger');
 }
 
-function renderQuestions() {
-    const container = document.getElementById("questions");
-    container.innerHTML = "";
-
-    selectedQuestions.forEach((q, index) => {
-        const div = document.createElement("div");
-        div.className = "question";
-
-        let html = `
-            <div class="topic">${q[0]}</div>
-            <h3>Q${index + 1}. ${q[1]}</h3>
-        `;
-
-        q.slice(2, 6).forEach((option, optionIndex) => {
-            html += `
-                <label class="option">
-                    <input type="radio"
-                        name="question${index}"
-                        value="${optionIndex}"
-                        onchange="updateProgress()">
-                    ${String.fromCharCode(65 + optionIndex)}. ${option}
-                </label>
-            `;
-        });
-
-        div.innerHTML = html;
-        container.appendChild(div);
-    });
+function submitTest(){
+if(submitted)return;
+submitted=true;
+clearInterval(timerInterval);
+let score=0;
+let attempted=0;
+let review='<h3>Answer Review</h3>';
+selected.forEach((q,i)=>{
+const answer=document.querySelector(`input[name="q${i}"]:checked`);
+const choice=answer?Number(answer.value):-1;
+if(choice!==-1)attempted++;
+if(choice===q.a)score++;
+review+=`<div class="question"><p><b>${i+1}. ${q.q}</b></p>
+<p>Your answer: ${choice===-1?'Not attempted':q.o[choice]}</p>
+<p>Correct answer: ${q.o[q.a]}</p>
+<p class="small">${q.e}</p></div>`;
+});
+const percent=Math.round(score/selected.length*100);
+const result=document.getElementById('result');
+result.style.display='block';
+result.innerHTML=`<h2>Test Result</h2>
+<h3>Score: ${score} / ${selected.length}</h3>
+<p>Percentage: ${percent}%</p>
+<p>Attempted: ${attempted} | Unattempted: ${selected.length-attempted}</p>
+${review}
+<button class="btn" onclick="startTest()">Try Another Test</button>
+<button class="btn" onclick="showSection('subjects')">Back to Subjects</button>`;
+document.getElementById('questions').innerHTML='';
+document.querySelector('#test .card').scrollIntoView({behavior:'smooth'});
 }
-
-function updateProgress() {
-    const answered = selectedQuestions.filter((q, index) =>
-        document.querySelector(`input[name="question${index}"]:checked`)
-    ).length;
-
-    document.getElementById("attempted").textContent =
-        answered + "/" + TOTAL_QUESTIONS;
-
-    document.getElementById("progressBar").style.width =
-        (answered / TOTAL_QUESTIONS * 100) + "%";
-}
-
-function updateTimer() {
-    const minutes = Math.floor(timeLeft / 60);
-    const seconds = timeLeft % 60;
-
-    const timer = document.getElementById("timer");
-    timer.textContent =
-        String(minutes).padStart(2, "0") + ":" +
-        String(seconds).padStart(2, "0");
-
-    if (timeLeft <= 60) {
-        timer.classList.add("danger");
-    } else {
-        timer.classList.remove("danger");
-    }
-}
-
-function submitTest(autoSubmit = false) {
-    if (submitted) return;
-
-    submitted = true;
-    clearInterval(timerInterval);
-
-    let correct = 0;
-    let incorrect = 0;
-    let unattempted = 0;
-
-    let reviewHTML = "";
-
-    selectedQuestions.forEach((q, index) => {
-        const selected = document.querySelector(
-            `input[name="question${index}"]:checked`
-        );
-
-        const userAnswer = selected ? Number(selected.value) : -1;
-        const correctAnswer = q[6];
-
-        if (userAnswer === -1) {
-            unattempted++;
-        } else if (userAnswer === correctAnswer) {
-            correct++;
-        } else {
-            incorrect++;
-        }
-
-        const status = userAnswer === -1
-            ? "Not attempted"
-            : userAnswer === correctAnswer
-                ? "Correct"
-                : "Incorrect";
-
-        const statusClass = userAnswer === -1
-            ? ""
-            : userAnswer === correctAnswer
-                ? "correct"
-                : "wrong";
-
-        reviewHTML += `
-            <div class="review">
-                <div class="topic">${q[0]}</div>
-                <b>Q${index + 1}. ${q[1]}</b><br>
-                Your answer:
-                ${userAnswer === -1
-                    ? "Not attempted"
-                    : String.fromCharCode(65 + userAnswer) + ". " + q[userAnswer + 2]}
-                <br>
-                Correct answer:
-                <span class="correct">
-                    ${String.fromCharCode(65 + correctAnswer)}. ${q[correctAnswer + 2]}
-                </span>
-                <br>
-                Result: <span class="${statusClass}">${status}</span>
-                <div class="explain"><b>Explanation:</b> ${q[7]}</div>
-            </div>
-        `;
-    });
-
-    const percentage = (correct / TOTAL_QUESTIONS * 100).toFixed(1);
-
-    document.getElementById("testArea").style.display = "none";
-    document.getElementById("resultArea").style.display = "block";
-
-    document.getElementById("score").textContent =
-        correct + " / " + TOTAL_QUESTIONS;
-
-    document.getElementById("percentage").textContent =
-        "Percentage: " + percentage + "%";
-
-    document.getElementById("summary").innerHTML =
-        "Correct: <span class='correct'>" + correct +
-        "</span> | Incorrect: <span class='wrong'>" + incorrect +
-        "</span> | Unattempted: " + unattempted +
-        (autoSubmit ? "<br><b>Time is over. Your test was automatically submitted.</b>" : "<br>Test submitted successfully.");
-
-    document.getElementById("review").innerHTML = reviewHTML;
-
-    window.scrollTo(0, 0);
-}
-
+renderSubjects();
 </script>
 </body>
 </html>
