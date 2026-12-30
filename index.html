@@ -93,7 +93,13 @@ Start Mock Test
 Start Mock Test
 </button>
 </div>
-
+<div class="card">
+<h3>General Knowledge – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('General Knowledge')">
+Start Mock Test
+</button>
+</div>
 </section>
 
 
@@ -148,7 +154,7 @@ function renderSubjects(){
 const grid=document.getElementById('subjectGrid');
 grid.innerHTML='';
 subjects.forEach((s,i)=>{
-const active=i<2;
+const active=i<3;
   
 const div=document.createElement('div');
 div.className='subject';
@@ -298,6 +304,216 @@ const pakistanBank = [
 ];
 
 
+const generalKnowledgeBank = [
+
+{q:"The concept of a balance of power in international relations primarily seeks to:",o:["Eliminate all military forces","Prevent domination by a single state or coalition","Establish a universal government","Ensure equal economic output among states"],a:1,e:"Balance of power aims to prevent any one state or alliance from becoming overwhelmingly dominant."},
+
+{q:"Which geographical concept explains why coastal areas generally experience smaller annual temperature ranges than inland areas?",o:["Adiabatic cooling","Continentality","Maritime influence","Orographic uplift"],a:2,e:"The sea heats and cools more slowly than land, moderating temperatures in coastal regions."},
+
+{q:"The Coriolis effect is caused primarily by:",o:["Earth's revolution around the Sun","Earth's rotation on its axis","Unequal heating of oceans","Gravitational attraction of the Moon"],a:1,e:"Earth's rotation causes moving air and water to be deflected relative to the surface."},
+
+{q:"Why are subtropical deserts commonly found around 30° north and south latitude?",o:["Persistent rising air creates heavy rainfall","Descending air in subtropical high-pressure belts suppresses rainfall","Ocean currents always bring cold air inland","The Earth's magnetic field blocks precipitation"],a:1,e:"Descending air warms and becomes drier, inhibiting cloud formation and precipitation."},
+
+{q:"Which process is chiefly responsible for the formation of mid-ocean ridges?",o:["Subduction of continental plates","Divergence of oceanic tectonic plates","Collision of two continental plates","Transform fault movement"],a:1,e:"At divergent boundaries, magma rises and forms new oceanic crust, building mid-ocean ridges."},
+
+{q:"The term 'exclusive economic zone' under the law of the sea generally extends up to:",o:["12 nautical miles","24 nautical miles","100 nautical miles","200 nautical miles"],a:3,e:"A coastal state generally has sovereign rights over resources in an EEZ extending up to 200 nautical miles."},
+
+{q:"Which strait connects the Mediterranean Sea with the Atlantic Ocean?",o:["Bosporus","Strait of Gibraltar","Strait of Hormuz","Bab-el-Mandeb"],a:1,e:"The Strait of Gibraltar connects the Mediterranean Sea with the Atlantic Ocean."},
+
+{q:"The Bosporus Strait connects the Black Sea with the:",o:["Aegean Sea directly","Sea of Marmara","Caspian Sea","Red Sea"],a:1,e:"The Bosporus connects the Black Sea to the Sea of Marmara."},
+
+{q:"Which river crosses the Equator twice?",o:["Amazon","Congo","Nile","Zambezi"],a:1,e:"The Congo River crosses the Equator twice during its course."},
+
+{q:"Which country is completely surrounded by South Africa?",o:["Eswatini","Lesotho","Botswana","Namibia"],a:1,e:"Lesotho is an independent landlocked country entirely enclosed by South Africa."},
+
+{q:"The headquarters of the International Court of Justice is situated in:",o:["Geneva","New York","The Hague","Vienna"],a:2,e:"The ICJ is based at the Peace Palace in The Hague, Netherlands."},
+
+{q:"Which United Nations organ has primary responsibility for maintaining international peace and security?",o:["General Assembly","Economic and Social Council","Security Council","International Court of Justice"],a:2,e:"The UN Charter gives the Security Council primary responsibility for international peace and security."},
+
+{q:"How many permanent members are there in the UN Security Council?",o:["Four","Five","Six","Ten"],a:1,e:"The five permanent members are China, France, Russia, the United Kingdom and the United States."},
+
+{q:"The veto power in the UN Security Council is held by:",o:["All fifteen members","Only the Secretary-General","The five permanent members","The ten elected members"],a:2,e:"Each of the five permanent members can block substantive resolutions through a veto."},
+
+{q:"Which institution is primarily responsible for promoting international monetary cooperation and exchange-rate stability?",o:["World Trade Organization","International Monetary Fund","International Labour Organization","UNESCO"],a:1,e:"The IMF promotes monetary cooperation and international financial stability."},
+
+{q:"The World Bank Group's International Development Association primarily provides:",o:["Commercial loans at market rates only","Concessional financing and grants to the poorest countries","Military assistance","Export insurance for private companies"],a:1,e:"IDA provides grants and highly concessional financing to eligible low-income countries."},
+
+{q:"The principle of most-favoured-nation treatment in international trade generally requires a country to:",o:["Give preferential treatment only to neighbouring states","Extend a trade advantage to all other WTO members, subject to exceptions","Ban imports from non-allied countries","Apply identical domestic tax rates to all industries"],a:1,e:"MFN treatment generally requires equal treatment of like trading partners, subject to recognised exceptions."},
+
+{q:"Which organisation sets international standards for civil aviation?",o:["IMO","ICAO","IATA","ITU"],a:1,e:"The International Civil Aviation Organization develops standards and recommended practices for international civil aviation."},
+
+{q:"The International Maritime Organization primarily deals with:",o:["Global postal services","Maritime safety and prevention of marine pollution","International telecommunications","Nuclear energy regulation"],a:1,e:"The IMO develops international rules for shipping safety, security and environmental performance."},
+
+{q:"Which UN specialised agency is responsible for international public health?",o:["UNICEF","WHO","UNHCR","UNIDO"],a:1,e:"The World Health Organization coordinates international public health work."},
+
+{q:"The ozone layer is concentrated mainly in which atmospheric layer?",o:["Troposphere","Stratosphere","Mesosphere","Thermosphere"],a:1,e:"Most atmospheric ozone is found in the stratosphere, where it absorbs harmful ultraviolet radiation."},
+
+{q:"The greenhouse effect occurs because certain atmospheric gases:",o:["Reflect all incoming sunlight","Absorb and re-emit outgoing infrared radiation","Destroy all atmospheric oxygen","Prevent Earth's rotation"],a:1,e:"Greenhouse gases absorb and re-emit infrared radiation, reducing the rate at which heat escapes to space."},
+
+{q:"Which gas contributes most to human-caused radiative forcing from long-lived greenhouse gases?",o:["Carbon dioxide","Argon","Neon","Hydrogen"],a:0,e:"Carbon dioxide is the largest contributor to anthropogenic radiative forcing among long-lived greenhouse gases."},
+
+{q:"The primary cause of ocean tides is:",o:["Solar radiation","Gravitational attraction of the Moon and Sun","Earth's magnetic field","Underwater volcanic activity"],a:1,e:"Tides result mainly from the Moon's gravitational influence, with the Sun also contributing."},
+
+{q:"Spring tides occur when:",o:["The Sun and Moon are at right angles relative to Earth","The Sun, Moon and Earth are approximately aligned","The Moon is at its greatest distance from Earth","The Earth is closest to the Sun"],a:1,e:"Alignment during new and full moons produces a larger tidal range."},
+
+{q:"The scientific study of earthquakes is called:",o:["Meteorology","Seismology","Petrology","Climatology"],a:1,e:"Seismology studies earthquakes, seismic waves and Earth's internal structure."},
+
+{q:"The point inside Earth where an earthquake rupture begins is called the:",o:["Epicentre","Focus or hypocentre","Fault scarp","Seismic shadow"],a:1,e:"The focus is the underground origin of an earthquake; the epicentre lies directly above it at the surface."},
+
+{q:"Which seismic waves generally arrive first at a recording station?",o:["S-waves","Surface waves","P-waves","Love waves"],a:2,e:"Primary waves are compressional waves and travel faster than other major seismic wave types."},
+
+{q:"The Mohorovičić discontinuity separates the:",o:["Inner and outer core","Crust and mantle","Upper and lower mantle","Lithosphere and atmosphere"],a:1,e:"The Moho is the boundary between Earth's crust and mantle."},
+
+{q:"Which mineral defines hardness 10 on the Mohs scale?",o:["Corundum","Quartz","Diamond","Topaz"],a:2,e:"Diamond is the hardest naturally occurring mineral on the Mohs hardness scale."},
+
+{q:"A country's GDP measures:",o:["The total wealth owned by its citizens worldwide","The market value of final goods and services produced within its borders during a period","Only government tax revenue","The value of exports minus imports"],a:1,e:"GDP measures domestic production of final goods and services over a specified period."},
+
+{q:"If nominal GDP increases but real GDP remains unchanged, the most likely explanation is:",o:["An increase in physical output","A rise in the general price level","A fall in population","An increase in labour productivity"],a:1,e:"Nominal GDP reflects current prices, while real GDP adjusts for price changes."},
+
+{q:"Inflation caused by an increase in aggregate demand relative to productive capacity is known as:",o:["Cost-push inflation","Demand-pull inflation","Deflation","Stagflation"],a:1,e:"Demand-pull inflation occurs when aggregate demand grows faster than the economy's ability to produce."},
+
+{q:"A central bank raises its policy interest rate primarily to:",o:["Encourage unlimited borrowing","Reduce inflationary pressure by tightening monetary conditions","Increase government spending automatically","Eliminate all unemployment immediately"],a:1,e:"Higher policy rates generally make borrowing more expensive and can reduce aggregate demand."},
+
+{q:"In economics, opportunity cost refers to:",o:["The money already spent on a decision","The value of the next-best alternative forgone","The total cost of all available alternatives","A cost that cannot be measured"],a:1,e:"Opportunity cost is the value of the best alternative sacrificed when a choice is made."},
+
+{q:"A progressive tax system is one in which:",o:["Everyone pays the same absolute amount","The average tax rate rises as taxable income increases","The tax rate falls as income rises","Only imported goods are taxed"],a:1,e:"Progressive taxation means higher-income taxpayers pay a larger proportion of their income in tax."},
+
+{q:"A trade deficit occurs when:",o:["Exports exceed imports","Imports exceed exports","Government revenue exceeds expenditure","Savings exceed investment"],a:1,e:"A trade deficit exists when the value of imports of goods and services exceeds exports."},
+
+{q:"Comparative advantage is based on:",o:["Absolute production volume","Lower opportunity cost","Higher population","Greater natural resources alone"],a:1,e:"A country has comparative advantage in a product when it can produce it at a lower opportunity cost."},
+
+{q:"Which economic indicator measures changes in the average prices paid by consumers for a basket of goods and services?",o:["GDP deflator only","Consumer Price Index","Purchasing Managers' Index","Current account balance"],a:1,e:"The CPI tracks changes in the prices of a representative consumer basket."},
+
+{q:"The Phillips curve traditionally describes a relationship between:",o:["Inflation and unemployment","Exports and imports","Savings and investment","Interest rates and exchange rates only"],a:0,e:"The traditional short-run Phillips curve describes an inverse relationship between inflation and unemployment."},
+
+{q:"Who developed the theory of general relativity?",o:["Isaac Newton","Albert Einstein","Niels Bohr","James Clerk Maxwell"],a:1,e:"Einstein published the general theory of relativity in 1915."},
+
+{q:"The uncertainty principle is fundamentally associated with:",o:["Albert Einstein","Werner Heisenberg","Erwin Schrödinger","Michael Faraday"],a:1,e:"Heisenberg's uncertainty principle limits the simultaneous precision with which certain pairs of physical quantities can be known."},
+
+{q:"Which experiment provided strong evidence for the wave nature of light through interference?",o:["Millikan oil-drop experiment","Young's double-slit experiment","Rutherford gold-foil experiment","Cavendish experiment"],a:1,e:"Young's double-slit experiment demonstrated an interference pattern characteristic of wave behaviour."},
+
+{q:"The photoelectric effect demonstrates that light:",o:["Can behave as discrete packets of energy","Always travels slower than sound","Has no particle properties","Cannot transfer energy to matter"],a:0,e:"The photoelectric effect supports the particle nature of light, with energy carried in photons."},
+
+{q:"Which fundamental interaction is responsible for holding protons and neutrons together inside atomic nuclei?",o:["Gravitational force","Strong nuclear force","Weak nuclear force","Electromagnetic force"],a:1,e:"The residual strong interaction binds nucleons within the atomic nucleus."},
+
+{q:"The SI unit of electric capacitance is:",o:["Henry","Farad","Tesla","Weber"],a:1,e:"Capacitance is measured in farads, named after Michael Faraday."},
+
+{q:"A transformer operates on the principle of:",o:["Electrolysis","Electromagnetic induction","Photoelectric emission","Thermionic emission"],a:1,e:"A changing magnetic flux in one coil induces an electromotive force in another coil."},
+
+{q:"Which phenomenon explains why a moving clock is measured to run slower relative to a stationary observer in special relativity?",o:["Gravitational lensing","Time dilation","Nuclear fission","Doppler scattering"],a:1,e:"Special relativity predicts time dilation for clocks moving relative to an observer."},
+
+{q:"The Chandrasekhar limit is associated with the maximum mass of a stable:",o:["Neutron star only","White dwarf","Main-sequence star","Black hole"],a:1,e:"A white dwarf above roughly 1.4 solar masses cannot remain stable against gravitational collapse."}
+
+
+{q:"Which scientist first proposed the three laws of planetary motion?",o:["Galileo Galilei","Johannes Kepler","Nicolaus Copernicus","Tycho Brahe"],a:1,e:"Kepler formulated three laws describing planetary motion using astronomical observations."},
+
+{q:"The cosmic microwave background radiation is regarded as strong evidence for:",o:["Steady-state cosmology","The Big Bang model","The geocentric model","The oscillating atom theory"],a:1,e:"The CMB is relic radiation from the early hot universe and strongly supports the Big Bang model."},
+
+{q:"A light-year is a unit of:",o:["Time","Distance","Brightness","Energy"],a:1,e:"A light-year is the distance light travels in a vacuum in one year."},
+
+{q:"Which phenomenon causes the apparent change in frequency of a wave due to relative motion between source and observer?",o:["Diffraction","Doppler effect","Polarisation","Resonance"],a:1,e:"The Doppler effect describes frequency changes caused by relative motion."},
+
+{q:"The half-life of a radioactive substance is the time required for:",o:["All nuclei to decay","Half of the radioactive nuclei to decay","Its temperature to fall by half","Its mass to become zero"],a:1,e:"Half-life is the time in which half of the unstable nuclei in a sample decay."},
+
+{q:"Which particle carries the electromagnetic force in the Standard Model?",o:["Gluon","Photon","W boson","Higgs boson"],a:1,e:"The photon is the gauge boson associated with the electromagnetic interaction."},
+
+{q:"The Higgs boson is associated with the mechanism that explains:",o:["The origin of all cosmic radiation","How elementary particles acquire mass","The expansion of ocean basins","The formation of chemical bonds"],a:1,e:"The Higgs field gives mass to elementary particles through their interaction with it."},
+
+{q:"Which organelle is primarily responsible for ATP production through aerobic cellular respiration?",o:["Golgi apparatus","Mitochondrion","Lysosome","Ribosome"],a:1,e:"Mitochondria are the main site of oxidative phosphorylation and ATP generation in eukaryotic cells."},
+
+{q:"The genetic information in most living organisms is primarily stored in:",o:["Proteins","DNA","Lipids","Carbohydrates"],a:1,e:"DNA stores hereditary information in its nucleotide sequence."},
+
+{q:"During DNA replication, the enzyme responsible for separating the two strands is:",o:["DNA ligase","DNA helicase","RNA polymerase","Protease"],a:1,e:"Helicase unwinds the DNA double helix by disrupting hydrogen bonds between complementary bases."},
+
+{q:"Which process produces genetically different daughter cells through the exchange of genetic material between homologous chromosomes?",o:["Mitosis","Crossing over during meiosis","Binary fission","Transcription"],a:1,e:"Crossing over during prophase I of meiosis produces new combinations of alleles."},
+
+{q:"Natural selection acts directly on:",o:["Future mutations","Phenotypic variation","The needs of organisms","Acquired intentions"],a:1,e:"Natural selection acts on expressed traits that affect survival and reproductive success."},
+
+{q:"The theory of endosymbiosis is used to explain the evolutionary origin of:",o:["Ribosomes and nuclei","Mitochondria and chloroplasts","Cell walls and membranes","Chromosomes and genes"],a:1,e:"The theory proposes that mitochondria and chloroplasts originated from ancient free-living bacteria."},
+
+{q:"Which blood group is generally considered the universal red-cell donor in emergency transfusion when Rh compatibility is required?",o:["AB positive","O negative","A negative","B positive"],a:1,e:"O-negative red cells lack A, B and RhD antigens, making them the broadest conventional red-cell donor type."},
+
+{q:"Which component of blood is primarily responsible for initiating clot formation?",o:["Erythrocytes","Platelets","Lymphocytes","Plasma water"],a:1,e:"Platelets adhere and aggregate at injured blood vessels and help initiate coagulation."},
+
+{q:"The largest part of the human brain, responsible for higher cognitive functions, is the:",o:["Medulla oblongata","Cerebrum","Cerebellum","Pons"],a:1,e:"The cerebrum is involved in reasoning, memory, perception and voluntary movement."},
+
+{q:"Which hormone lowers blood glucose by promoting cellular uptake and storage?",o:["Glucagon","Insulin","Adrenaline","Cortisol"],a:1,e:"Insulin facilitates glucose uptake and promotes glycogen synthesis, lowering blood glucose."},
+
+{q:"A deficiency of vitamin B12 can lead to:",o:["Scurvy","Megaloblastic anaemia","Rickets","Night blindness"],a:1,e:"Vitamin B12 is essential for normal DNA synthesis and red blood cell formation."},
+
+{q:"The functional unit of the kidney responsible for filtration and urine formation is the:",o:["Neuron","Nephron","Alveolus","Villus"],a:1,e:"Each nephron filters blood and processes filtrate to form urine."},
+
+{q:"Which ecological pyramid is always upright in terms of energy?",o:["Pyramid of numbers","Pyramid of biomass","Pyramid of energy","All ecological pyramids"],a:2,e:"Energy decreases at each successive trophic level, so the energy pyramid is always upright."},
+
+{q:"The term biodiversity includes variation at which levels?",o:["Only species level","Genetic, species and ecosystem levels","Only ecosystem level","Only population size"],a:1,e:"Biodiversity encompasses genetic diversity, species diversity and ecosystem diversity."},
+
+{q:"Biomagnification refers to:",o:["Increasing population size in a habitat","Increasing concentration of persistent pollutants at higher trophic levels","Rapid decomposition of organic matter","The conversion of sunlight into biomass"],a:1,e:"Persistent pollutants can accumulate in organisms and become more concentrated higher in food chains."},
+
+{q:"Which cycle has no significant gaseous phase under ordinary natural conditions?",o:["Carbon cycle","Nitrogen cycle","Phosphorus cycle","Sulphur cycle"],a:2,e:"The phosphorus cycle is mainly sedimentary, involving rocks, soil, water and organisms."},
+
+{q:"An ecological succession beginning on bare rock without developed soil is called:",o:["Secondary succession","Primary succession","Artificial selection","Retrogression"],a:1,e:"Primary succession begins on surfaces lacking established soil, such as newly exposed rock."},
+
+{q:"Which economist is most closely associated with the concept of the 'invisible hand'?",o:["Karl Marx","Adam Smith","John Maynard Keynes","David Ricardo"],a:1,e:"Adam Smith used the invisible-hand metaphor to describe how individual actions can contribute to market coordination."},
+
+{q:"The liquidity trap is a situation in which:",o:["Banks have no physical currency","Monetary policy becomes less effective because interest rates are very low and money demand is highly elastic","Inflation becomes permanently zero","All government debt is repaid"],a:1,e:"In a liquidity trap, people may prefer holding money rather than bonds, limiting the impact of further rate cuts."},
+
+{q:"In a perfectly competitive market, an individual firm is generally described as a:",o:["Price maker","Price taker","Monopoly supplier","Regulatory authority"],a:1,e:"A competitive firm cannot independently influence the market price and accepts the prevailing price."},
+
+{q:"The Gini coefficient is commonly used to measure:",o:["Inflation","Income or wealth inequality","Economic growth","Unemployment duration"],a:1,e:"The Gini coefficient measures the degree of inequality in a distribution, commonly income."},
+
+{q:"A current account surplus in a country's balance of payments generally indicates that:",o:["Its imports of goods and services exceed exports by definition","Its current-account receipts exceed payments","Its government budget is necessarily balanced","Its foreign exchange reserves must be zero"],a:1,e:"A current-account surplus means receipts from trade, income and transfers exceed corresponding payments."},
+
+{q:"The term 'stagflation' describes an economy experiencing:",o:["High growth and falling prices","High inflation alongside weak growth and high unemployment","Low inflation and full employment","A budget surplus with rapid growth"],a:1,e:"Stagflation combines inflation with economic stagnation and often elevated unemployment."},
+
+{q:"Which treaty formally established the European Union?",o:["Treaty of Versailles","Maastricht Treaty","Treaty of Utrecht","Treaty of Rome"],a:1,e:"The Maastricht Treaty, signed in 1992 and effective in 1993, established the European Union."},
+
+{q:"The Schengen Agreement is primarily associated with:",o:["A common European currency","Removal of routine internal border controls among participating states","Creation of the European Parliament","A collective defence treaty"],a:1,e:"Schengen arrangements allow passport-free travel across participating countries' internal borders."},
+
+{q:"Which international agreement established the framework for global climate negotiations and was adopted in 1992?",o:["Kyoto Protocol","UN Framework Convention on Climate Change","Paris Agreement","Montreal Protocol"],a:1,e:"The UNFCCC was adopted in 1992 and provides the international framework for climate cooperation."},
+
+{q:"The Kyoto Protocol primarily imposed legally binding emission-reduction targets on:",o:["All countries equally","Developed countries and economies in transition listed under its commitments","Only small island states","Only countries with tropical forests"],a:1,e:"The Kyoto Protocol established binding targets mainly for industrialised countries and economies in transition."},
+
+{q:"The Paris Agreement aims to hold the increase in global average temperature to:",o:["Exactly 3°C above pre-industrial levels","Well below 2°C and pursue efforts to limit it to 1.5°C","Exactly 0.5°C","Below 5°C only"],a:1,e:"The Paris Agreement sets the goal of keeping warming well below 2°C while pursuing efforts to limit it to 1.5°C."},
+
+{q:"Which international convention is primarily concerned with protecting the ozone layer?",o:["Ramsar Convention","Vienna Convention and its Montreal Protocol","Basel Convention","CITES"],a:1,e:"The Vienna Convention and Montreal Protocol provide the international framework for ozone-layer protection."},
+
+{q:"CITES regulates international trade in:",o:["Weapons","Endangered species of wild animals and plants","Industrial machinery","Nuclear fuel"],a:1,e:"CITES seeks to ensure that international trade in wild animals and plants does not threaten their survival."},
+
+{q:"The Ramsar Convention is primarily concerned with the conservation of:",o:["Deserts","Wetlands","Mountain glaciers","Tropical rainforests only"],a:1,e:"The Ramsar Convention promotes the conservation and wise use of wetlands."},
+
+{q:"Which ancient civilisation is most closely associated with the earliest known extensive system of writing called cuneiform?",o:["Maya","Sumerian","Roman","Phoenician"],a:1,e:"The Sumerians of Mesopotamia developed one of the earliest known writing systems, cuneiform."},
+
+{q:"The Magna Carta of 1215 is historically significant because it:",o:["Established universal adult suffrage","Limited certain powers of the English king and affirmed principles of lawful governance","Created the United Nations","Ended the Hundred Years' War"],a:1,e:"Magna Carta became an important symbol in the development of constitutional government and the rule of law."},
+
+{q:"The Peace of Westphalia of 1648 is often associated with the development of:",o:["The modern state system and state sovereignty","The European Union","The League of Nations","The Bretton Woods system"],a:0,e:"The Westphalian settlement is commonly linked to the modern concept of sovereign states, although its historical interpretation is debated."},
+
+{q:"The Industrial Revolution first began on a large scale in:",o:["France","Great Britain","Russia","Japan"],a:1,e:"Britain was the birthplace of the Industrial Revolution, beginning in the eighteenth century."},
+
+{q:"The Congress of Vienna (1814–1815) primarily sought to:",o:["Create a unified German republic","Restore political stability and a balance of power after the Napoleonic Wars","Establish the League of Nations","Abolish all European monarchies"],a:1,e:"The Congress reorganised Europe after Napoleon's defeat and sought a stable balance of power."},
+
+{q:"The Treaty of Versailles of 1919 formally ended the state of war between the Allied Powers and:",o:["Austria","Germany","Russia","Ottoman Turkey"],a:1,e:"The Treaty of Versailles imposed peace terms on Germany after the First World War."},
+
+{q:"The Bretton Woods Conference of 1944 led directly to the creation of:",o:["NATO and the Warsaw Pact","IMF and International Bank for Reconstruction and Development","WTO and OPEC","UNESCO and WHO"],a:1,e:"The Bretton Woods institutions included the IMF and the International Bank for Reconstruction and Development, part of the World Bank Group."},
+
+{q:"Which philosopher wrote 'The Republic', a work exploring justice and the ideal state?",o:["Aristotle","Plato","Socrates","Epicurus"],a:1,e:"Plato's Republic discusses justice, political order and the ideal philosopher-ruler."},
+
+{q:"The book 'The Wealth of Nations' was written by:",o:["John Maynard Keynes","Adam Smith","Thomas Malthus","Karl Marx"],a:1,e:"Adam Smith published An Inquiry into the Nature and Causes of the Wealth of Nations in 1776."},
+
+{q:"Who wrote 'The Prince', a foundational work of political philosophy?",o:["Thomas Hobbes","Niccolò Machiavelli","John Locke","Jean-Jacques Rousseau"],a:1,e:"Machiavelli's The Prince examines political power, leadership and statecraft."},
+
+{q:"Which author wrote 'One Hundred Years of Solitude'?",o:["Jorge Luis Borges","Gabriel García Márquez","Pablo Neruda","Mario Vargas Llosa"],a:1,e:"Gabriel García Márquez wrote the influential novel One Hundred Years of Solitude."},
+
+{q:"The literary term 'stream of consciousness' refers to:",o:["A chronological historical account","A narrative technique representing the continuous flow of a character's thoughts","A poem with a fixed rhyme scheme","A dialogue between two narrators"],a:1,e:"Stream of consciousness attempts to portray the movement of thoughts, memories and perceptions in the mind."},
+
+{q:"Which award is specifically dedicated to recognising achievements in mathematics and was first awarded in 2003?",o:["Nobel Prize in Mathematics","Abel Prize","Booker Prize","Fields Medal for Literature"],a:1,e:"The Abel Prize is an international mathematics award first presented in 2003."},
+
+{q:"The Fields Medal is traditionally awarded every:",o:["Two years","Three years","Four years","Five years"],a:2,e:"The Fields Medal is awarded every four years at the International Congress of Mathematicians."},
+
+{q:"The Nobel Prize in Economic Sciences was established by:",o:["Alfred Nobel in his original 1895 will","Sveriges Riksbank in memory of Alfred Nobel","The United Nations","The World Bank"],a:1,e:"The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel was established in 1968."}
+
+];
+
+
 let selected=[];
 let timerInterval=null;
 let timeLeft=300;
@@ -311,7 +527,10 @@ submitted=false;
 timeLeft=300;
 
 currentSubject=subject;
-currentBank=subject==='Pakistan Studies'?pakistanBank:bank;
+currentBank =
+subject==='Pakistan Studies' ? pakistanBank :
+subject==='General Knowledge' ? generalKnowledgeBank :
+bank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
