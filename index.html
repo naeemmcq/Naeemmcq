@@ -4,491 +4,330 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Naeem — free online MCQ tests and competitive examination preparation in Pakistan.">
-<title>Naeem | Online Test Preparation</title>
-
+<title>Naeem MCQs - General Knowledge Test</title>
 <style>
-:root{
---navy:#10243a;--blue:#1769aa;--cyan:#20b8b0;
---ink:#172536;--muted:#65758a;--bg:#f4f7fb;
---line:#e2e9f1;--white:#fff;--gold:#f5b942
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-color:var(--ink);background:var(--bg);line-height:1.55
-}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1140px,calc(100% - 36px));margin:auto}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:1.35rem;letter-spacing:-.5px;color:var(--navy)}
-.logo{height:42px;width:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-weight:900}
-.brand small{display:block;font-size:.64rem;color:var(--muted);font-weight:650;letter-spacing:.7px;text-transform:uppercase;margin-top:-3px}
-nav{display:flex;gap:25px;color:#506176;font-size:.92rem;font-weight:650}
-nav a:hover{color:var(--blue)}
-.navbtn,.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 17px;font-weight:750;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:8px}
-.navbtn:hover,.btn:hover{background:#0e548d}
-.btn.alt{background:#e9f3fb;color:var(--blue)}
-.btn.alt:hover{background:#d9eaf8}
-.btn:disabled{opacity:.45;cursor:not-allowed}
-.hero{background:radial-gradient(circle at 82% 12%,#1b678a 0,transparent 29%),linear-gradient(120deg,#10243a,#153d5c 60%,#116b78);color:white;padding:72px 0 64px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
-.eyebrow{color:#8ce5df;text-transform:uppercase;letter-spacing:1.7px;font-size:.76rem;font-weight:850}
-h1{font-size:clamp(2.35rem,5vw,4.1rem);line-height:1.08;letter-spacing:-2px;margin:14px 0 18px;max-width:700px}
-.hero p{color:#d4e1ed;font-size:1.08rem;max-width:600px;margin:0 0 26px}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero .btn{padding:13px 20px}
-.hero .btn.alt{background:#ffffff18;color:#fff;border:1px solid #ffffff3b}
-.hero-card{background:#fff;color:var(--ink);padding:22px;border-radius:20px;box-shadow:0 22px 60px #07182755;transform:rotate(1deg)}
-.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
-.pill{background:#e8f7f5;color:#128078;border-radius:99px;padding:5px 10px;font-size:.72rem;font-weight:800}
-.mini-q{font-weight:800;margin:8px 0 14px}
-.choice{border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;color:#536276;font-size:.87rem}
-.choice.good{border-color:#9bd9c8;background:#effaf6;color:#14785d}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
-.stat{border-top:1px solid #ffffff35;padding-top:13px}
-.stat strong{font-size:1.4rem;display:block}
-.stat span{font-size:.78rem;color:#c7d7e4}
-section{padding:58px 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}
-.section-head h2{font-size:1.8rem;letter-spacing:-.7px;margin:0;color:var(--navy)}
-.section-head p{margin:5px 0 0;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tile,.test-card,.feature{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;transition:.18s}
-.tile:hover,.test-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #193b5810;border-color:#c7d9e9}
-.tile-icon{height:42px;width:42px;border-radius:12px;background:#eaf3fb;color:var(--blue);display:grid;place-items:center;font-size:1.2rem;font-weight:900;margin-bottom:13px}
-.tile h3,.test-card h3{margin:0 0 5px;font-size:1.02rem}
-.tile p,.test-card p{margin:0;color:var(--muted);font-size:.86rem}
-.test-meta{display:flex;gap:14px;color:var(--muted);font-size:.78rem;margin:15px 0}
-.test-card .btn{width:100%;padding:10px}
-.ad-slot{border:1.5px dashed #b9c8d7;background:#edf2f7;border-radius:12px;min-height:92px;display:grid;place-items:center;color:#8291a3;font-size:.8rem;letter-spacing:.4px;margin:24px 0}
-.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.feature{padding:17px}
-.feature b{display:block;margin:8px 0 4px}
-.feature p{margin:0;color:var(--muted);font-size:.83rem}
-.cta{background:linear-gradient(110deg,#e8f4fc,#e9f8f5);border:1px solid #d6e9f1;border-radius:20px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.cta h2{margin:0;color:var(--navy)}
-.cta p{margin:5px 0 0;color:var(--muted)}
-footer{background:#10243a;color:#d3dfeb;padding:35px 0}
-.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}
-.foot small{color:#9db0c2}
-.modal-backdrop{display:none;position:fixed;inset:0;background:#061523b8;z-index:30;padding:18px;align-items:center;justify-content:center}
-.modal-backdrop.open{display:flex}
-.modal{width:min(620px,100%);background:#fff;border-radius:18px;padding:23px;max-height:90vh;overflow:auto}
-.modal-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.close{border:0;background:#edf2f7;border-radius:9px;padding:8px 12px;cursor:pointer;font-size:1.1rem}
-.timer{
-font-size:1.05rem;font-weight:900;background:#e8f7f5;color:#128078;
-padding:7px 12px;border-radius:9px;white-space:nowrap;
-font-variant-numeric:tabular-nums
-}
-.timer.warning{background:#fff0e7;color:#c65c16}
-.timer.danger{background:#ffe9e9;color:#c62828;animation:blink 1s infinite}
-@keyframes blink{50%{opacity:.65}}
-.qprogress{height:7px;background:#e7edf3;border-radius:8px;overflow:hidden;margin:12px 0 20px}
-.qprogress span{display:block;height:100%;width:20%;background:var(--cyan)}
-.question{font-weight:800;font-size:1.1rem;margin-bottom:15px}
-.answer{display:block;width:100%;text-align:left;border:1px solid var(--line);background:white;border-radius:10px;padding:12px;margin:8px 0;cursor:pointer;color:var(--ink)}
-.answer:hover{border-color:var(--blue);background:#f4f9fd}
-.answer.selected{border-color:var(--blue);background:#eaf3fb}
-.answer.correct{border-color:#62b99b;background:#eefaf5}
-.answer.wrong{border-color:#e39b9b;background:#fff3f3}
-.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
-.result{background:#eef8f5;border-radius:12px;padding:18px;text-align:center}
-.result strong{font-size:2rem;color:#138064;display:block}
-.time-message{font-weight:800;text-align:center;color:#c62828;margin:10px 0}
-@media(max-width:800px){
-nav{display:none}
-.hero-grid{grid-template-columns:1fr}
-.hero-card{max-width:460px}
-.grid{grid-template-columns:repeat(2,1fr)}
-.feature-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:520px){
-.grid{grid-template-columns:1fr}
-.feature-grid{grid-template-columns:1fr 1fr}
-.hero{padding:52px 0}
-.stats{gap:8px}
-.stat strong{font-size:1.15rem}
-.section-head{align-items:start;flex-direction:column}
-.cta,.foot{align-items:start;flex-direction:column}
-.modal{padding:17px}
-.timer{font-size:.9rem;padding:6px 9px}
-}
+body{margin:0;background:#f1f5f9;font-family:Arial,sans-serif;color:#172033}
+header{background:#102b50;color:white;text-align:center;padding:22px 10px}
+header h1{margin:0;font-size:27px}
+header p{margin:8px 0 0;color:#dbeafe}
+.container{max-width:850px;margin:22px auto;padding:15px}
+.panel{background:white;border-radius:12px;padding:22px;box-shadow:0 3px 12px #0001}
+.info{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.info div{background:#eaf1fa;padding:12px;border-radius:8px;font-weight:bold}
+#timer{font-size:25px;color:#12633b}
+#timer.danger{color:#dc2626}
+button{background:#1557a0;color:white;border:0;padding:13px 22px;border-radius:7px;font-size:16px;cursor:pointer}
+button:disabled{opacity:.5}
+.start{text-align:center;padding:25px}
+.question{padding:17px 0;border-bottom:1px solid #e5e7eb}
+.question h3{font-size:16px;line-height:1.5}
+.option{display:block;background:#f5f7fa;margin:9px 0;padding:12px;border-radius:7px;cursor:pointer;line-height:1.4}
+.option:hover{background:#e6efff}
+.option input{margin-right:9px}
+#testArea,#resultArea{display:none}
+#progress{height:8px;background:#e5e7eb;border-radius:10px;overflow:hidden;margin-bottom:18px}
+#progressBar{height:100%;width:0;background:#16834c}
+#resultArea h2{text-align:center}
+.review{padding:14px 0;border-bottom:1px solid #ddd;line-height:1.6}
+.correct{color:#16834c;font-weight:bold}
+.wrong{color:#dc2626;font-weight:bold}
+.small{color:#64748b;font-size:13px}
+footer{text-align:center;padding:20px;color:#64748b}
+@media(max-width:550px){.container{padding:10px}.panel{padding:15px}.info div{flex:1;text-align:center}}
 </style>
 </head>
-
 <body>
+
 <header>
-<div class="wrap nav">
-<a class="brand" href="#">
-<span class="logo">N</span>
-<span>Naeem<small>Online Test Preparation</small></span>
-</a>
-<nav>
-<a href="#categories">Subjects</a>
-<a href="#tests">Mock Tests</a>
-<a href="#features">Features</a>
-<a href="#about">About</a>
-</nav>
-<a class="navbtn" href="#tests">Start Practice&nbsp; →</a>
-</div>
+<h1>NAEEM MCQs</h1>
+<p>General Knowledge | Competitive Examination Preparation</p>
 </header>
 
-<main>
-<section class="hero">
-<div class="wrap hero-grid">
-<div>
-<div class="eyebrow">Learn • Practice • Succeed</div>
-<h1>Prepare smarter.<br>Perform better.</h1>
-<p>Free online MCQ practice and mock tests for Pakistan's competitive examinations and government jobs. Build confidence, one question at a time.</p>
-<div class="hero-actions">
-<a class="btn" href="#tests">Explore free tests →</a>
-<a class="btn alt" href="#categories">Browse subjects</a>
-</div>
-<div class="stats">
-<div class="stat"><strong>100% Free</strong><span>Test access</span></div>
-<div class="stat"><strong>Anytime</strong><span>Practice online</span></div>
-<div class="stat"><strong>All devices</strong><span>Mobile friendly</span></div>
-</div>
-</div>
-<div class="hero-card">
-<div class="card-top"><b>Quick practice</b><span class="pill">Sample MCQ</span></div>
-<div style="font-size:.78rem;color:#738399">GENERAL KNOWLEDGE</div>
-<div class="mini-q">Which is the national flower of Pakistan?</div>
-<div class="choice">A. Rose</div>
-<div class="choice good">B. Jasmine ✓</div>
-<div class="choice">C. Sunflower</div>
-<div class="choice">D. Tulip</div>
-<div style="font-size:.75rem;color:#8492a2;margin-top:12px">Practice questions with answers and explanations.</div>
-</div>
-</div>
-</section>
+<div class="container">
 
-<section id="categories">
-<div class="wrap">
-<div class="section-head">
-<div><h2>Explore subjects</h2><p>Strengthen your concepts across important exam subjects.</p></div>
-</div>
-<div class="grid">
-<a class="tile" href="#tests"><div class="tile-icon">EN</div><h3>English</h3><p>Grammar, vocabulary, synonyms and comprehension.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">GK</div><h3>General Knowledge</h3><p>World facts, organisations and important information.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">PK</div><h3>Pakistan Studies</h3><p>History, geography, constitution and institutions.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">IS</div><h3>Islamic Studies</h3><p>Islamic history, beliefs and general information.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">ES</div><h3>Everyday Science</h3><p>Physics, chemistry, biology and daily science.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">MA</div><h3>Mathematics</h3><p>Arithmetic, algebra, percentages and reasoning.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">IT</div><h3>Computer Science</h3><p>Computer basics, software, hardware and IT.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">CA</div><h3>Current Affairs</h3><p>National and international developments.</p></a>
-<a class="tile" href="#tests"><div class="tile-icon">PD</div><h3>Pedagogy</h3><p>Teaching methods, learning theories and assessment.</p></a>
-</div>
-</div>
-</section>
-
-<div class="wrap">
-<div class="ad-slot">ADVERTISEMENT SPACE · Ad network placement can be added after approval</div>
+<div class="panel start" id="startArea">
+<h2>General Knowledge Test</h2>
+<p>Test your knowledge with 20 randomly selected challenging MCQs.</p>
+<p><strong>Questions:</strong> 20</p>
+<p><strong>Time Allowed:</strong> 5 Minutes</p>
+<p><strong>Average Time:</strong> 15 Seconds per Question</p>
+<p><strong>Total Marks:</strong> 20</p>
+<p class="small">Every new attempt generates a different question set.</p>
+<button onclick="startTest()">START TEST</button>
 </div>
 
-<section id="tests" style="padding-top:25px">
-<div class="wrap">
-<div class="section-head">
-<div><h2>Free practice tests</h2><p>Try a sample test now. More exam-specific tests can be added from the admin panel.</p></div>
+<div class="panel" id="testArea">
+<div class="info">
+<div>Questions: 20</div>
+<div>Attempted: <span id="attempted">0</span>/20</div>
+<div>Time: <span id="timer">05:00</span></div>
 </div>
-<div class="grid">
-<div class="test-card">
-<span class="pill">BPSC preparation</span>
-<h3 style="margin-top:12px">General Knowledge Mini Test</h3>
-<p>Test your basic general knowledge.</p>
-<div class="test-meta"><span>5 questions</span><span>5 minutes</span><span>Free</span></div>
-<button class="btn" onclick="openQuiz()">Start test →</button>
-</div>
-<div class="test-card">
-<span class="pill">English</span>
-<h3 style="margin-top:12px">English Vocabulary Practice</h3>
-<p>Improve synonyms and word knowledge.</p>
-<div class="test-meta"><span>Coming soon</span><span>Free</span></div>
-<button class="btn alt" onclick="alert('This test will be added in the next development phase.')">Coming soon</button>
-</div>
-<div class="test-card">
-<span class="pill">Pakistan Studies</span>
-<h3 style="margin-top:12px">Pakistan Studies Practice</h3>
-<p>Revise history and constitutional topics.</p>
-<div class="test-meta"><span>Coming soon</span><span>Free</span></div>
-<button class="btn alt" onclick="alert('This test will be added in the next development phase.')">Coming soon</button>
-</div>
-</div>
-</div>
-</section>
-
-<section id="features">
-<div class="wrap">
-<div class="section-head">
-<div><h2>Built for focused preparation</h2><p>Simple tools to make daily practice more effective.</p></div>
-</div>
-<div class="feature-grid">
-<div class="feature"><div class="tile-icon">◷</div><b>Timed tests</b><p>Practice under exam-style time limits.</p></div>
-<div class="feature"><div class="tile-icon">✓</div><b>Instant results</b><p>See your score when you finish.</p></div>
-<div class="feature"><div class="tile-icon">▤</div><b>Explanations</b><p>Understand why an answer is correct.</p></div>
-<div class="feature"><div class="tile-icon">↗</div><b>Progress tracking</b><p>Student accounts and history planned.</p></div>
-</div>
-</div>
-</section>
-
-<section id="about" style="padding-top:0">
-<div class="wrap">
-<div class="cta">
-<div><h2>Your preparation starts here.</h2><p>Practice consistently. Improve confidently. Keep every test free.</p></div>
-<a class="btn" href="#tests">Take a free test →</a>
-</div>
-</div>
-</section>
-</main>
-
-<footer>
-<div class="wrap foot">
-<div>
-<div class="brand" style="color:white">
-<span class="logo">N</span>
-<span>Naeem<small style="color:#9db0c2">Online Test Preparation</small></span>
-</div>
-<small>Free MCQ practice for competitive examinations in Pakistan.</small>
-</div>
-<small>© <span id="year"></span> Naeem. All rights reserved.</small>
-</div>
-</footer>
-
-<div class="modal-backdrop" id="quizModal" role="dialog" aria-modal="true" aria-label="General Knowledge Mini Test">
-<div class="modal">
-<div class="modal-head">
-<div>
-<b>General Knowledge Mini Test</b>
-<div style="font-size:.78rem;color:#6b7a8d" id="qCount">Question 1 of 5</div>
-</div>
-<div style="display:flex;align-items:center;gap:8px">
-<div class="timer" id="timer" aria-live="off">05:00</div>
-<button class="close" onclick="closeQuiz()" aria-label="Close">×</button>
+<div id="progress"><div id="progressBar"></div></div>
+<div id="questions"></div>
+<div style="text-align:center;margin-top:20px">
+<button onclick="submitTest()">SUBMIT TEST</button>
 </div>
 </div>
 
-<div class="qprogress"><span id="progress"></span></div>
-<div id="quizBody"></div>
+<div class="panel" id="resultArea">
+<h2>Test Result</h2>
+<h1 id="score" style="text-align:center"></h1>
+<p id="percentage" style="text-align:center"></p>
+<p id="summary" style="text-align:center"></p>
+<div id="review"></div>
+<div style="text-align:center;margin-top:22px">
+<button onclick="startTest()">ATTEMPT ANOTHER TEST</button>
 </div>
 </div>
+
+</div>
+
+<footer>© Naeem MCQs | Learn • Practice • Succeed</footer>
 
 <script>
-document.getElementById('year').textContent=new Date().getFullYear();
+const bank = [
+{q:"Which constitutional document first introduced the Objectives Resolution in Pakistan?",o:["1956 Constitution","1949 Resolution","1962 Constitution","1973 Constitution"],a:1,e:"The Objectives Resolution was adopted by Pakistan's Constituent Assembly in March 1949."},
+{q:"Which article of Pakistan's Constitution declares Islam as the state religion?",o:["Article 1","Article 2","Article 5","Article 25"],a:1,e:"Article 2 declares Islam to be the state religion of Pakistan."},
+{q:"Which institution has the constitutional authority to interpret the Constitution of Pakistan?",o:["Federal Cabinet","Supreme Court","National Assembly","Election Commission"],a:1,e:"The Supreme Court is the highest judicial authority and interprets constitutional questions."},
+{q:"The Senate of Pakistan primarily represents:",o:["Population","Provinces equally","Districts","Political parties"],a:1,e:"The Senate provides equal provincial representation, irrespective of population."},
+{q:"Which amendment restored the parliamentary character of Pakistan's Constitution?",o:["8th Amendment","13th Amendment","18th Amendment","21st Amendment"],a:2,e:"The 18th Amendment significantly strengthened parliamentary democracy and provincial autonomy."},
+{q:"Who was the first Governor-General of Pakistan?",o:["Liaquat Ali Khan","Muhammad Ali Jinnah","Khawaja Nazimuddin","Iskander Mirza"],a:1,e:"Muhammad Ali Jinnah became Pakistan's first Governor-General in 1947."},
+{q:"The Lahore Resolution was presented by:",o:["Liaquat Ali Khan","A.K. Fazlul Huq","Allama Iqbal","Chaudhry Rehmat Ali"],a:1,e:"A.K. Fazlul Huq presented the Lahore Resolution on 23 March 1940."},
+{q:"Which city was the first capital of Pakistan?",o:["Lahore","Rawalpindi","Karachi","Islamabad"],a:2,e:"Karachi served as Pakistan's first capital."},
+{q:"Who was Pakistan's first Prime Minister?",o:["Ayub Khan","Liaquat Ali Khan","Muhammad Ali Bogra","Zulfikar Ali Bhutto"],a:1,e:"Liaquat Ali Khan became the first Prime Minister in 1947."},
+{q:"Which Constitution established Pakistan as an Islamic Republic for the first time?",o:["1949","1956","1962","1973"],a:1,e:"The 1956 Constitution formally named the country the Islamic Republic of Pakistan."},
+{q:"Which is the highest mountain in Pakistan?",o:["Nanga Parbat","K2","Broad Peak","Gasherbrum I"],a:1,e:"K2, at 8,611 metres, is Pakistan's highest mountain."},
+{q:"K2 is located in which mountain range?",o:["Himalayas","Hindu Kush","Karakoram","Sulaiman"],a:2,e:"K2 is situated in the Karakoram range."},
+{q:"Which river is the longest in Pakistan?",o:["Jhelum","Chenab","Ravi","Indus"],a:3,e:"The Indus is Pakistan's longest river."},
+{q:"The Indus River originates near:",o:["Lake Victoria","Lake Manasarovar region","Arabian Sea","Caspian Sea"],a:1,e:"The Indus originates in the Tibetan Plateau near Lake Manasarovar."},
+{q:"Which pass connects Pakistan with Afghanistan near Chitral?",o:["Khyber Pass","Bolan Pass","Lowari Pass","Khunjerab Pass"],a:2,e:"Lowari Pass connects Chitral with Dir in Khyber Pakhtunkhwa."},
+{q:"Which Pakistani province has the largest area?",o:["Punjab","Sindh","Balochistan","Khyber Pakhtunkhwa"],a:2,e:"Balochistan is Pakistan's largest province by area."},
+{q:"Which is the largest desert in Pakistan?",o:["Thal","Cholistan","Thar","Kharan"],a:2,e:"The Thar Desert is the largest desert associated with Pakistan."},
+{q:"The Siachen Glacier is situated in which mountain range?",o:["Himalayas","Karakoram","Hindu Kush","Salt Range"],a:1,e:"Siachen Glacier lies in the eastern Karakoram range."},
+{q:"Which dam is built on the River Jhelum?",o:["Tarbela","Warsak","Mangla","Hub"],a:2,e:"Mangla Dam is built on the River Jhelum."},
+{q:"Which sea lies to the south of Pakistan?",o:["Red Sea","Arabian Sea","Black Sea","Mediterranean Sea"],a:1,e:"Pakistan has a coastline along the Arabian Sea."},
 
-const TEST_DURATION = 5 * 60;
-let timeLeft = TEST_DURATION;
-let timerInterval = null;
-let current = 0;
-let answers = {};
-let finished = false;
+{q:"Which is the largest ocean on Earth?",o:["Atlantic","Indian","Arctic","Pacific"],a:3,e:"The Pacific Ocean is the world's largest ocean."},
+{q:"Which strait connects the Persian Gulf with the Gulf of Oman?",o:["Malacca","Hormuz","Bosphorus","Gibraltar"],a:1,e:"The Strait of Hormuz is a strategically important oil shipping route."},
+{q:"Which country has the largest population in the world?",o:["United States","India","China","Indonesia"],a:1,e:"India overtook China as the world's most populous country in 2023."},
+{q:"Which continent contains the greatest number of countries?",o:["Asia","Europe","Africa","South America"],a:2,e:"Africa has the greatest number of internationally recognized sovereign states."},
+{q:"Which is the world's largest landlocked country?",o:["Mongolia","Kazakhstan","Chad","Bolivia"],a:1,e:"Kazakhstan is the world's largest landlocked country by area."},
+{q:"The Equator passes through how many continents?",o:["Two","Three","Four","Five"],a:1,e:"The Equator passes through South America, Africa and Asia."},
+{q:"Which river flows through Baghdad?",o:["Nile","Euphrates","Tigris","Jordan"],a:2,e:"Baghdad is situated on the Tigris River."},
+{q:"Which country is known as the Land of the Rising Sun?",o:["China","Thailand","Japan","South Korea"],a:2,e:"Japan is traditionally known as the Land of the Rising Sun."},
+{q:"Which is the smallest independent country in the world by area?",o:["Monaco","San Marino","Vatican City","Maldives"],a:2,e:"Vatican City is the smallest sovereign state by area."},
+{q:"Which mountain is the highest in Africa?",o:["Mount Kenya","Kilimanjaro","Atlas","Ras Dashen"],a:1,e:"Mount Kilimanjaro in Tanzania is Africa's highest mountain."},
 
-const questions = [
-{
-q:"What is the capital of Pakistan?",
-o:["Karachi","Lahore","Islamabad","Quetta"],
-a:2,
-e:"Islamabad is the capital city of Pakistan."
-},
-{
-q:"What is the national flower of Pakistan?",
-o:["Rose","Jasmine","Tulip","Sunflower"],
-a:1,
-e:"Jasmine (Chambeli) is the national flower of Pakistan."
-},
-{
-q:"Which is the largest province of Pakistan by area?",
-o:["Punjab","Sindh","Khyber Pakhtunkhwa","Balochistan"],
-a:3,
-e:"Balochistan is Pakistan's largest province by area."
-},
-{
-q:"When did Pakistan become independent?",
-o:["14 August 1947","15 August 1947","23 March 1940","11 September 1948"],
-a:0,
-e:"Pakistan became independent on 14 August 1947."
-},
-{
-q:"What is the national language of Pakistan?",
-o:["English","Punjabi","Urdu","Sindhi"],
-a:2,
-e:"Urdu is the national language of Pakistan."
-}
+{q:"The United Nations officially came into existence on:",o:["24 October 1945","10 December 1948","26 June 1945","1 January 1946"],a:0,e:"The UN Charter entered into force on 24 October 1945."},
+{q:"How many permanent members are there in the UN Security Council?",o:["Four","Five","Six","Ten"],a:1,e:"The five permanent members are China, France, Russia, the UK and the USA."},
+{q:"Where is the International Court of Justice located?",o:["Geneva","New York","The Hague","Paris"],a:2,e:"The ICJ is based in the Peace Palace in The Hague, Netherlands."},
+{q:"Which organization is responsible for international public health?",o:["UNESCO","WHO","ILO","WTO"],a:1,e:"The World Health Organization coordinates international public health work."},
+{q:"Where is the headquarters of UNESCO?",o:["London","Paris","Rome","Geneva"],a:1,e:"UNESCO headquarters is located in Paris, France."},
+{q:"Which organization regulates international trade rules?",o:["IMF","World Bank","WTO","UNDP"],a:2,e:"The World Trade Organization deals with global trade rules."},
+{q:"Where is the headquarters of the International Monetary Fund?",o:["Washington, D.C.","Geneva","Vienna","Brussels"],a:0,e:"The IMF headquarters is in Washington, D.C."},
+{q:"Which organization is primarily concerned with labour standards?",o:["ILO","WHO","UNICEF","FAO"],a:0,e:"The International Labour Organization promotes labour rights and standards."},
+{q:"SAARC was established in:",o:["1975","1980","1985","1990"],a:2,e:"SAARC was established in Dhaka in December 1985."},
+{q:"The headquarters of the OIC is located in:",o:["Riyadh","Jeddah","Cairo","Istanbul"],a:1,e:"The Organisation of Islamic Cooperation is headquartered in Jeddah."},
+{q:"Which agreement established the European Union in its modern form?",o:["Treaty of Versailles","Maastricht Treaty","Treaty of Rome","Lisbon Treaty"],a:1,e:"The Maastricht Treaty, signed in 1992, established the European Union."},
+{q:"Which UN agency works primarily for children?",o:["UNICEF","UNHCR","UNIDO","UNEP"],a:0,e:"UNICEF works to protect children's rights and welfare."},
+{q:"Where is the headquarters of the World Bank?",o:["New York","Washington, D.C.","London","Paris"],a:1,e:"The World Bank headquarters is in Washington, D.C."},
+{q:"Which organization coordinates international civil aviation standards?",o:["ICAO","IMO","IATA","ITU"],a:0,e:"The International Civil Aviation Organization establishes international aviation standards."},
+{q:"The headquarters of the International Atomic Energy Agency is in:",o:["Vienna","Geneva","Rome","Berlin"],a:0,e:"The IAEA headquarters is located in Vienna, Austria."},
+
+{q:"Which organelle is known as the powerhouse of the cell?",o:["Ribosome","Nucleus","Mitochondrion","Golgi body"],a:2,e:"Mitochondria produce most of the cell's ATP through cellular respiration."},
+{q:"Which blood group is considered the universal red-cell donor?",o:["AB positive","O negative","A positive","B negative"],a:1,e:"O-negative red blood cells lack A, B and Rh(D) antigens."},
+{q:"Which vitamin is essential for normal blood clotting?",o:["Vitamin A","Vitamin C","Vitamin D","Vitamin K"],a:3,e:"Vitamin K is required for the synthesis of several clotting factors."},
+{q:"Which part of the human brain controls balance and coordination?",o:["Cerebrum","Cerebellum","Medulla","Hypothalamus"],a:1,e:"The cerebellum coordinates movement, balance and posture."},
+{q:"What is the normal pH of pure water at 25°C?",o:["5","6","7","8"],a:2,e:"Pure water is neutral at approximately pH 7 at 25°C."},
+{q:"Which gas is most abundant in Earth's atmosphere?",o:["Oxygen","Nitrogen","Carbon dioxide","Argon"],a:1,e:"Nitrogen makes up approximately 78% of Earth's atmosphere."},
+{q:"Which law explains the relationship between pressure and volume of a gas at constant temperature?",o:["Charles's law","Boyle's law","Newton's law","Ohm's law"],a:1,e:"Boyle's law states that pressure is inversely proportional to volume at constant temperature."},
+{q:"What is the SI unit of electric resistance?",o:["Volt","Ampere","Ohm","Watt"],a:2,e:"Electrical resistance is measured in ohms."},
+{q:"Which particle has no electric charge?",o:["Proton","Electron","Neutron","Positron"],a:2,e:"A neutron has no net electric charge."},
+{q:"Which metal is liquid at ordinary room temperature?",o:["Iron","Mercury","Aluminium","Copper"],a:1,e:"Mercury is liquid at ordinary room temperature."},
+{q:"Which enzyme begins starch digestion in the human mouth?",o:["Pepsin","Trypsin","Salivary amylase","Lipase"],a:2,e:"Salivary amylase begins breaking starch into smaller carbohydrates."},
+{q:"Which organ produces insulin?",o:["Liver","Pancreas","Kidney","Spleen"],a:1,e:"Beta cells in the pancreatic islets produce insulin."},
+{q:"Which layer of the atmosphere contains most weather phenomena?",o:["Stratosphere","Mesosphere","Troposphere","Thermosphere"],a:2,e:"Most clouds and weather occur in the troposphere."},
+{q:"Which planet has the greatest average surface temperature?",o:["Mercury","Venus","Mars","Jupiter"],a:1,e:"Venus has an extremely hot surface due to its dense greenhouse atmosphere."},
+{q:"What is the approximate speed of light in a vacuum?",o:["3 × 10⁶ m/s","3 × 10⁷ m/s","3 × 10⁸ m/s","3 × 10⁹ m/s"],a:2,e:"The speed of light in a vacuum is approximately 299,792,458 metres per second."},
+
+{q:"Who was the founder of the Mughal Empire in India?",o:["Akbar","Humayun","Babur","Shah Jahan"],a:2,e:"Babur established Mughal rule in India after the First Battle of Panipat in 1526."},
+{q:"The Battle of Plassey was fought in:",o:["1757","1764","1857","1707"],a:0,e:"The Battle of Plassey in 1757 marked a major turning point in British expansion in India."},
+{q:"Who was the first woman Prime Minister in the Muslim world?",o:["Indira Gandhi","Benazir Bhutto","Khaleda Zia","Sheikh Hasina"],a:1,e:"Benazir Bhutto became Prime Minister of Pakistan in 1988."},
+{q:"The French Revolution began in:",o:["1776","1789","1815","1848"],a:1,e:"The French Revolution began in 1789."},
+{q:"Who wrote the book 'The Republic'?",o:["Aristotle","Socrates","Plato","Herodotus"],a:2,e:"Plato wrote The Republic, a philosophical work on justice and the ideal state."},
+{q:"Who was the first emperor of Rome?",o:["Julius Caesar","Augustus","Nero","Constantine"],a:1,e:"Augustus became the first Roman emperor."},
+{q:"The Industrial Revolution first began in:",o:["France","Germany","Britain","United States"],a:2,e:"The Industrial Revolution began in Britain in the 18th century."},
+{q:"Who discovered the sea route from Europe to India around the Cape of Good Hope?",o:["Christopher Columbus","Vasco da Gama","Ferdinand Magellan","James Cook"],a:1,e:"Vasco da Gama reached India by sea in 1498."},
+{q:"The Magna Carta was signed in:",o:["1066","1215","1492","1648"],a:1,e:"King John of England agreed to the Magna Carta in 1215."},
+{q:"Who was the first Secretary-General of the United Nations?",o:["Dag Hammarskjöld","Trygve Lie","U Thant","Kurt Waldheim"],a:1,e:"Trygve Lie of Norway became the first UN Secretary-General."},
+
+{q:"What does GDP measure?",o:["Total population","Total value of final goods and services produced within a country","Government tax revenue only","Total exports only"],a:1,e:"Gross Domestic Product measures the value of final goods and services produced within a country's borders during a period."},
+{q:"Inflation refers to:",o:["A fall in general prices","A sustained rise in the general price level","An increase in exports","A reduction in money supply only"],a:1,e:"Inflation is a sustained increase in the general price level."},
+{q:"Which institution generally controls monetary policy in Pakistan?",o:["National Assembly","State Bank of Pakistan","Federal Board of Revenue","Planning Commission"],a:1,e:"The State Bank of Pakistan is responsible for monetary policy."},
+{q:"What is the opportunity cost of a decision?",o:["Its market price","The value of the next best alternative forgone","Its tax amount","Its production cost only"],a:1,e:"Opportunity cost is the value of the best alternative sacrificed."},
+{q:"A budget deficit occurs when:",o:["Revenue exceeds expenditure","Expenditure exceeds revenue","Imports equal exports","Savings exceed investment"],a:1,e:"A budget deficit occurs when government spending exceeds government revenue."},
+{q:"Which tax is generally classified as an indirect tax?",o:["Income tax","Property tax","Sales tax","Wealth tax"],a:2,e:"Sales tax is an indirect tax collected on the sale of goods and services."},
+{q:"The law of demand states that, other things being equal:",o:["Price and quantity demanded move in the same direction","Price and quantity demanded move in opposite directions","Demand never changes","Supply determines all prices"],a:1,e:"Generally, a higher price leads to a lower quantity demanded, all else equal."},
+{q:"What does a trade surplus mean?",o:["Imports exceed exports","Exports exceed imports","Exports equal imports","No international trade"],a:1,e:"A trade surplus occurs when the value of exports exceeds imports."},
+{q:"Which economic system relies primarily on private ownership and market forces?",o:["Command economy","Traditional economy","Market economy","Subsistence economy"],a:2,e:"A market economy relies mainly on private ownership and market coordination."},
+{q:"What is the primary function of a central bank?",o:["Manufacture goods","Conduct monetary policy and manage currency","Collect all income taxes","Run private businesses"],a:1,e:"Central banks conduct monetary policy and perform key currency and financial-system functions."},
+
+{q:"Which article of Pakistan's Constitution guarantees equality of citizens?",o:["Article 8","Article 19","Article 25","Article 63"],a:2,e:"Article 25 provides for equality of citizens and equal protection of law."},
+{q:"Fundamental Rights in Pakistan's Constitution are mainly contained in:",o:["Part I","Part II, Chapter 1","Part III","Part V"],a:1,e:"Fundamental Rights are contained in Part II, Chapter 1 of the Constitution."},
+{q:"Which article protects freedom of speech in Pakistan?",o:["Article 9","Article 14","Article 19","Article 25"],a:2,e:"Article 19 guarantees freedom of speech and expression subject to constitutional restrictions."},
+{q:"Which constitutional article deals with the right to education for children aged 5 to 16?",o:["Article 19A","Article 25A","Article 27","Article 37"],a:1,e:"Article 25A makes free and compulsory education a constitutional right for children aged 5 to 16."},
+{q:"The Council of Common Interests is provided under which article?",o:["Article 140A","Article 153","Article 160","Article 175"],a:1,e:"Article 153 establishes the Council of Common Interests."},
+{q:"Which institution conducts general elections in Pakistan?",o:["Supreme Court","Senate","Election Commission of Pakistan","Federal Cabinet"],a:2,e:"The Election Commission of Pakistan organizes and conducts elections."},
+{q:"The National Finance Commission is established under:",o:["Article 153","Article 160","Article 175","Article 184"],a:1,e:"Article 160 provides for the National Finance Commission."},
+{q:"Which article deals with the appointment of the Chief Election Commissioner?",o:["Article 213","Article 224","Article 243","Article 248"],a:0,e:"Article 213 deals with the appointment of the Chief Election Commissioner."},
+{q:"The Constitution of Pakistan was adopted on:",o:["23 March 1956","14 August 1973","10 April 1973","25 December 1972"],a:2,e:"The National Assembly passed the Constitution on 10 April 1973; it came into force on 14 August 1973."},
+{q:"How many schedules were originally included in the 1973 Constitution?",o:["Four","Five","Six","Seven"],a:1,e:"The original 1973 Constitution contained five schedules."}
 ];
 
+// Shuffle function
+function shuffle(array){
+ let a=[...array];
+ for(let i=a.length-1;i>0;i--){
+  let j=Math.floor(Math.random()*(i+1));
+  [a[i],a[j]]=[a[j],a[i]];
+ }
+ return a;
+}
+
+let selected=[];
+let answers={};
+let timeLeft=300;
+let timerInterval=null;
+let submitted=false;
+
+function startTest(){
+ clearInterval(timerInterval);
+ submitted=false;
+ answers={};
+ timeLeft=300;
+
+ // Generate a fresh random set.
+ selected=shuffle(bank).slice(0,20);
+
+ // Avoid repeating the exact previous set in this browser.
+ const key="naeem_mcq_previous_set";
+ let previous=localStorage.getItem(key);
+ let signature=selected.map(x=>bank.indexOf(x)).sort((a,b)=>a-b).join(",");
+ let tries=0;
+
+ while(signature===previous && tries<10){
+  selected=shuffle(bank).slice(0,20);
+  signature=selected.map(x=>bank.indexOf(x)).sort((a,b)=>a-b).join(",");
+  tries++;
+ }
+ localStorage.setItem(key,signature);
+
+ document.getElementById("startArea").style.display="none";
+ document.getElementById("resultArea").style.display="none";
+ document.getElementById("testArea").style.display="block";
+
+ renderQuestions();
+ updateTimer();
+ timerInterval=setInterval(updateTimer,1000);
+ window.scrollTo(0,0);
+}
+
+function renderQuestions(){
+ let html="";
+ selected.forEach((item,index)=>{
+  html+=`
+  <div class="question">
+   <h3>${index+1}. ${item.q}</h3>
+   ${item.o.map((option,j)=>`
+    <label class="option">
+     <input type="radio" name="q${index}" value="${j}" onchange="saveAnswer(${index},${j})">
+     ${String.fromCharCode(65+j)}. ${option}
+    </label>
+   `).join("")}
+  </div>`;
+ });
+ document.getElementById("questions").innerHTML=html;
+ updateProgress();
+}
+
+function saveAnswer(q,a){
+ answers[q]=a;
+ updateProgress();
+}
+
+function updateProgress(){
+ let count=Object.keys(answers).length;
+ document.getElementById("attempted").textContent=count;
+ document.getElementById("progressBar").style.width=(count/20*100)+"%";
+}
+
 function updateTimer(){
-const minutes = Math.floor(timeLeft / 60);
-const seconds = timeLeft % 60;
-const timer = document.getElementById('timer');
+ if(submitted)return;
 
-timer.textContent =
-String(minutes).padStart(2,'0') + ':' +
-String(seconds).padStart(2,'0');
+ let minutes=Math.floor(timeLeft/60);
+ let seconds=timeLeft%60;
+ let timer=document.getElementById("timer");
 
-timer.classList.remove('warning','danger');
+ timer.textContent=
+ String(minutes).padStart(2,"0")+":"+
+ String(seconds).padStart(2,"0");
 
-if(timeLeft <= 60 && timeLeft > 20){
-timer.classList.add('warning');
-}
-else if(timeLeft <= 20){
-timer.classList.add('danger');
-}
-}
+ if(timeLeft<=60)timer.classList.add("danger");
+ else timer.classList.remove("danger");
 
-function startTimer(){
-clearInterval(timerInterval);
-timeLeft = TEST_DURATION;
-updateTimer();
-
-timerInterval = setInterval(function(){
-if(finished) return;
-
-timeLeft--;
-updateTimer();
-
-if(timeLeft <= 0){
-timeLeft = 0;
-updateTimer();
-finishQuiz(true);
-}
-},1000);
+ if(timeLeft<=0){
+  clearInterval(timerInterval);
+  submitTest(true);
+  return;
+ }
+ timeLeft--;
 }
 
-function openQuiz(){
-current = 0;
-answers = {};
-finished = false;
+function submitTest(auto=false){
+ if(submitted)return;
 
-document.getElementById('quizModal').classList.add('open');
+ if(!auto && !confirm("Are you sure you want to submit your test?"))return;
 
-startTimer();
-renderQuestion();
+ submitted=true;
+ clearInterval(timerInterval);
+
+ let correct=0;
+ let review="";
+
+ selected.forEach((item,index)=>{
+  let userAnswer=answers[index];
+  let isCorrect=userAnswer===item.a;
+  if(isCorrect)correct++;
+
+  review+=`
+  <div class="review">
+   <strong>Q${index+1}. ${item.q}</strong><br>
+   Your answer:
+   <span class="${isCorrect?'correct':'wrong'}">
+    ${userAnswer===undefined?'Not attempted':item.o[userAnswer]}
+   </span><br>
+   Correct answer:
+   <span class="correct">${item.o[item.a]}</span><br>
+   <strong>Explanation:</strong> ${item.e}
+  </div>`;
+ });
+
+ let wrong=20-correct;
+ let percentage=(correct/20)*100;
+
+ document.getElementById("testArea").style.display="none";
+ document.getElementById("resultArea").style.display="block";
+
+ document.getElementById("score").textContent=correct+" / 20";
+ document.getElementById("percentage").textContent="Percentage: "+percentage+"%";
+ document.getElementById("summary").innerHTML=
+ "Correct: "+correct+" | Incorrect / Unattempted: "+wrong+
+ (auto?"<br><strong>Time is over. Test automatically submitted.</strong>":"<br>Test submitted successfully.");
+
+ document.getElementById("review").innerHTML=review;
+ window.scrollTo(0,0);
 }
-
-function closeQuiz(){
-clearInterval(timerInterval);
-timerInterval = null;
-document.getElementById('quizModal').classList.remove('open');
-}
-
-function renderQuestion(){
-const q = questions[current];
-
-document.getElementById('qCount').textContent =
-`Question ${current+1} of ${questions.length}`;
-
-document.getElementById('progress').style.width =
-((current+1)/questions.length*100)+'%';
-
-document.getElementById('quizBody').innerHTML =
-`<div class="question">${current+1}. ${q.q}</div>`+
-
-q.o.map((v,i)=>
-`<button class="answer ${answers[current]===i?'selected':''}"
-onclick="choose(${i})">${String.fromCharCode(65+i)}. ${v}</button>`
-).join('')+
-
-`<div class="quiz-actions">
-<button class="btn alt" onclick="previous()" ${current===0?'disabled':''}>← Previous</button>
-<button class="btn" onclick="${current===questions.length-1?'finishQuiz()':'next()'}">${current===questions.length-1?'Submit test':'Next →'}</button>
-</div>`;
-}
-
-function choose(i){
-if(finished) return;
-answers[current] = i;
-renderQuestion();
-}
-
-function next(){
-if(current < questions.length-1){
-current++;
-renderQuestion();
-}
-}
-
-function previous(){
-if(current > 0){
-current--;
-renderQuestion();
-}
-}
-
-function finishQuiz(timeExpired=false){
-if(finished) return;
-
-finished = true;
-clearInterval(timerInterval);
-timerInterval = null;
-
-let score = questions.reduce(
-(s,q,i)=>s+(answers[i]===q.a?1:0),0
-);
-
-document.getElementById('qCount').textContent = 'Test completed';
-document.getElementById('progress').style.width = '100%';
-
-const timer = document.getElementById('timer');
-
-if(timeExpired){
-timer.textContent = '00:00';
-timer.classList.remove('warning');
-timer.classList.add('danger');
-}
-else{
-const minutes = Math.floor(timeLeft/60);
-const seconds = timeLeft%60;
-timer.textContent =
-String(minutes).padStart(2,'0')+':' +
-String(seconds).padStart(2,'0');
-}
-
-document.getElementById('quizBody').innerHTML =
-(timeExpired
-?'<div class="time-message">Time is up! Your test has been submitted automatically.</div>'
-:'')+
-
-`<div class="result">
-<strong>${score}/${questions.length}</strong>
-<b>Your score</b>
-<p>You answered ${score} correctly out of ${questions.length} questions.</p>
-</div>
-<h3>Answer review</h3>`+
-
-questions.map((q,i)=>
-`<div style="padding:12px 0;border-bottom:1px solid #e5ebf1">
-<b>${i+1}. ${q.q}</b>
-<div style="font-size:.88rem;color:${answers[i]===q.a?'#138064':'#b44'};margin:5px 0">
-Your answer: ${answers[i]===undefined?'Not answered':q.o[answers[i]]}
-</div>
-<div style="font-size:.88rem;color:#138064">
-Correct answer: ${q.o[q.a]}
-</div>
-<div style="font-size:.82rem;color:#68798b">${q.e}</div>
-</div>`
-).join('')+
-
-`<div class="quiz-actions">
-<button class="btn alt" onclick="openQuiz()">Retake test</button>
-<button class="btn" onclick="closeQuiz()">Close</button>
-</div>`;
-}
-
-document.getElementById('quizModal').addEventListener('click',function(e){
-if(e.target.id==='quizModal'){
-closeQuiz();
-}
-});
-
-document.addEventListener('keydown',function(e){
-if(e.key==='Escape'){
-closeQuiz();
-}
-});
 </script>
-
 </body>
 </html>
