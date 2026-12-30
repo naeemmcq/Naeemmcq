@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Naeem — free online MCQ tests and competitive examination preparation in Pakistan.">
+<title>Naeem | Online Test Preparation</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--cyan:#20b8b0;--ink:#172536;--muted:#65758a;--bg:#f4f7fb;--line:#e2e9f1;--white:#fff;--gold:#f5b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 36px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;font-size:1.35rem;letter-spacing:-.5px;color:var(--navy)}
+.logo{height:42px;width:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-weight:900}
+.brand small{display:block;font-size:.64rem;color:var(--muted);font-weight:650;letter-spacing:.7px;text-transform:uppercase;margin-top:-3px}
+nav{display:flex;gap:25px;color:#506176;font-size:.92rem;font-weight:650}nav a:hover{color:var(--blue)}
+.navbtn,.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 17px;font-weight:750;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:8px}
+.navbtn:hover,.btn:hover{background:#0e548d}.btn.alt{background:#e9f3fb;color:var(--blue)}.btn.alt:hover{background:#d9eaf8}
+.hero{background:radial-gradient(circle at 82% 12%,#1b678a 0,transparent 29%),linear-gradient(120deg,#10243a,#153d5c 60%,#116b78);color:white;padding:72px 0 64px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+.eyebrow{color:#8ce5df;text-transform:uppercase;letter-spacing:1.7px;font-size:.76rem;font-weight:850}
+h1{font-size:clamp(2.35rem,5vw,4.1rem);line-height:1.08;letter-spacing:-2px;margin:14px 0 18px;max-width:700px}
+.hero p{color:#d4e1ed;font-size:1.08rem;max-width:600px;margin:0 0 26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{padding:13px 20px}.hero .btn.alt{background:#ffffff18;color:#fff;border:1px solid #ffffff3b}
+.hero-card{background:#fff;color:var(--ink);padding:22px;border-radius:20px;box-shadow:0 22px 60px #07182755;transform:rotate(1deg)}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.pill{background:#e8f7f5;color:#128078;border-radius:99px;padding:5px 10px;font-size:.72rem;font-weight:800}
+.mini-q{font-weight:800;margin:8px 0 14px}.choice{border:1px solid var(--line);border-radius:9px;padding:9px 11px;margin:7px 0;color:#536276;font-size:.87rem}.choice.good{border-color:#9bd9c8;background:#effaf6;color:#14785d}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}.stat{border-top:1px solid #ffffff35;padding-top:13px}.stat strong{font-size:1.4rem;display:block}.stat span{font-size:.78rem;color:#c7d7e4}
+section{padding:58px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}.section-head h2{font-size:1.8rem;letter-spacing:-.7px;margin:0;color:var(--navy)}.section-head p{margin:5px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile,.test-card,.feature{background:#fff;border:1px solid var(--line);border-radius:15px;padding:19px;transition:.18s}
+.tile:hover,.test-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #193b5810;border-color:#c7d9e9}
+.tile-icon{height:42px;width:42px;border-radius:12px;background:#eaf3fb;color:var(--blue);display:grid;place-items:center;font-size:1.2rem;font-weight:900;margin-bottom:13px}
+.tile h3,.test-card h3{margin:0 0 5px;font-size:1.02rem}.tile p,.test-card p{margin:0;color:var(--muted);font-size:.86rem}
+.test-meta{display:flex;gap:14px;color:var(--muted);font-size:.78rem;margin:15px 0}
+.test-card .btn{width:100%;padding:10px}
+.ad-slot{border:1.5px dashed #b9c8d7;background:#edf2f7;border-radius:12px;min-height:92px;display:grid;place-items:center;color:#8291a3;font-size:.8rem;letter-spacing:.4px;margin:24px 0}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.feature{padding:17px}.feature b{display:block;margin:8px 0 4px}.feature p{margin:0;color:var(--muted);font-size:.83rem}
+.cta{background:linear-gradient(110deg,#e8f4fc,#e9f8f5);border:1px solid #d6e9f1;border-radius:20px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{margin:0;color:var(--navy)}.cta p{margin:5px 0 0;color:var(--muted)}
+footer{background:#10243a;color:#d3dfeb;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot small{color:#9db0c2}
+.modal-backdrop{display:none;position:fixed;inset:0;background:#061523b8;z-index:30;padding:18px;align-items:center;justify-content:center}.modal-backdrop.open{display:flex}.modal{width:min(620px,100%);background:#fff;border-radius:18px;padding:23px;max-height:90vh;overflow:auto}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:#edf2f7;border-radius:9px;padding:8px 12px;cursor:pointer;font-size:1.1rem}.qprogress{height:7px;background:#e7edf3;border-radius:8px;overflow:hidden;margin:12px 0 20px}.qprogress span{display:block;height:100%;width:20%;background:var(--cyan)}.question{font-weight:800;font-size:1.1rem;margin-bottom:15px}.answer{display:block;width:100%;text-align:left;border:1px solid var(--line);background:white;border-radius:10px;padding:12px;margin:8px 0;cursor:pointer;color:var(--ink)}.answer:hover{border-color:var(--blue);background:#f4f9fd}.answer.selected{border-color:var(--blue);background:#eaf3fb}.answer.correct{border-color:#62b99b;background:#eefaf5}.answer.wrong{border-color:#e39b9b;background:#fff3f3}.quiz-actions{display:flex;justify-content:space-between;gap:10px;margin-top:18px}.result{background:#eef8f5;border-radius:12px;padding:18px;text-align:center}.result strong{font-size:2rem;color:#138064;display:block}
+@media(max-width:800px){nav{display:none}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:460px}.grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}.hero{padding:52px 0}.stats{gap:8px}.stat strong{font-size:1.15rem}.section-head{align-items:start;flex-direction:column}.cta,.foot{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="logo">N</span><span>Naeem<small>Online Test Preparation</small></span></a>
+  <nav><a href="#categories">Subjects</a><a href="#tests">Mock Tests</a><a href="#features">Features</a><a href="#about">About</a></nav>
+  <a class="navbtn" href="#tests">Start Practice&nbsp; →</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Learn • Practice • Succeed</div>
+    <h1>Prepare smarter.<br>Perform better.</h1>
+    <p>Free online MCQ practice and mock tests for Pakistan's competitive examinations and government jobs. Build confidence, one question at a time.</p>
+    <div class="hero-actions"><a class="btn" href="#tests">Explore free tests →</a><a class="btn alt" href="#categories">Browse subjects</a></div>
+    <div class="stats"><div class="stat"><strong>100% Free</strong><span>Test access</span></div><div class="stat"><strong>Anytime</strong><span>Practice online</span></div><div class="stat"><strong>All devices</strong><span>Mobile friendly</span></div></div>
+  </div>
+  <div class="hero-card"><div class="card-top"><b>Quick practice</b><span class="pill">Sample MCQ</span></div><div style="font-size:.78rem;color:#738399">GENERAL KNOWLEDGE</div><div class="mini-q">Which is the national flower of Pakistan?</div><div class="choice">A. Rose</div><div class="choice good">B. Jasmine ✓</div><div class="choice">C. Sunflower</div><div class="choice">D. Tulip</div><div style="font-size:.75rem;color:#8492a2;margin-top:12px">Practice questions with answers and explanations.</div></div>
+</div></section>
+<section id="categories"><div class="wrap"><div class="section-head"><div><h2>Explore subjects</h2><p>Strengthen your concepts across important exam subjects.</p></div></div>
+<div class="grid">
+  <a class="tile" href="#tests"><div class="tile-icon">EN</div><h3>English</h3><p>Grammar, vocabulary, synonyms and comprehension.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">GK</div><h3>General Knowledge</h3><p>World facts, organisations and important information.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">PK</div><h3>Pakistan Studies</h3><p>History, geography, constitution and institutions.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">IS</div><h3>Islamic Studies</h3><p>Islamic history, beliefs and general information.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">ES</div><h3>Everyday Science</h3><p>Physics, chemistry, biology and daily science.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">MA</div><h3>Mathematics</h3><p>Arithmetic, algebra, percentages and reasoning.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">IT</div><h3>Computer Science</h3><p>Computer basics, software, hardware and IT.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">CA</div><h3>Current Affairs</h3><p>National and international developments.</p></a>
+  <a class="tile" href="#tests"><div class="tile-icon">PD</div><h3>Pedagogy</h3><p>Teaching methods, learning theories and assessment.</p></a>
+</div></div></section>
+<div class="wrap"><div class="ad-slot">ADVERTISEMENT SPACE · Ad network placement can be added after approval</div></div>
+<section id="tests" style="padding-top:25px"><div class="wrap"><div class="section-head"><div><h2>Free practice tests</h2><p>Try a sample test now. More exam-specific tests can be added from the admin panel.</p></div></div>
+<div class="grid">
+  <div class="test-card"><span class="pill">BPSC preparation</span><h3 style="margin-top:12px">General Knowledge Mini Test</h3><p>Test your basic general knowledge.</p><div class="test-meta"><span>5 questions</span><span>5 minutes</span><span>Free</span></div><button class="btn" onclick="openQuiz()">Start test →</button></div>
+  <div class="test-card"><span class="pill">English</span><h3 style="margin-top:12px">English Vocabulary Practice</h3><p>Improve synonyms and word knowledge.</p><div class="test-meta"><span>Coming soon</span><span>Free</span></div><button class="btn alt" onclick="alert('This test will be added in the next development phase.')">Coming soon</button></div>
+  <div class="test-card"><span class="pill">Pakistan Studies</span><h3 style="margin-top:12px">Pakistan Studies Practice</h3><p>Revise history and constitutional topics.</p><div class="test-meta"><span>Coming soon</span><span>Free</span></div><button class="btn alt" onclick="alert('This test will be added in the next development phase.')">Coming soon</button></div>
+</div></div></section>
+<section id="features"><div class="wrap"><div class="section-head"><div><h2>Built for focused preparation</h2><p>Simple tools to make daily practice more effective.</p></div></div>
+<div class="feature-grid">
+  <div class="feature"><div class="tile-icon">◷</div><b>Timed tests</b><p>Practice under exam-style time limits.</p></div>
+  <div class="feature"><div class="tile-icon">✓</div><b>Instant results</b><p>See your score when you finish.</p></div>
+  <div class="feature"><div class="tile-icon">▤</div><b>Explanations</b><p>Understand why an answer is correct.</p></div>
+  <div class="feature"><div class="tile-icon">↗</div><b>Progress tracking</b><p>Student accounts and history planned.</p></div>
+</div></div></section>
+<section id="about" style="padding-top:0"><div class="wrap"><div class="cta"><div><h2>Your preparation starts here.</h2><p>Practice consistently. Improve confidently. Keep every test free.</p></div><a class="btn" href="#tests">Take a free test →</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><div class="brand" style="color:white"><span class="logo">N</span><span>Naeem<small style="color:#9db0c2">Online Test Preparation</small></span></div><small>Free MCQ practice for competitive examinations in Pakistan.</small></div><small>© <span id="year"></span> Naeem. All rights reserved.</small></div></footer>
+<div class="modal-backdrop" id="quizModal" role="dialog" aria-modal="true" aria-label="General Knowledge Mini Test"><div class="modal">
+  <div class="modal-head"><div><b>General Knowledge Mini Test</b><div style="font-size:.78rem;color:#6b7a8d" id="qCount">Question 1 of 5</div></div><button class="close" onclick="closeQuiz()" aria-label="Close">×</button></div>
+  <div class="qprogress"><span id="progress"></span></div><div id="quizBody"></div>
+</div></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const questions=[
+ {q:"What is the capital of Pakistan?",o:["Karachi","Lahore","Islamabad","Quetta"],a:2,e:"Islamabad is the capital city of Pakistan."},
+ {q:"What is the national flower of Pakistan?",o:["Rose","Jasmine","Tulip","Sunflower"],a:1,e:"Jasmine (Chambeli) is the national flower of Pakistan."},
+ {q:"Which is the largest province of Pakistan by area?",o:["Punjab","Sindh","Khyber Pakhtunkhwa","Balochistan"],a:3,e:"Balochistan is Pakistan's largest province by area."},
+ {q:"When did Pakistan become independent?",o:["14 August 1947","15 August 1947","23 March 1940","11 September 1948"],a:0,e:"Pakistan became independent on 14 August 1947."},
+ {q:"What is the national language of Pakistan?",o:["English","Punjabi","Urdu","Sindhi"],a:2,e:"Urdu is the national language of Pakistan."}
+];
+let current=0,answers={},finished=false;
+function openQuiz(){current=0;answers={};finished=false;document.getElementById('quizModal').classList.add('open');renderQuestion()}
+function closeQuiz(){document.getElementById('quizModal').classList.remove('open')}
+function renderQuestion(){
+ const q=questions[current];document.getElementById('qCount').textContent=`Question ${current+1} of ${questions.length}`;
+ document.getElementById('progress').style.width=((current+1)/questions.length*100)+'%';
+ document.getElementById('quizBody').innerHTML=`<div class="question">${current+1}. ${q.q}</div>`+
+ q.o.map((v,i)=>`<button class="answer ${answers[current]===i?'selected':''}" onclick="choose(${i})">${String.fromCharCode(65+i)}. ${v}</button>`).join('')+
+ `<div class="quiz-actions"><button class="btn alt" onclick="previous()" ${current===0?'disabled':''}>← Previous</button><button class="btn" onclick="${current===questions.length-1?'finishQuiz()':'next()'}">${current===questions.length-1?'Submit test':'Next →'}</button></div>`;
+}
+function choose(i){answers[current]=i;renderQuestion()}
+function next(){if(current<questions.length-1){current++;renderQuestion()}}
+function previous(){if(current>0){current--;renderQuestion()}}
+function finishQuiz(){
+ let score=questions.reduce((s,q,i)=>s+(answers[i]===q.a?1:0),0);finished=true;
+ document.getElementById('qCount').textContent='Test completed';
+ document.getElementById('progress').style.width='100%';
+ document.getElementById('quizBody').innerHTML=`<div class="result"><strong>${score}/${questions.length}</strong><b>Your score</b><p>You answered ${score} correctly out of ${questions.length} questions.</p></div><h3>Answer review</h3>`+
+ questions.map((q,i)=>`<div style="padding:12px 0;border-bottom:1px solid #e5ebf1"><b>${i+1}. ${q.q}</b><div style="font-size:.88rem;color:${answers[i]===q.a?'#138064':'#b44'};margin:5px 0">Your answer: ${answers[i]===undefined?'Not answered':q.o[answers[i]]}</div><div style="font-size:.88rem;color:#138064">Correct answer: ${q.o[q.a]}</div><div style="font-size:.82rem;color:#68798b">${q.e}</div></div>`).join('')+
+ `<div class="quiz-actions"><button class="btn alt" onclick="openQuiz()">Retake test</button><button class="btn" onclick="closeQuiz()">Close</button></div>`;
+}
+document.getElementById('quizModal').addEventListener('click',e=>{if(e.target.id==='quizModal')closeQuiz()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuiz()});
+</script>
+</body></html>
