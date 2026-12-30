@@ -134,13 +134,14 @@ function renderSubjects(){
 const grid=document.getElementById('subjectGrid');
 grid.innerHTML='';
 subjects.forEach((s,i)=>{
-const active=i===0;
+const active=i<2;
+  
 const div=document.createElement('div');
 div.className='subject';
 div.innerHTML=`
 <h3>${s}</h3>
 <p>${active?'Conceptual MCQs and timed practice tests.':'Question bank is being prepared.'}</p>
-<button class="btn ${active?'':'coming'}" ${active?'onclick="startTest()"':'disabled'}>
+<button class="btn ${active?'':'coming'}" ${active?`onclick="startTest('${s}')"`:'disabled'}
 ${active?'Start Test':'Coming Soon'}
 </button>`;
 grid.appendChild(div);
@@ -190,28 +191,131 @@ const bank=[
 {q:"The institution of Waqf traditionally supports:",o:["Public and charitable purposes","Private speculation only","Military conquest only","Tax evasion"],a:0,e:"Waqf dedicates assets for continuing public or charitable benefit."},
 {q:"Which principle is central to Islamic business ethics?",o:["Fraudulent pricing","Honesty and fairness","Hoarding essentials","Exploitation"],a:1,e:"Honesty, fairness and mutual consent are central to ethical trade."}
 ];
+const pakistanBank = [
+{q:"The Two-Nation Theory primarily distinguished Muslims and Hindus on the basis of:",o:["Language only","Religion and distinct historical-cultural identity","Geographical location","Economic class"],a:1,e:"The Two-Nation Theory recognised Muslims and Hindus as distinct nations with separate religious and cultural identities."},
+
+{q:"Who presented the Allahabad Address in 1930?",o:["Sir Syed Ahmad Khan","Allama Muhammad Iqbal","Muhammad Ali Jinnah","Liaquat Ali Khan"],a:1,e:"Allama Iqbal presented the Allahabad Address in 1930."},
+
+{q:"The Allahabad Address is historically significant because it:",o:["Demanded immediate independence","Outlined the idea of a consolidated Muslim political unit in north-western India","Announced the Cabinet Mission Plan","Established the Muslim League"],a:1,e:"Iqbal proposed a consolidated Muslim-majority political unit in north-western India."},
+
+{q:"The Lahore Resolution was passed in:",o:["1930","1935","1940","1946"],a:2,e:"The Lahore Resolution was adopted on 23 March 1940."},
+
+{q:"Who presided over the Lahore session of the Muslim League in 1940?",o:["Liaquat Ali Khan","Muhammad Ali Jinnah","A.K. Fazlul Huq","Allama Iqbal"],a:1,e:"Muhammad Ali Jinnah presided over the historic Lahore session."},
+
+{q:"The Lahore Resolution was moved by:",o:["A.K. Fazlul Huq","Chaudhry Khaliquzzaman","Liaquat Ali Khan","Huseyn Shaheed Suhrawardy"],a:0,e:"A.K. Fazlul Huq moved the Lahore Resolution."},
+
+{q:"The Simla Deputation of 1906 was led by:",o:["Nawab Salimullah","Sir Aga Khan III","Sir Syed Ahmad Khan","Muhammad Ali Jinnah"],a:1,e:"Sir Aga Khan III led the Simla Deputation."},
+
+{q:"The All-India Muslim League was established in 1906 at:",o:["Lahore","Delhi","Dhaka","Aligarh"],a:2,e:"The Muslim League was founded at Dhaka in December 1906."},
+
+{q:"The main political demand of the Simla Deputation was:",o:["Separate electorates for Muslims","Complete independence","A separate Muslim state","Abolition of provincial governments"],a:0,e:"The deputation demanded separate electorates and adequate Muslim representation."},
+
+{q:"The Aligarh Movement primarily aimed to:",o:["Promote armed resistance","Modernise Muslim education and social conditions","Establish a separate country immediately","End English education"],a:1,e:"Sir Syed's movement promoted modern education and social reform among Muslims."},
+
+{q:"Who founded the Muhammadan Anglo-Oriental College at Aligarh?",o:["Allama Iqbal","Sir Syed Ahmad Khan","Nawab Salimullah","Maulana Muhammad Ali Jauhar"],a:1,e:"Sir Syed Ahmad Khan founded the institution in 1875."},
+
+{q:"The MAO College eventually developed into:",o:["Punjab University","Aligarh Muslim University","University of Karachi","Jamia Millia Islamia"],a:1,e:"It became Aligarh Muslim University in 1920."},
+
+{q:"The Nehru Report was published in:",o:["1919","1928","1930","1935"],a:1,e:"The Nehru Report was published in 1928."},
+
+{q:"Jinnah's Fourteen Points were formulated mainly in response to:",o:["Lahore Resolution","Nehru Report","Cabinet Mission Plan","Mountbatten Plan"],a:1,e:"Jinnah presented his Fourteen Points in 1929 in response to the Nehru Report."},
+
+{q:"Which plan proposed a grouping of provinces into sections in British India?",o:["Cripps Mission","Cabinet Mission Plan","Wavell Plan","August Offer"],a:1,e:"The Cabinet Mission Plan of 1946 proposed provincial groupings."},
+
+{q:"The 3 June Plan is associated with:",o:["The creation of separate electorates","The partition of British India","The establishment of the Muslim League","The Khilafat Movement"],a:1,e:"The 3 June 1947 Plan announced the partition framework."},
+
+{q:"Who was the last Viceroy of British India?",o:["Lord Wavell","Lord Mountbatten","Lord Curzon","Lord Irwin"],a:1,e:"Lord Mountbatten was the last Viceroy of British India."},
+
+{q:"Pakistan came into existence on:",o:["14 August 1947","15 August 1947","23 March 1940","26 January 1950"],a:0,e:"Pakistan became independent on 14 August 1947."},
+
+{q:"Who was the first Governor-General of Pakistan?",o:["Liaquat Ali Khan","Muhammad Ali Jinnah","Khawaja Nazimuddin","Ghulam Muhammad"],a:1,e:"Muhammad Ali Jinnah became Pakistan's first Governor-General."},
+
+{q:"Who was Pakistan's first Prime Minister?",o:["Muhammad Ali Jinnah","Liaquat Ali Khan","Khawaja Nazimuddin","Ayub Khan"],a:1,e:"Liaquat Ali Khan was the first Prime Minister."},
+
+{q:"The Objectives Resolution was passed on:",o:["12 March 1949","23 March 1956","14 August 1947","8 June 1962"],a:0,e:"The Constituent Assembly adopted the Objectives Resolution on 12 March 1949."},
+
+{q:"Who presented the Objectives Resolution?",o:["Muhammad Ali Jinnah","Liaquat Ali Khan","Iskander Mirza","Ayub Khan"],a:1,e:"Prime Minister Liaquat Ali Khan presented the resolution."},
+
+{q:"Pakistan's first constitution was enforced in:",o:["1949","1956","1962","1973"],a:1,e:"The first Constitution came into force on 23 March 1956."},
+
+{q:"Under the 1956 Constitution, Pakistan was declared a:",o:["Monarchy","Federal Islamic Republic","Unitary monarchy","Presidential kingdom"],a:1,e:"The 1956 Constitution declared Pakistan an Islamic Republic with a parliamentary system."},
+
+{q:"The Constitution of 1962 introduced which system of government?",o:["Parliamentary","Presidential","Confederal","Absolute monarchy"],a:1,e:"The 1962 Constitution established a presidential system."},
+
+{q:"The present Constitution of Pakistan was adopted in:",o:["1956","1962","1973","1985"],a:2,e:"The Constitution was adopted on 10 April 1973 and came into force on 14 August 1973."},
+
+{q:"The 1973 Constitution originally established a:",o:["Presidential system","Parliamentary system","Monarchical system","Confederal system"],a:1,e:"The 1973 Constitution established a parliamentary form of government."},
+
+{q:"The Eighteenth Constitutional Amendment is particularly important for:",o:["Abolishing the Senate","Devolution of powers to provinces","Ending the parliamentary system","Abolishing provincial assemblies"],a:1,e:"The 18th Amendment significantly strengthened provincial autonomy."},
+
+{q:"Which constitutional article declares Islam the state religion of Pakistan?",o:["Article 2","Article 6","Article 25","Article 48"],a:0,e:"Article 2 declares Islam the state religion."},
+
+{q:"The Council of Common Interests is primarily concerned with:",o:["Foreign diplomacy only","Federal-provincial coordination on shared matters","Judicial appointments","Election campaigning"],a:1,e:"The CCI addresses matters involving the federation and provinces."},
+
+{q:"Which is the highest mountain peak in Pakistan?",o:["Nanga Parbat","K2","Broad Peak","Rakaposhi"],a:1,e:"K2, at 8,611 metres, is Pakistan's highest peak."},
+
+{q:"K2 is located in which mountain range?",o:["Himalaya","Hindu Kush","Karakoram","Sulaiman"],a:2,e:"K2 is part of the Karakoram range."},
+
+{q:"The Indus River ultimately drains into the:",o:["Bay of Bengal","Arabian Sea","Red Sea","Caspian Sea"],a:1,e:"The Indus flows into the Arabian Sea."},
+
+{q:"Which river is the longest river of Pakistan?",o:["Jhelum","Chenab","Indus","Ravi"],a:2,e:"The Indus is the longest river of Pakistan."},
+
+{q:"Tarbela Dam is constructed on the:",o:["Jhelum River","Indus River","Chenab River","Ravi River"],a:1,e:"Tarbela Dam is built on the Indus River."},
+
+{q:"Mangla Dam is constructed on the:",o:["Jhelum River","Indus River","Sutlej River","Kabul River"],a:0,e:"Mangla Dam is built on the Jhelum River."},
+
+{q:"The Khyber Pass connects Pakistan with:",o:["Iran","Afghanistan","China","India"],a:1,e:"The historic Khyber Pass connects the Peshawar region with Afghanistan."},
+
+{q:"The Thar Desert is mainly located in:",o:["Balochistan","Sindh","Khyber Pakhtunkhwa","Gilgit-Baltistan"],a:1,e:"The Thar Desert is predominantly located in southeastern Sindh."},
+
+{q:"The Sui gas field is located in:",o:["Sindh","Punjab","Balochistan","Khyber Pakhtunkhwa"],a:2,e:"The Sui gas field is in Dera Bugti district, Balochistan."},
+
+{q:"Which institution is responsible for monetary policy in Pakistan?",o:["FBR","State Bank of Pakistan","Planning Commission","SECP"],a:1,e:"The State Bank of Pakistan is the central bank and conducts monetary policy."},
+
+{q:"The Indus Waters Treaty was signed in:",o:["1947","1956","1960","1973"],a:2,e:"The Indus Waters Treaty between India and Pakistan was signed in 1960."},
+
+{q:"Pakistan became a member of the United Nations in:",o:["1947","1950","1956","1960"],a:0,e:"Pakistan joined the United Nations on 30 September 1947."},
+
+{q:"The OIC was established in:",o:["1949","1969","1974","1985"],a:1,e:"The OIC was established in 1969."},
+
+{q:"The headquarters of SAARC is located in:",o:["Islamabad","Dhaka","Kathmandu","New Delhi"],a:2,e:"SAARC's Secretariat is in Kathmandu, Nepal."},
+
+{q:"The China-Pakistan Economic Corridor is primarily associated with:",o:["Pakistan-China connectivity and economic cooperation","Pakistan-Iran military alliance","Pakistan-India water negotiations","Central Asian cultural exchange only"],a:0,e:"CPEC is a major connectivity and economic cooperation framework between Pakistan and China."}
+];
+
 
 let selected=[];
 let timerInterval=null;
 let timeLeft=300;
 let submitted=false;
+let currentSubject='Islamic Studies';
+let currentBank=bank;
 
-function startTest(){
+function startTest(subject='Islamic Studies'){
 clearInterval(timerInterval);
 submitted=false;
 timeLeft=300;
-selected=[...bank].sort(()=>Math.random()-0.5).slice(0,20);
+
+currentSubject=subject;
+currentBank=subject==='Pakistan Studies'?pakistanBank:bank;
+
+selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
+
 showSection('test');
+document.querySelector('#test h2').textContent=subject+' Test';
 document.getElementById('result').style.display='none';
 document.getElementById('timer').classList.remove('danger');
+
 renderQuestions();
 updateTimer();
+
 timerInterval=setInterval(()=>{
 timeLeft--;
 updateTimer();
 if(timeLeft<=0)submitTest();
 },1000);
 }
+
 
 function renderQuestions(){
 const area=document.getElementById('questions');
