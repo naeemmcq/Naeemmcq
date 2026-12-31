@@ -2577,8 +2577,7 @@ timeLeft=300;
 currentSubject=subject;
 
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : : subject==='International Organizations' ? internationalOrganizationsBank;
-
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : bank;
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
 showSection('test');
