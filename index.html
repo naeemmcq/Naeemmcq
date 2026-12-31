@@ -221,6 +221,14 @@ Start Mock Test
 Start Mock Test
 </button>
   </div>
+
+  <div class="card">
+<h3>International Organizations – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('International Organizations')">
+Start Mock Test
+</button>
+  </div>
   
 <!-- UPCOMING MOCK TESTS -->
 
@@ -357,6 +365,7 @@ Start Mock Test
 <div class="card" id="result"></div>
 </section>
 
+  
 </div>
 
 <footer>
@@ -418,11 +427,13 @@ const readySubjects=[
 'World Geography',
 'World History',
 'Constitution and Law'
+  'International Organizations',
 ];
 
 
 subjects.forEach((s,i)=>{
-const active=readySubjects.includes(s);
+const active=readySubjects.includeLaw'
+  ;
 
 const div=document.createElement('div');
 div.className='subject';
@@ -2291,6 +2302,225 @@ const constitutionLawBankPart4 = [
 
 ];
 
+  const internationalOrganizationsBankPart1 = [
+
+{q:"In which year was the United Nations established?",o:["1942","1945","1948","1950"],a:1,e:"The United Nations was officially established on 24 October 1945."},
+
+{q:"Where is the headquarters of the United Nations located?",o:["Geneva","New York","Paris","London"],a:1,e:"The UN headquarters is located in New York City, USA."},
+
+{q:"How many original member states founded the United Nations?",o:["45","50","51","55"],a:2,e:"The United Nations was founded by 51 original member states."},
+
+{q:"Which organization preceded the United Nations?",o:["NATO","League of Nations","European Union","Commonwealth"],a:1,e:"The League of Nations was established after World War I and preceded the UN."},
+
+{q:"How many permanent members are there in the UN Security Council?",o:["4","5","6","10"],a:1,e:"The five permanent members are China, France, Russia, the United Kingdom and the United States."},
+
+{q:"Which UN organ is primarily responsible for maintaining international peace and security?",o:["General Assembly","Security Council","ECOSOC","Secretariat"],a:1,e:"The UN Security Council has primary responsibility for international peace and security."},
+
+{q:"Where is the International Court of Justice located?",o:["New York","Geneva","The Hague","Paris"],a:2,e:"The International Court of Justice is located in The Hague, Netherlands."},
+
+{q:"How many official languages does the United Nations have?",o:["4","5","6","7"],a:2,e:"The UN has six official languages: Arabic, Chinese, English, French, Russian and Spanish."},
+
+{q:"Who is the chief administrative officer of the United Nations?",o:["President of General Assembly","Secretary-General","Chief Justice","Security Council President"],a:1,e:"The Secretary-General is the chief administrative officer of the United Nations."},
+
+{q:"On which date is United Nations Day celebrated?",o:["10 December","24 October","5 June","21 September"],a:1,e:"United Nations Day is celebrated on 24 October every year."},
+
+{q:"What does UNESCO stand for?",o:["United Nations Educational, Scientific and Cultural Organization","United Nations Economic and Social Council Organization","Universal Network for Education and Science","United Nations Environment and Security Council"],a:0,e:"UNESCO promotes international cooperation in education, science and culture."},
+
+{q:"Where is UNESCO headquarters located?",o:["Rome","Paris","Geneva","Vienna"],a:1,e:"UNESCO headquarters is located in Paris, France."},
+
+{q:"In which year was UNESCO established?",o:["1945","1946","1948","1950"],a:1,e:"UNESCO was established on 16 November 1945."},
+
+{q:"What does WHO stand for?",o:["World Health Organization","World Human Organization","World Heritage Organization","World Housing Organization"],a:0,e:"WHO is the United Nations specialized agency responsible for international public health."},
+
+{q:"Where is the headquarters of WHO located?",o:["New York","Geneva","Paris","Washington, D.C."],a:1,e:"The World Health Organization is headquartered in Geneva, Switzerland."},
+
+{q:"In which year was WHO established?",o:["1945","1946","1948","1952"],a:2,e:"WHO officially came into force on 7 April 1948."},
+
+{q:"What does UNICEF stand for?",o:["United Nations International Children's Emergency Fund","United Nations International Cultural Education Fund","Universal National Children's Education Foundation","United Nations Committee for Economic Finance"],a:0,e:"UNICEF was originally established as the United Nations International Children's Emergency Fund."},
+
+{q:"Where is UNICEF headquarters located?",o:["Geneva","New York","London","Rome"],a:1,e:"UNICEF headquarters is located in New York City."},
+
+{q:"In which year was UNICEF established?",o:["1945","1946","1950","1955"],a:1,e:"UNICEF was established by the UN General Assembly in December 1946."},
+
+{q:"What does FAO stand for?",o:["Food and Agriculture Organization","Federal Agricultural Office","Food Assistance Organization","Finance and Agriculture Office"],a:0,e:"FAO works to defeat hunger and improve food security and nutrition."},
+
+{q:"Where is the headquarters of FAO located?",o:["Paris","Rome","Geneva","Madrid"],a:1,e:"FAO headquarters is located in Rome, Italy."},
+
+{q:"In which year was FAO established?",o:["1943","1945","1947","1950"],a:1,e:"FAO was established on 16 October 1945."},
+
+{q:"What does ILO stand for?",o:["International Labour Organization","International Legal Organization","International Labour Office","International Law Organization"],a:0,e:"ILO promotes social justice and internationally recognized labour rights."},
+
+{q:"Where is the headquarters of ILO located?",o:["London","Geneva","New York","Brussels"],a:1,e:"The International Labour Organization is headquartered in Geneva, Switzerland."},
+
+{q:"In which year was ILO established?",o:["1919","1925","1945","1948"],a:0,e:"The International Labour Organization was established in 1919."}
+
+];
+  const internationalOrganizationsBankPart2 = [
+
+{q:"What does IMF stand for?",o:["International Monetary Fund","International Market Federation","International Money Foundation","International Management Forum"],a:0,e:"The IMF promotes international monetary cooperation and financial stability."},
+
+{q:"Where is the headquarters of the IMF located?",o:["Geneva","New York","Washington, D.C.","London"],a:2,e:"The IMF headquarters is located in Washington, D.C., USA."},
+
+{q:"In which year was the IMF established?",o:["1944","1945","1946","1948"],a:0,e:"The IMF was agreed upon at the Bretton Woods Conference in 1944 and formally established in 1945."},
+
+{q:"What does the World Bank primarily aim to achieve?",o:["Military cooperation","Poverty reduction and development","International policing","Cultural preservation"],a:1,e:"The World Bank provides financing and expertise to support development and reduce poverty."},
+
+{q:"Where is the World Bank headquarters located?",o:["London","Washington, D.C.","Paris","Geneva"],a:1,e:"The World Bank headquarters is located in Washington, D.C., USA."},
+
+{q:"In which year were the World Bank institutions established through the Bretton Woods agreements?",o:["1919","1944","1948","1955"],a:1,e:"The World Bank's founding agreement was reached at the Bretton Woods Conference in 1944."},
+
+{q:"What does WTO stand for?",o:["World Trade Organization","World Transport Organization","World Tourism Office","World Technology Organization"],a:0,e:"The WTO deals with international rules of trade between nations."},
+
+{q:"Where is the headquarters of WTO located?",o:["Geneva","New York","Rome","Vienna"],a:0,e:"The World Trade Organization is headquartered in Geneva, Switzerland."},
+
+{q:"In which year did the WTO begin its operations?",o:["1985","1990","1995","2000"],a:2,e:"The WTO officially began operating on 1 January 1995."},
+
+{q:"Which agreement established the World Trade Organization?",o:["Treaty of Versailles","Marrakesh Agreement","Paris Agreement","Rome Treaty"],a:1,e:"The Marrakesh Agreement established the WTO in 1994."},
+
+{q:"What does NATO stand for?",o:["North Atlantic Treaty Organization","National Atlantic Trade Organization","Northern Alliance Treaty Office","North Asian Treaty Organization"],a:0,e:"NATO is a political and military alliance founded in 1949."},
+
+{q:"Where is NATO headquarters located?",o:["Paris","Brussels","London","Washington, D.C."],a:1,e:"NATO headquarters is located in Brussels, Belgium."},
+
+{q:"In which year was NATO established?",o:["1945","1947","1949","1955"],a:2,e:"NATO was established on 4 April 1949."},
+
+{q:"Which article of the NATO treaty deals with collective defence?",o:["Article 2","Article 3","Article 5","Article 7"],a:2,e:"Article 5 states that an armed attack against one member is considered an attack against all."},
+
+{q:"What does OIC stand for?",o:["Organization of Islamic Cooperation","Organization of International Countries","Office of Islamic Cooperation","Organization for International Culture"],a:0,e:"The OIC is an international organization representing Muslim-majority countries and communities."},
+
+{q:"In which year was the OIC established?",o:["1965","1969","1971","1975"],a:1,e:"The OIC was established in 1969 following the 1969 Rabat Islamic Summit."},
+
+{q:"Where is the OIC General Secretariat headquartered?",o:["Riyadh","Jeddah","Makkah","Islamabad"],a:1,e:"The OIC General Secretariat is located in Jeddah, Saudi Arabia."},
+
+{q:"How many member states does the OIC have?",o:["47","50","57","60"],a:2,e:"The OIC has 57 member states."},
+
+{q:"What does SAARC stand for?",o:["South Asian Association for Regional Cooperation","South African Association for Regional Cooperation","South Asian Alliance for Religious Cooperation","South American Association for Regional Cooperation"],a:0,e:"SAARC promotes regional cooperation among South Asian countries."},
+
+{q:"In which year was SAARC established?",o:["1980","1985","1990","1995"],a:1,e:"SAARC was established on 8 December 1985 in Dhaka, Bangladesh."},
+
+{q:"Where is the SAARC Secretariat located?",o:["Islamabad","Dhaka","Kathmandu","New Delhi"],a:2,e:"The SAARC Secretariat is located in Kathmandu, Nepal."},
+
+{q:"How many member states does SAARC have?",o:["6","7","8","10"],a:2,e:"SAARC has eight member states."},
+
+{q:"Which country hosted the first SAARC Summit?",o:["Pakistan","India","Bangladesh","Nepal"],a:2,e:"The first SAARC Summit was held in Dhaka, Bangladesh, in 1985."},
+
+{q:"What does ASEAN stand for?",o:["Association of Southeast Asian Nations","Asian Economic and Security Alliance","Association of South European Nations","Asian States Economic Network"],a:0,e:"ASEAN promotes political, economic and social cooperation in Southeast Asia."},
+
+{q:"In which year was ASEAN established?",o:["1965","1967","1970","1975"],a:1,e:"ASEAN was established on 8 August 1967 through the Bangkok Declaration."}
+
+];
+  const internationalOrganizationsBankPart3 = [
+
+{q:"Where is the ASEAN Secretariat located?",o:["Bangkok","Jakarta","Manila","Kuala Lumpur"],a:1,e:"The ASEAN Secretariat is located in Jakarta, Indonesia."},
+
+{q:"How many founding members established ASEAN in 1967?",o:["5","6","7","10"],a:0,e:"ASEAN was founded by five countries: Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
+
+{q:"What does EU stand for?",o:["European Union","European United Nations","Economic Union","European Universal Organization"],a:0,e:"The European Union is a political and economic union of European countries."},
+
+{q:"Which treaty formally established the European Union?",o:["Treaty of Rome","Maastricht Treaty","Treaty of Versailles","Lisbon Treaty"],a:1,e:"The Maastricht Treaty, signed in 1992, formally established the European Union."},
+
+{q:"In which year did the Maastricht Treaty come into force?",o:["1991","1992","1993","1995"],a:2,e:"The Maastricht Treaty entered into force on 1 November 1993."},
+
+{q:"Where is the main administrative seat of the European Commission?",o:["Paris","Brussels","Berlin","Rome"],a:1,e:"The European Commission is headquartered in Brussels, Belgium."},
+
+{q:"Where is the European Parliament's official seat?",o:["Brussels","Strasbourg","Luxembourg City","Frankfurt"],a:1,e:"The European Parliament's official seat is Strasbourg, France, although it also works in Brussels and Luxembourg."},
+
+{q:"Where is the European Central Bank headquartered?",o:["Paris","Brussels","Frankfurt","Amsterdam"],a:2,e:"The European Central Bank is headquartered in Frankfurt, Germany."},
+
+{q:"What does GCC stand for?",o:["Gulf Cooperation Council","Global Cooperation Committee","General Council of Countries","Gulf Commercial Community"],a:0,e:"The GCC is a regional political and economic organization of six Gulf Arab states."},
+
+{q:"In which year was the Gulf Cooperation Council established?",o:["1975","1980","1981","1985"],a:2,e:"The GCC was established on 25 May 1981."},
+
+{q:"Where is the GCC Secretariat located?",o:["Abu Dhabi","Riyadh","Doha","Kuwait City"],a:1,e:"The GCC Secretariat is located in Riyadh, Saudi Arabia."},
+
+{q:"How many member states are in the GCC?",o:["5","6","7","8"],a:1,e:"The GCC has six member states."},
+
+{q:"What does ECO stand for in regional cooperation?",o:["Economic Cooperation Organization","European Cooperation Office","Eastern Countries Organization","Economic Council of the Orient"],a:0,e:"ECO promotes economic, technical and cultural cooperation among its member countries."},
+
+{q:"In which year was the Economic Cooperation Organization established?",o:["1964","1975","1985","1992"],a:2,e:"ECO was established in 1985 by Iran, Pakistan and Turkey, succeeding the Regional Cooperation for Development organization."},
+
+{q:"Where is the ECO Secretariat located?",o:["Islamabad","Tehran","Ankara","Istanbul"],a:1,e:"The ECO Secretariat is located in Tehran, Iran."},
+
+{q:"What does AU stand for?",o:["Asian Union","African Union","Arab Union","Atlantic Union"],a:1,e:"The African Union is a continental organization promoting unity and cooperation among African states."},
+
+{q:"In which year was the African Union officially launched?",o:["1995","2000","2002","2005"],a:2,e:"The African Union was officially launched in Durban, South Africa, in July 2002."},
+
+{q:"Which organization did the African Union replace?",o:["League of Nations","Organization of African Unity","Commonwealth","African Development Bank"],a:1,e:"The African Union replaced the Organization of African Unity (OAU), founded in 1963."},
+
+{q:"Where is the African Union headquarters located?",o:["Nairobi","Cairo","Addis Ababa","Lagos"],a:2,e:"The African Union headquarters is located in Addis Ababa, Ethiopia."},
+
+{q:"What does OPEC stand for?",o:["Organization of Petroleum Exporting Countries","Organization for Political and Economic Cooperation","Oil Producing European Countries","Office of Petroleum and Energy Cooperation"],a:0,e:"OPEC coordinates petroleum policies among its member countries."},
+
+{q:"Where is OPEC headquarters located?",o:["Geneva","Vienna","Riyadh","Abu Dhabi"],a:1,e:"OPEC headquarters is located in Vienna, Austria."},
+
+{q:"In which year was OPEC established?",o:["1955","1960","1965","1970"],a:1,e:"OPEC was established in Baghdad, Iraq, in September 1960."},
+
+{q:"Which countries were among the five founding members of OPEC?",o:["Pakistan, India, Iran, Iraq and Kuwait","Iran, Iraq, Kuwait, Saudi Arabia and Venezuela","Saudi Arabia, UAE, Qatar, Iran and Iraq","Iraq, Libya, Algeria, Iran and Venezuela"],a:1,e:"The five founding members were Iran, Iraq, Kuwait, Saudi Arabia and Venezuela."},
+
+{q:"What does IAEA stand for?",o:["International Atomic Energy Agency","International Association of Energy Authorities","International Atomic Environment Agency","International Alliance for Energy"],a:0,e:"The IAEA promotes the safe, secure and peaceful use of nuclear science and technology."},
+
+{q:"Where is the IAEA headquarters located?",o:["Geneva","New York","Vienna","Paris"],a:2,e:"The IAEA headquarters is located in Vienna, Austria."}
+
+];
+  const internationalOrganizationsBankPart4 = [
+
+{q:"In which year was the International Atomic Energy Agency established?",o:["1955","1957","1960","1965"],a:1,e:"The IAEA was established in 1957."},
+
+{q:"What does INTERPOL stand for?",o:["International Police Organization","International Criminal Court","International Security Council","International Law Enforcement Agency"],a:0,e:"INTERPOL is the International Criminal Police Organization, facilitating cooperation among police forces."},
+
+{q:"Where is INTERPOL headquarters located?",o:["Paris","Lyon","Geneva","Brussels"],a:1,e:"INTERPOL headquarters is located in Lyon, France."},
+
+{q:"In which year was INTERPOL established in its present form?",o:["1914","1923","1945","1956"],a:1,e:"The International Criminal Police Commission was established in 1923; it adopted the name INTERPOL in 1956."},
+
+{q:"What does ICC stand for in international justice?",o:["International Criminal Court","International Constitutional Council","International Civil Court","International Cooperation Committee"],a:0,e:"The International Criminal Court prosecutes individuals for certain serious international crimes."},
+
+{q:"Where is the International Criminal Court located?",o:["Geneva","The Hague","New York","Vienna"],a:1,e:"The ICC is located in The Hague, Netherlands."},
+
+{q:"In which year did the International Criminal Court begin functioning?",o:["1998","2000","2002","2005"],a:2,e:"The ICC began functioning on 1 July 2002 after the Rome Statute entered into force."},
+
+{q:"Which treaty established the International Criminal Court?",o:["Geneva Convention","Rome Statute","Treaty of Versailles","Marrakesh Agreement"],a:1,e:"The Rome Statute is the treaty that established the ICC."},
+
+{q:"What does ICRC stand for?",o:["International Committee of the Red Cross","International Council for Refugee Care","International Commission for Human Rights","International Committee for Relief and Cooperation"],a:0,e:"The ICRC provides humanitarian protection and assistance to victims of armed conflict."},
+
+{q:"Where is the headquarters of the International Committee of the Red Cross?",o:["Paris","Geneva","London","New York"],a:1,e:"The ICRC headquarters is located in Geneva, Switzerland."},
+
+{q:"In which year was the International Committee of the Red Cross founded?",o:["1859","1863","1870","1899"],a:1,e:"The ICRC was founded in Geneva in 1863."},
+
+{q:"What does UNHCR stand for?",o:["United Nations High Commissioner for Refugees","United Nations Humanitarian Council for Relief","United Nations Human Rights Committee","Universal Network for Humanitarian Crisis Response"],a:0,e:"UNHCR is the UN Refugee Agency, protecting and supporting refugees and displaced people."},
+
+{q:"Where is UNHCR headquarters located?",o:["New York","Geneva","Rome","Paris"],a:1,e:"UNHCR headquarters is located in Geneva, Switzerland."},
+
+{q:"In which year was UNHCR established?",o:["1945","1950","1955","1960"],a:1,e:"UNHCR was established by the UN General Assembly in December 1950."},
+
+{q:"What does UNDP stand for?",o:["United Nations Development Programme","United Nations Disaster Prevention","United Nations Diplomatic Programme","Universal National Development Project"],a:0,e:"UNDP works to reduce poverty, inequality and promote sustainable development."},
+
+{q:"Where is UNDP headquarters located?",o:["Geneva","New York","Paris","London"],a:1,e:"UNDP headquarters is located in New York City."},
+
+{q:"What does WFP stand for?",o:["World Food Programme","World Finance Programme","World Farming Project","World Food Policy"],a:0,e:"The World Food Programme provides food assistance and works to combat hunger."},
+
+{q:"Where is the World Food Programme headquarters located?",o:["Geneva","Rome","Paris","Vienna"],a:1,e:"WFP headquarters is located in Rome, Italy."},
+
+{q:"In which year was the World Food Programme established?",o:["1955","1961","1965","1970"],a:1,e:"The World Food Programme was established in 1961."},
+
+{q:"What does IMO stand for?",o:["International Maritime Organization","International Meteorological Organization","International Migration Office","International Marine Observatory"],a:0,e:"IMO is the UN specialized agency responsible for safety and security of shipping and prevention of marine pollution."},
+
+{q:"Where is the headquarters of IMO located?",o:["Geneva","London","Paris","New York"],a:1,e:"The International Maritime Organization is headquartered in London, United Kingdom."},
+
+{q:"What does WMO stand for?",o:["World Meteorological Organization","World Marine Organization","World Management Office","World Meteorology Observatory"],a:0,e:"WMO promotes international cooperation in meteorology, climatology and related sciences."},
+
+{q:"Where is the headquarters of WMO located?",o:["London","Geneva","Rome","Vienna"],a:1,e:"The World Meteorological Organization is headquartered in Geneva, Switzerland."},
+
+{q:"In which year was the World Meteorological Organization established?",o:["1945","1950","1955","1960"],a:1,e:"WMO was established in 1950 and became a specialized agency of the United Nations in 1951."},
+
+{q:"Which organization publishes the annual Human Development Report?",o:["UNESCO","UNDP","WHO","World Bank"],a:1,e:"The United Nations Development Programme publishes the Human Development Report."}
+
+];
+  
+  const internationalOrganizationsBank = [
+...internationalOrganizationsBankPart1,
+...internationalOrganizationsBankPart2,
+...internationalOrganizationsBankPart3,
+...internationalOrganizationsBankPart4
+];
 const constitutionLawBank = [
 ...constitutionLawBankPart1,
 ...constitutionLawBankPart2,
@@ -2347,7 +2577,7 @@ timeLeft=300;
 currentSubject=subject;
 
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : bank;
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : : subject==='International Organizations' ? internationalOrganizationsBank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
