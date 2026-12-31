@@ -77,7 +77,18 @@ footer{text-align:center;background:#102c54;color:white;padding:20px;margin-top:
   color: #657386;
   font-size: 14px;
 }
+.profile-photo {
+    overflow: hidden;
+    padding: 0;
+}
 
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
 </style>
 </head>
 <body>
@@ -85,7 +96,9 @@ footer{text-align:center;background:#102c54;color:white;padding:20px;margin-top:
 <header>
   
 <section class="profile-section">
-  <div class="profile-photo">NR</div>
+<div class="profile-photo">
+<img src="profile.jpg" alt="Profile Photo">
+</div>
   <h2>Naeem Raja</h2>
   <p>Founder & Educator | Pharm.D | B.Ed</p>
   <p>Welcome to Naeem MCQs</p>
