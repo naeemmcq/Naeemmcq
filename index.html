@@ -100,6 +100,13 @@ Start Mock Test
 Start Mock Test
 </button>
 </div>
+  <div class="card">
+<h3>General Science – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('General Science')">
+Start Mock Test
+</button>
+  </div>
 </section>
 
 
@@ -154,7 +161,7 @@ function renderSubjects(){
 const grid=document.getElementById('subjectGrid');
 grid.innerHTML='';
 subjects.forEach((s,i)=>{
-const active=i<3;
+const active=i<4;
   
 const div=document.createElement('div');
 div.className='subject';
@@ -514,6 +521,220 @@ const generalKnowledgeBank = [
 ];
 
 
+const generalScienceBank = [
+
+{q:"Which physical quantity remains constant for a freely falling body in the absence of air resistance?",o:["Velocity","Acceleration","Kinetic energy","Momentum"],a:1,e:"Acceleration due to gravity remains constant near Earth's surface."},
+
+{q:"The dimensional formula of force is:",o:["MLT⁻¹","MLT⁻²","ML²T⁻²","ML⁻¹T⁻²"],a:1,e:"Force = mass × acceleration, giving MLT⁻²."},
+
+{q:"Which principle explains why a ship floats on water?",o:["Pascal's law","Bernoulli's principle","Archimedes' principle","Newton's third law"],a:2,e:"Buoyant force equals the weight of displaced fluid."},
+
+{q:"The SI unit of electric potential difference is:",o:["Ampere","Ohm","Volt","Coulomb"],a:2,e:"Potential difference is measured in volts."},
+
+{q:"Which type of lens is used to correct myopia?",o:["Convex","Concave","Cylindrical only","Bifocal only"],a:1,e:"A concave lens diverges incoming light rays to correct short-sightedness."},
+
+{q:"The speed of light is maximum in:",o:["Water","Glass","Vacuum","Diamond"],a:2,e:"Light travels fastest in vacuum."},
+
+{q:"Which law states that pressure applied to an enclosed fluid is transmitted equally in all directions?",o:["Boyle's law","Pascal's law","Charles's law","Hooke's law"],a:1,e:"Pascal's law is the basis of hydraulic machines."},
+
+{q:"The phenomenon responsible for the blue colour of the sky is:",o:["Reflection","Refraction","Scattering","Diffraction"],a:2,e:"Rayleigh scattering preferentially scatters shorter wavelengths of sunlight."},
+
+{q:"Which electromagnetic radiation has the shortest wavelength?",o:["Radio waves","Infrared rays","Ultraviolet rays","Gamma rays"],a:3,e:"Gamma rays have the shortest wavelengths in the electromagnetic spectrum."},
+
+{q:"A transformer operates on the principle of:",o:["Electrolysis","Electromagnetic induction","Photoelectric effect","Thermionic emission"],a:1,e:"Changing magnetic flux induces voltage in the secondary coil."},
+
+{q:"Which particle carries a negative electric charge?",o:["Proton","Neutron","Electron","Alpha particle"],a:2,e:"Electrons carry a negative elementary charge."},
+
+{q:"The SI unit of frequency is:",o:["Newton","Hertz","Joule","Watt"],a:1,e:"One hertz represents one cycle per second."},
+
+{q:"Which instrument measures atmospheric pressure?",o:["Hydrometer","Barometer","Hygrometer","Anemometer"],a:1,e:"A barometer measures atmospheric pressure."},
+
+{q:"The working principle of an optical fibre is:",o:["Interference","Total internal reflection","Polarization","Diffraction"],a:1,e:"Light is guided through the fibre by total internal reflection."},
+
+{q:"Which colour of visible light has the highest frequency?",o:["Red","Yellow","Green","Violet"],a:3,e:"Violet has the highest frequency in the visible spectrum."},
+
+{q:"What happens to the resistance of a metallic conductor when its temperature increases?",o:["Decreases","Increases","Remains constant","Becomes zero"],a:1,e:"In metals, resistance generally increases with temperature."},
+
+{q:"Which device converts mechanical energy into electrical energy?",o:["Electric motor","Generator","Transformer","Capacitor"],a:1,e:"A generator converts mechanical energy into electrical energy."},
+
+{q:"The escape velocity from Earth's surface is approximately:",o:["5.6 km/s","7.9 km/s","11.2 km/s","15.5 km/s"],a:2,e:"Earth's escape velocity is approximately 11.2 km/s."},
+
+{q:"Which phenomenon demonstrates the particle nature of light?",o:["Interference","Diffraction","Photoelectric effect","Polarization"],a:2,e:"The photoelectric effect demonstrates that light transfers energy in photons."},
+
+{q:"The time period of a simple pendulum depends primarily on:",o:["Mass of bob","Amplitude at all angles","Length and gravitational acceleration","Colour of bob"],a:2,e:"For small oscillations, T = 2π√(L/g)."},
+
+{q:"Which gas is most abundant in Earth's atmosphere?",o:["Oxygen","Nitrogen","Carbon dioxide","Argon"],a:1,e:"Nitrogen constitutes approximately 78% of dry air."},
+
+{q:"The chemical symbol of tungsten is:",o:["T","Tu","W","Wo"],a:2,e:"Tungsten has the symbol W, derived from wolfram."},
+
+{q:"Which element has the highest electronegativity?",o:["Oxygen","Chlorine","Fluorine","Nitrogen"],a:2,e:"Fluorine is the most electronegative element."},
+
+{q:"The pH of a neutral solution at 25°C is:",o:["0","5","7","14"],a:2,e:"At 25°C, a neutral aqueous solution has pH 7."},
+
+{q:"Which gas is released when an acid reacts with a carbonate?",o:["Hydrogen","Oxygen","Carbon dioxide","Nitrogen"],a:2,e:"Acid-carbonate reactions produce salt, water and carbon dioxide."},
+
+{q:"The oxidation number of oxygen in hydrogen peroxide is:",o:["+2","-2","-1","0"],a:2,e:"Oxygen has an oxidation state of -1 in H₂O₂."},
+
+{q:"Which of the following is an example of a noble gas?",o:["Nitrogen","Oxygen","Argon","Hydrogen"],a:2,e:"Argon belongs to Group 18 of the periodic table."},
+
+{q:"Avogadro's number represents the number of particles in:",o:["One gram","One mole","One litre","One kilogram"],a:1,e:"One mole contains approximately 6.022 × 10²³ entities."},
+
+{q:"Which bond involves the sharing of electron pairs?",o:["Ionic","Covalent","Metallic only","Hydrogen only"],a:1,e:"Covalent bonds form through sharing electron pairs."},
+
+{q:"The main component of natural gas is:",o:["Ethane","Propane","Methane","Butane"],a:2,e:"Methane is the principal component of natural gas."},
+
+{q:"Which metal is liquid at ordinary room temperature?",o:["Iron","Mercury","Copper","Aluminium"],a:1,e:"Mercury is liquid at ordinary room temperature."},
+
+{q:"Which acid is present in vinegar?",o:["Citric acid","Sulphuric acid","Acetic acid","Lactic acid"],a:2,e:"Vinegar contains dilute acetic acid."},
+
+{q:"The process of converting a liquid into vapour below its boiling point is:",o:["Condensation","Evaporation","Freezing","Sublimation"],a:1,e:"Evaporation occurs at the surface of a liquid."},
+
+{q:"Which element is essential for the formation of haemoglobin?",o:["Calcium","Iron","Sodium","Iodine"],a:1,e:"Iron is essential for haemoglobin's oxygen-binding function."},
+
+{q:"The atomic number of an element is equal to the number of:",o:["Neutrons","Protons","Protons and neutrons","Electron shells"],a:1,e:"Atomic number is defined by the number of protons."},
+
+{q:"Which gas turns limewater milky?",o:["Oxygen","Hydrogen","Carbon dioxide","Nitrogen"],a:2,e:"Carbon dioxide forms insoluble calcium carbonate in limewater."},
+
+{q:"Which of the following is an amphoteric oxide?",o:["CO₂","SO₂","Al₂O₃","Na₂O"],a:2,e:"Aluminium oxide reacts with both acids and bases."},
+
+{q:"The chemical formula of washing soda is:",o:["NaHCO₃","Na₂CO₃·10H₂O","CaCO₃","NaCl"],a:1,e:"Washing soda is hydrated sodium carbonate."},
+
+{q:"Which process is used to separate crude petroleum into fractions?",o:["Filtration","Fractional distillation","Sublimation","Crystallization"],a:1,e:"Petroleum fractions are separated according to their boiling ranges."},
+
+{q:"Which subatomic particle has approximately the same mass as a proton?",o:["Electron","Neutron","Photon","Positron"],a:1,e:"Neutrons and protons have nearly equal masses."},
+
+{q:"Which vitamin is synthesized in human skin under sunlight?",o:["Vitamin A","Vitamin B12","Vitamin C","Vitamin D"],a:3,e:"UVB radiation helps the skin synthesize vitamin D3."},
+
+{q:"The functional unit of the kidney is:",o:["Neuron","Nephron","Alveolus","Villus"],a:1,e:"Nephrons filter blood and form urine."},
+
+{q:"Which part of the brain regulates balance and coordination?",o:["Cerebrum","Cerebellum","Medulla","Hypothalamus"],a:1,e:"The cerebellum coordinates movement, posture and balance."},
+
+{q:"Which blood group is considered the universal red-cell donor?",o:["AB positive","O negative","A positive","B negative"],a:1,e:"O negative red cells lack A, B and Rh(D) antigens."},
+
+{q:"The largest gland in the human body is:",o:["Pancreas","Thyroid","Liver","Pituitary"],a:2,e:"The liver is the largest internal gland."},
+
+{q:"Insulin is secreted by which cells of the pancreas?",o:["Alpha cells","Beta cells","Delta cells","Acinar cells"],a:1,e:"Pancreatic beta cells produce insulin."},
+
+{q:"Which part of the eye controls the amount of light entering it?",o:["Retina","Cornea","Iris","Lens"],a:2,e:"The iris controls pupil size and regulates incoming light."},
+
+{q:"The normal human body temperature is approximately:",o:["35°C","37°C","39°C","41°C"],a:1,e:"37°C is the conventional average normal body temperature."},
+
+{q:"Which component of blood is primarily responsible for clotting?",o:["Red blood cells","White blood cells","Platelets","Plasma water"],a:2,e:"Platelets help initiate blood clotting."},
+
+{q:"The site of aerobic cellular respiration in eukaryotic cells is:",o:["Ribosome","Mitochondrion","Lysosome","Golgi apparatus"],a:1,e:"Mitochondria are the principal sites of aerobic ATP production."},
+
+{q:"Which hormone regulates blood calcium levels by increasing calcium concentration?",o:["Insulin","Glucagon","Parathyroid hormone","Melatonin"],a:2,e:"Parathyroid hormone increases blood calcium levels."},
+
+{q:"The longest bone in the human body is:",o:["Tibia","Humerus","Femur","Fibula"],a:2,e:"The femur is the longest and strongest human bone."},
+
+{q:"Which organ produces bile?",o:["Gallbladder","Liver","Pancreas","Stomach"],a:1,e:"The liver produces bile; the gallbladder stores it."},
+
+{q:"Which blood vessels carry oxygenated blood from the lungs to the heart?",o:["Pulmonary arteries","Pulmonary veins","Aorta","Vena cava"],a:1,e:"Pulmonary veins carry oxygenated blood to the left atrium."},
+
+{q:"Which structure connects muscles to bones?",o:["Ligament","Cartilage","Tendon","Joint capsule"],a:2,e:"Tendons attach muscles to bones."},
+
+{q:"The basic structural and functional unit of the nervous system is:",o:["Nephron","Neuron","Osteocyte","Erythrocyte"],a:1,e:"Neurons transmit electrical and chemical signals."},
+
+{q:"Which enzyme begins the digestion of starch in the mouth?",o:["Pepsin","Trypsin","Salivary amylase","Lipase"],a:2,e:"Salivary amylase breaks starch into smaller carbohydrates."},
+
+{q:"Which part of the human brain controls breathing and heartbeat?",o:["Cerebrum","Medulla oblongata","Cerebellum","Hippocampus"],a:1,e:"The medulla oblongata contains vital autonomic control centres."},
+
+{q:"Which cells are primarily responsible for producing antibodies?",o:["Red blood cells","Plasma cells","Platelets","Neutrophils"],a:1,e:"Plasma cells, derived from B lymphocytes, secrete antibodies."},
+
+{q:"Which structure prevents food from entering the windpipe during swallowing?",o:["Uvula","Epiglottis","Larynx","Trachea"],a:1,e:"The epiglottis helps cover the airway during swallowing."},
+
+{q:"Which vitamin deficiency causes scurvy?",o:["Vitamin A","Vitamin B1","Vitamin C","Vitamin D"],a:2,e:"Vitamin C deficiency causes scurvy."},
+
+{q:"The genetic material in most living organisms is:",o:["Protein","DNA","Lipid","Starch"],a:1,e:"DNA stores hereditary information in most organisms."},
+
+{q:"Which organelle is responsible for protein synthesis?",o:["Lysosome","Ribosome","Vacuole","Centriole"],a:1,e:"Ribosomes translate messenger RNA into proteins."},
+
+{q:"Photosynthesis primarily takes place in:",o:["Mitochondria","Chloroplasts","Nucleus","Ribosomes"],a:1,e:"Chloroplasts contain chlorophyll and carry out photosynthesis."},
+
+{q:"Which blood cells are mainly responsible for fighting infections?",o:["Erythrocytes","Leukocytes","Thrombocytes","Reticulocytes"],a:1,e:"White blood cells protect the body against pathogens."},
+
+{q:"Which part of the cell contains chromosomes?",o:["Cell membrane","Nucleus","Cytoplasm only","Ribosome"],a:1,e:"In eukaryotic cells, chromosomes are primarily located in the nucleus."},
+
+{q:"The process by which plants lose water vapour through leaves is:",o:["Respiration","Transpiration","Translocation","Germination"],a:1,e:"Transpiration is the loss of water vapour from aerial plant parts."},
+
+{q:"Which ecological pyramid is always upright?",o:["Pyramid of numbers","Pyramid of biomass","Pyramid of energy","All pyramids"],a:2,e:"Energy decreases at each trophic level, so its pyramid is always upright."},
+
+{q:"Which microorganism is used in the production of bread?",o:["Virus","Yeast","Algae","Protozoa"],a:1,e:"Yeast ferments sugars and releases carbon dioxide, making dough rise."},
+
+{q:"Which scientist proposed the theory of natural selection?",o:["Gregor Mendel","Charles Darwin","Louis Pasteur","Robert Hooke"],a:1,e:"Charles Darwin developed the theory of evolution by natural selection."},
+
+{q:"Which disease is caused by the Plasmodium parasite?",o:["Dengue","Malaria","Typhoid","Tuberculosis"],a:1,e:"Malaria is caused by Plasmodium parasites transmitted by infected female Anopheles mosquitoes."},
+
+{q:"Which molecule carries genetic instructions from DNA to ribosomes?",o:["tRNA","mRNA","rRNA","ATP"],a:1,e:"Messenger RNA carries the genetic code to ribosomes."},
+
+{q:"Which layer of the atmosphere contains most weather phenomena?",o:["Stratosphere","Mesosphere","Troposphere","Thermosphere"],a:2,e:"Most clouds and weather occur in the troposphere."},
+
+{q:"The ozone layer is mainly located in the:",o:["Troposphere","Stratosphere","Mesosphere","Exosphere"],a:1,e:"The ozone layer is concentrated in the stratosphere."},
+
+{q:"Which gas is the major contributor to human-caused global warming?",o:["Oxygen","Carbon dioxide","Helium","Neon"],a:1,e:"Carbon dioxide is a major long-lived greenhouse gas emitted by human activities."},
+
+{q:"The process by which nitrogen gas is converted into ammonia is called:",o:["Nitrification","Denitrification","Nitrogen fixation","Ammonification"],a:2,e:"Nitrogen fixation converts atmospheric nitrogen into biologically usable compounds."},
+
+{q:"Which of the following is a renewable energy source?",o:["Coal","Petroleum","Solar energy","Natural gas"],a:2,e:"Solar energy is naturally replenished."},
+
+{q:"Acid rain is primarily caused by emissions of:",o:["Oxygen and hydrogen","Sulphur dioxide and nitrogen oxides","Helium and argon","Methane and neon"],a:1,e:"Sulphur dioxide and nitrogen oxides form acids in the atmosphere."},
+
+{q:"Which gas is mainly responsible for the greenhouse effect naturally occurring in Earth's atmosphere?",o:["Water vapour","Helium","Neon","Hydrogen"],a:0,e:"Water vapour is the most abundant natural greenhouse gas."},
+
+{q:"The main cause of tides on Earth is:",o:["Solar radiation","Moon's gravitational pull","Earth's magnetic field","Ocean currents"],a:1,e:"The Moon's gravitational influence is the primary cause of tides."},
+
+{q:"Which planet has the highest average surface temperature?",o:["Mercury","Venus","Mars","Jupiter"],a:1,e:"Venus has an intense greenhouse effect, making it the hottest planet."},
+
+{q:"Which planet is known for its prominent ring system?",o:["Mars","Venus","Saturn","Mercury"],a:2,e:"Saturn is famous for its extensive visible ring system."},
+
+{q:"The closest star to Earth after the Sun is:",o:["Sirius","Proxima Centauri","Vega","Betelgeuse"],a:1,e:"Proxima Centauri is the nearest known star beyond the Sun."},
+
+{q:"A light-year is a unit of:",o:["Time","Distance","Brightness","Mass"],a:1,e:"A light-year is the distance light travels in one year."},
+
+{q:"Which planet rotates on its side with an axial tilt of approximately 98 degrees?",o:["Neptune","Uranus","Saturn","Jupiter"],a:1,e:"Uranus has an extreme axial tilt."},
+
+{q:"The Milky Way is classified as a:",o:["Elliptical galaxy","Spiral galaxy with a central bar","Irregular galaxy","Globular cluster"],a:1,e:"The Milky Way is a barred spiral galaxy."},
+
+{q:"Which instrument is used to detect and record earthquakes?",o:["Barometer","Seismograph","Thermometer","Altimeter"],a:1,e:"A seismograph records seismic waves."},
+
+{q:"The boundary between Earth's crust and mantle is called:",o:["Gutenberg discontinuity","Mohorovičić discontinuity","Lehmann discontinuity","Conrad boundary"],a:1,e:"The Moho separates the crust from the mantle."},
+
+{q:"Which planet has the largest number of moons among the following?",o:["Earth","Mars","Jupiter","Mercury"],a:2,e:"Jupiter has a very large system of confirmed natural satellites."},
+
+{q:"The main source of energy for Earth's climate system is:",o:["Moon","Sun","Earth's core","Ocean currents"],a:1,e:"Solar radiation drives Earth's climate and weather systems."},
+
+{q:"Which scientist formulated the three laws of planetary motion?",o:["Newton","Kepler","Galileo","Einstein"],a:1,e:"Johannes Kepler formulated the three laws of planetary motion."},
+
+{q:"The approximate age of the Earth is:",o:["1.5 billion years","2.5 billion years","4.54 billion years","10 billion years"],a:2,e:"Earth is approximately 4.54 billion years old."},
+
+{q:"Which telescope was launched into space in 1990?",o:["James Webb Space Telescope","Hubble Space Telescope","Kepler Telescope","Chandra Telescope"],a:1,e:"The Hubble Space Telescope was launched in 1990."},
+
+{q:"Which scientist discovered penicillin?",o:["Edward Jenner","Alexander Fleming","Louis Pasteur","Joseph Lister"],a:1,e:"Alexander Fleming discovered penicillin in 1928."},
+
+{q:"The first successful smallpox vaccine was developed by:",o:["Robert Koch","Edward Jenner","Jonas Salk","Alexander Fleming"],a:1,e:"Edward Jenner pioneered smallpox vaccination in 1796."},
+
+{q:"Which scientist is associated with the discovery of the neutron?",o:["J.J. Thomson","Ernest Rutherford","James Chadwick","Niels Bohr"],a:2,e:"James Chadwick discovered the neutron in 1932."},
+
+{q:"Who developed the first practical periodic table?",o:["Dmitri Mendeleev","John Dalton","Antoine Lavoisier","Henry Moseley"],a:0,e:"Mendeleev organised elements according to recurring chemical properties."},
+
+{q:"Which scientist proposed the uncertainty principle?",o:["Max Planck","Werner Heisenberg","Albert Einstein","Niels Bohr"],a:1,e:"Heisenberg formulated the uncertainty principle in quantum mechanics."},
+
+{q:"The first artificial satellite launched into space was:",o:["Apollo 11","Sputnik 1","Explorer 1","Vostok 1"],a:1,e:"The Soviet Union launched Sputnik 1 in 1957."},
+
+{q:"Which scientist is known as the father of genetics?",o:["Charles Darwin","Gregor Mendel","Thomas Hunt Morgan","Francis Crick"],a:1,e:"Mendel established fundamental principles of heredity through pea plant experiments."},
+
+{q:"Who discovered the electron?",o:["Ernest Rutherford","J.J. Thomson","James Chadwick","Niels Bohr"],a:1,e:"J.J. Thomson identified the electron in 1897."},
+
+{q:"Which scientist introduced the concept of relativity?",o:["Isaac Newton","Albert Einstein","Galileo Galilei","Michael Faraday"],a:1,e:"Einstein developed special and general theories of relativity."},
+
+{q:"Which device was invented by Alexander Graham Bell?",o:["Radio","Telephone","Television","Microscope"],a:1,e:"Alexander Graham Bell is credited with patenting the telephone in 1876."},
+
+{q:"The first human to travel into outer space was:",o:["Neil Armstrong","Yuri Gagarin","Buzz Aldrin","John Glenn"],a:1,e:"Yuri Gagarin became the first human in space in 1961."},
+
+{q:"Which scientist discovered electromagnetic induction?",o:["Michael Faraday","James Watt","Georg Ohm","André-Marie Ampère"],a:0,e:"Michael Faraday discovered electromagnetic induction in 1831."}
+
+];
+
 let selected=[];
 let timerInterval=null;
 let timeLeft=300;
@@ -530,6 +751,7 @@ currentSubject=subject;
 currentBank =
 subject==='Pakistan Studies' ? pakistanBank :
 subject==='General Knowledge' ? generalKnowledgeBank :
+subject==='General Science' ? generalScienceBank :
 bank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
