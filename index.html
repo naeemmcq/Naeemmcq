@@ -352,13 +352,17 @@ function renderSubjects(){
 const grid=document.getElementById('subjectGrid');
 grid.innerHTML='';
 
+
 const readySubjects=[
 'Islamic Studies',
 'Pakistan Studies',
 'General Knowledge',
 'General Science',
-'Biology'
+'Biology',
+'Physics'
 ];
+
+
 
 subjects.forEach((s,i)=>{
 const active=readySubjects.includes(s);
@@ -1153,6 +1157,230 @@ const biologyBankPart4 = [
 {q:"Which process converts atmospheric nitrogen into ammonia through the action of certain microorganisms?",o:["Nitrification","Denitrification","Nitrogen fixation","Ammonification"],a:2,e:"Nitrogen-fixing microorganisms convert atmospheric nitrogen into ammonia or related forms usable in biological systems."}
 
 ];
+  
+const physicsBankPart1 = [
+
+{q:"What is the SI unit of length?",o:["Kilogram","Metre","Second","Kelvin"],a:1,e:"The metre (m) is the SI base unit of length."},
+
+{q:"Which physical quantity is measured in kilograms?",o:["Force","Weight","Mass","Pressure"],a:2,e:"Kilogram (kg) is the SI unit of mass."},
+
+{q:"What is the SI unit of time?",o:["Minute","Hour","Second","Day"],a:2,e:"The second (s) is the SI base unit of time."},
+
+{q:"Which instrument is used to measure atmospheric pressure?",o:["Thermometer","Barometer","Hygrometer","Ammeter"],a:1,e:"A barometer measures atmospheric pressure."},
+
+{q:"Which instrument is used to measure electric current?",o:["Voltmeter","Ammeter","Ohmmeter","Barometer"],a:1,e:"An ammeter measures electric current and is connected in series."},
+
+{q:"What is the SI unit of force?",o:["Joule","Watt","Newton","Pascal"],a:2,e:"The newton (N) is the SI unit of force."},
+
+{q:"Which law states that an object remains at rest or in uniform motion unless acted upon by an external force?",o:["Newton's First Law","Newton's Second Law","Newton's Third Law","Law of Gravitation"],a:0,e:"Newton's First Law is also known as the law of inertia."},
+
+{q:"According to Newton's Second Law of Motion, force is equal to:",o:["Mass × Acceleration","Mass × Velocity","Weight × Distance","Mass ÷ Acceleration"],a:0,e:"Newton's Second Law is expressed as F = ma."},
+
+{q:"Which law states that every action has an equal and opposite reaction?",o:["First Law","Second Law","Third Law","Law of Conservation of Energy"],a:2,e:"Newton's Third Law states that action and reaction forces are equal and opposite."},
+
+{q:"What is the acceleration due to gravity near the Earth's surface?",o:["4.9 m/s²","9.8 m/s²","19.6 m/s²","98 m/s²"],a:1,e:"The average acceleration due to gravity near Earth's surface is approximately 9.8 m/s²."},
+
+{q:"What is the SI unit of work?",o:["Newton","Watt","Joule","Pascal"],a:2,e:"The joule (J) is the SI unit of work."},
+
+{q:"Work is said to be done when:",o:["A force acts without displacement","An object changes colour","A force produces displacement","An object remains stationary"],a:2,e:"Work is done when a force causes displacement in its direction or has a component along the displacement."},
+
+{q:"What is the SI unit of power?",o:["Joule","Watt","Newton","Ampere"],a:1,e:"The watt (W) is the SI unit of power."},
+
+{q:"Power is defined as:",o:["Work done per unit time","Force per unit area","Mass per unit volume","Distance per unit time"],a:0,e:"Power is the rate of doing work, expressed as P = W/t."},
+
+{q:"Which of the following is a scalar quantity?",o:["Velocity","Acceleration","Force","Speed"],a:3,e:"Speed has magnitude only, so it is a scalar quantity."},
+
+{q:"Which of the following is a vector quantity?",o:["Mass","Time","Displacement","Temperature"],a:2,e:"Displacement has both magnitude and direction, making it a vector quantity."},
+
+{q:"What is the SI unit of pressure?",o:["Newton","Pascal","Joule","Watt"],a:1,e:"The pascal (Pa) is the SI unit of pressure."},
+
+{q:"Pressure is defined as:",o:["Force × Area","Force ÷ Area","Area ÷ Force","Mass × Volume"],a:1,e:"Pressure is the force acting per unit area, P = F/A."},
+
+{q:"Which principle explains the working of hydraulic machines?",o:["Archimedes' Principle","Pascal's Law","Newton's First Law","Bernoulli's Principle"],a:1,e:"Pascal's Law states that pressure applied to an enclosed fluid is transmitted equally in all directions."},
+
+{q:"Who discovered the principle of buoyancy?",o:["Isaac Newton","Galileo Galilei","Archimedes","Albert Einstein"],a:2,e:"Archimedes formulated the principle of buoyancy, known as Archimedes' Principle."},
+
+{q:"What is the SI unit of density?",o:["kg/m³","N/m²","kg/m²","g/cm"],a:0,e:"The SI unit of density is kilogram per cubic metre (kg/m³)."}, 
+
+{q:"Which type of energy does a moving object possess?",o:["Potential energy","Chemical energy","Kinetic energy","Nuclear energy"],a:2,e:"Kinetic energy is the energy possessed by an object due to its motion."},
+
+{q:"The energy stored in a stretched spring is:",o:["Kinetic energy","Elastic potential energy","Chemical energy","Sound energy"],a:1,e:"A stretched or compressed spring stores elastic potential energy."},
+
+{q:"Which instrument is used to measure temperature?",o:["Barometer","Thermometer","Ammeter","Voltmeter"],a:1,e:"A thermometer is used to measure temperature."},
+
+{q:"What is the SI unit of temperature?",o:["Celsius","Fahrenheit","Kelvin","Joule"],a:2,e:"Kelvin (K) is the SI base unit of thermodynamic temperature."}
+
+];
+
+const physicsBankPart2 = [
+
+{q:"What is the approximate speed of light in a vacuum?",o:["3 × 10⁶ m/s","3 × 10⁸ m/s","3 × 10⁵ m/s","3 × 10¹⁰ m/s"],a:1,e:"The speed of light in a vacuum is approximately 3 × 10⁸ metres per second."},
+
+{q:"Which type of wave requires a material medium for propagation?",o:["Light wave","Radio wave","Sound wave","X-ray"],a:2,e:"Sound is a mechanical wave and requires a material medium to travel."},
+
+{q:"Sound cannot travel through:",o:["Air","Water","Steel","Vacuum"],a:3,e:"Sound requires particles of a medium to transfer vibrations, so it cannot travel through a vacuum."},
+
+{q:"What is the approximate audible frequency range of a normal human ear?",o:["2–200 Hz","20–20,000 Hz","200–200,000 Hz","0–10 Hz"],a:1,e:"The normal human hearing range is approximately 20 Hz to 20,000 Hz."},
+
+{q:"Sound waves in air are generally:",o:["Transverse waves","Longitudinal waves","Electromagnetic waves","Stationary waves"],a:1,e:"Sound travels through air as longitudinal waves consisting of compressions and rarefactions."},
+
+{q:"The pitch of a sound depends upon its:",o:["Amplitude","Frequency","Speed","Intensity"],a:1,e:"The pitch of sound increases with increasing frequency."},
+
+{q:"The loudness of sound mainly depends upon its:",o:["Frequency","Wavelength","Amplitude","Velocity"],a:2,e:"Greater amplitude generally produces a louder sound."},
+
+{q:"Which phenomenon is responsible for an echo?",o:["Refraction","Reflection","Diffraction","Interference"],a:1,e:"An echo is produced when sound waves reflect from a distant surface."},
+
+{q:"Which instrument is used to measure the intensity of sound?",o:["Ammeter","Sound level meter","Barometer","Voltmeter"],a:1,e:"A sound level meter measures sound levels, commonly expressed in decibels."},
+
+{q:"What is the SI unit of frequency?",o:["Metre","Second","Hertz","Decibel"],a:2,e:"Hertz (Hz) is the SI unit of frequency."},
+
+{q:"Which colour of visible light has the longest wavelength?",o:["Violet","Blue","Green","Red"],a:3,e:"Red light has the longest wavelength in the visible spectrum."},
+
+{q:"Which colour of visible light has the shortest wavelength?",o:["Red","Yellow","Violet","Orange"],a:2,e:"Violet light has the shortest wavelength in the visible spectrum."},
+
+{q:"The bending of light when it passes from one medium to another is called:",o:["Reflection","Refraction","Diffraction","Dispersion"],a:1,e:"Refraction occurs because light changes speed when entering a different optical medium."},
+
+{q:"Which mirror is commonly used as a rear-view mirror in vehicles?",o:["Plane mirror","Concave mirror","Convex mirror","Parabolic mirror"],a:2,e:"A convex mirror provides a wider field of view and forms upright, diminished images."},
+
+{q:"Which lens is thicker at the centre than at the edges?",o:["Concave lens","Convex lens","Cylindrical lens","Plane glass"],a:1,e:"A convex lens is thicker at the centre and converges parallel light rays."},
+
+{q:"Which lens is used to correct myopia (short-sightedness)?",o:["Convex lens","Concave lens","Bifocal lens only","Cylindrical lens"],a:1,e:"A concave lens diverges light rays and helps focus distant objects on the retina."},
+
+{q:"Which lens is used to correct hypermetropia (long-sightedness)?",o:["Concave lens","Convex lens","Plane lens","Prismatic lens"],a:1,e:"A convex lens converges light rays to help focus nearby objects on the retina."},
+
+{q:"The splitting of white light into its constituent colours is called:",o:["Reflection","Refraction","Dispersion","Diffusion"],a:2,e:"Dispersion separates white light into different colours because different wavelengths refract by different amounts."},
+
+{q:"What is the image formed by a plane mirror?",o:["Real and inverted","Virtual and erect","Real and enlarged","Virtual and inverted"],a:1,e:"A plane mirror forms a virtual, erect image of the same size as the object."},
+
+{q:"Which phenomenon explains the formation of a rainbow?",o:["Only reflection","Only absorption","Refraction, dispersion and internal reflection","Only diffraction"],a:2,e:"Rainbows form through refraction, dispersion and internal reflection of sunlight inside water droplets."},
+
+{q:"What is the SI unit of electric current?",o:["Volt","Ohm","Ampere","Coulomb"],a:2,e:"The ampere (A) is the SI unit of electric current."},
+
+{q:"Which instrument measures potential difference?",o:["Ammeter","Voltmeter","Galvanometer","Barometer"],a:1,e:"A voltmeter measures potential difference and is connected in parallel."},
+
+{q:"What is the SI unit of electrical resistance?",o:["Volt","Ampere","Ohm","Watt"],a:2,e:"The ohm (Ω) is the SI unit of electrical resistance."},
+
+{q:"According to Ohm's Law, at constant temperature:",o:["V = IR","V = I/R","V = R/I","V = I + R"],a:0,e:"Ohm's Law states that potential difference is directly proportional to current: V = IR."},
+
+{q:"Which material is generally a good electrical conductor?",o:["Rubber","Glass","Copper","Plastic"],a:2,e:"Copper is an excellent electrical conductor due to its high electrical conductivity."}
+
+];
+
+const physicsBankPart3 = [
+
+{q:"What is the SI unit of electric charge?",o:["Ampere","Coulomb","Volt","Ohm"],a:1,e:"The coulomb (C) is the SI unit of electric charge."},
+
+{q:"Which particle carries a negative electric charge?",o:["Proton","Neutron","Electron","Positron"],a:2,e:"An electron carries a negative electric charge."},
+
+{q:"Which particle carries a positive electric charge?",o:["Electron","Proton","Neutron","Photon"],a:1,e:"A proton carries a positive electric charge."},
+
+{q:"Which particle has no electric charge?",o:["Proton","Electron","Neutron","Positron"],a:2,e:"A neutron is electrically neutral."},
+
+{q:"What is the approximate charge of an electron?",o:["+1.6 × 10⁻¹⁹ C","−1.6 × 10⁻¹⁹ C","0 C","+3.2 × 10⁻¹⁹ C"],a:1,e:"The electron has a negative charge of approximately −1.6 × 10⁻¹⁹ coulomb."},
+
+{q:"What is the SI unit of electric potential difference?",o:["Ampere","Ohm","Volt","Coulomb"],a:2,e:"The volt (V) is the SI unit of potential difference."},
+
+{q:"An electric circuit is a:",o:["Path for the flow of electric charge","Source of light","Type of magnet","Device for measuring mass"],a:0,e:"An electric circuit is a closed conducting path through which electric current can flow."},
+
+{q:"In a series circuit, the current through each component is:",o:["Different","Zero","The same","Always doubled"],a:2,e:"The same current flows through all components connected in series."},
+
+{q:"In a parallel circuit, the potential difference across each branch is:",o:["Different","The same","Always zero","Infinite"],a:1,e:"Each branch of a parallel circuit has the same potential difference as the source."},
+
+{q:"Which device converts electrical energy into mechanical energy?",o:["Generator","Electric motor","Transformer","Battery"],a:1,e:"An electric motor converts electrical energy into mechanical energy."},
+
+{q:"Which device converts mechanical energy into electrical energy?",o:["Electric motor","Generator","Resistor","Capacitor"],a:1,e:"An electric generator converts mechanical energy into electrical energy."},
+
+{q:"The magnetic field around a straight current-carrying conductor consists of:",o:["Straight parallel lines","Concentric circles","Elliptical lines only","Random lines"],a:1,e:"The magnetic field lines around a straight current-carrying conductor form concentric circles."},
+
+{q:"Which scientist discovered electromagnetic induction?",o:["Isaac Newton","Michael Faraday","Albert Einstein","James Watt"],a:1,e:"Michael Faraday discovered electromagnetic induction."},
+
+{q:"Which device is used to increase or decrease alternating voltage?",o:["Electric motor","Transformer","Battery","Ammeter"],a:1,e:"A transformer changes alternating voltage through electromagnetic induction."},
+
+{q:"A transformer works on the principle of:",o:["Electrolysis","Electromagnetic induction","Thermal expansion","Static electricity"],a:1,e:"A transformer operates through mutual electromagnetic induction between its coils."},
+
+{q:"Which type of current changes its direction periodically?",o:["Direct current","Alternating current","Static current","Constant current"],a:1,e:"Alternating current (AC) periodically changes its direction and magnitude."},
+
+{q:"Which type of current flows in one direction only?",o:["Alternating current","Direct current","Induced current only","Oscillating current"],a:1,e:"Direct current (DC) flows in one direction."},
+
+{q:"What is the commercial unit of electrical energy?",o:["Joule","Watt","Kilowatt-hour","Ampere"],a:2,e:"The kilowatt-hour (kWh) is the commercial unit of electrical energy."},
+
+{q:"One kilowatt is equal to:",o:["10 watts","100 watts","1000 watts","10,000 watts"],a:2,e:"One kilowatt equals 1000 watts."},
+
+{q:"Which of the following is an example of a renewable energy source?",o:["Coal","Petroleum","Natural gas","Solar energy"],a:3,e:"Solar energy is renewable because sunlight is naturally replenished."},
+
+{q:"Which instrument is used to detect very small electric currents?",o:["Voltmeter","Galvanometer","Barometer","Thermometer"],a:1,e:"A galvanometer detects and measures small electric currents."},
+
+{q:"What is the SI unit of capacitance?",o:["Henry","Farad","Tesla","Weber"],a:1,e:"The farad (F) is the SI unit of capacitance."},
+
+{q:"Which material is commonly used as an electrical insulator?",o:["Copper","Aluminium","Rubber","Silver"],a:2,e:"Rubber has high electrical resistance and is commonly used as an insulator."},
+
+{q:"The strength of an electromagnet can be increased by:",o:["Reducing the current","Reducing the number of turns","Increasing the current","Removing the iron core"],a:2,e:"Increasing the current through an electromagnet's coil generally increases its magnetic field strength."},
+
+{q:"Which rule is used to determine the direction of force on a current-carrying conductor in a magnetic field?",o:["Fleming's Left-Hand Rule","Fleming's Right-Hand Rule","Right-Hand Grip Rule","Newton's First Law"],a:0,e:"Fleming's Left-Hand Rule determines the direction of force on a current-carrying conductor in a magnetic field."}
+
+];
+
+const physicsBankPart4 = [
+
+{q:"Who discovered the electron?",o:["Ernest Rutherford","J.J. Thomson","James Chadwick","Niels Bohr"],a:1,e:"J.J. Thomson discovered the electron in 1897 through cathode ray experiments."},
+
+{q:"Who discovered the atomic nucleus?",o:["J.J. Thomson","Niels Bohr","Ernest Rutherford","John Dalton"],a:2,e:"Ernest Rutherford discovered the atomic nucleus through his gold foil experiment."},
+
+{q:"Who discovered the neutron?",o:["James Chadwick","J.J. Thomson","Rutherford","Einstein"],a:0,e:"James Chadwick discovered the neutron in 1932."},
+
+{q:"Who proposed the planetary model of the atom?",o:["Newton","Rutherford","Faraday","Maxwell"],a:1,e:"Rutherford proposed a nuclear model in which electrons move around a small central nucleus."},
+
+{q:"Which scientist proposed the quantized energy levels of electrons in an atom?",o:["Niels Bohr","Galileo","Michael Faraday","James Watt"],a:0,e:"Niels Bohr proposed that electrons occupy specific quantized energy levels."},
+
+{q:"What is the charge of an alpha particle?",o:["+1","−1","+2","0"],a:2,e:"An alpha particle consists of two protons and two neutrons and has a charge of +2e."},
+
+{q:"Which radiation has the greatest penetrating power?",o:["Alpha rays","Beta rays","Gamma rays","Visible light"],a:2,e:"Gamma rays have greater penetrating power than alpha and beta radiation."},
+
+{q:"Which radiation has the greatest ionizing power?",o:["Gamma rays","Beta rays","Alpha particles","X-rays"],a:2,e:"Alpha particles have the greatest ionizing power among these radiations."},
+
+{q:"What is the SI unit of radioactive activity?",o:["Joule","Becquerel","Watt","Tesla"],a:1,e:"The becquerel (Bq) is the SI unit of radioactive activity."},
+
+{q:"The half-life of a radioactive substance is the time required for:",o:["All atoms to decay","Half of the radioactive nuclei to decay","Its temperature to halve","Its mass to double"],a:1,e:"Half-life is the time in which half of the original radioactive nuclei decay."},
+
+{q:"Which process releases energy by combining light atomic nuclei?",o:["Nuclear fission","Nuclear fusion","Combustion","Electrolysis"],a:1,e:"Nuclear fusion combines light nuclei to form heavier nuclei, releasing energy."},
+
+{q:"The splitting of a heavy atomic nucleus into smaller nuclei is called:",o:["Nuclear fusion","Nuclear fission","Ionization","Radioactive absorption"],a:1,e:"Nuclear fission is the splitting of a heavy nucleus into smaller nuclei with the release of energy."},
+
+{q:"Which isotope is commonly used as fuel in nuclear reactors?",o:["Carbon-12","Uranium-235","Oxygen-16","Hydrogen-1"],a:1,e:"Uranium-235 is a fissile isotope commonly used as nuclear reactor fuel."},
+
+{q:"What is the approximate speed of electromagnetic waves in a vacuum?",o:["3 × 10⁶ m/s","3 × 10⁸ m/s","3 × 10⁵ m/s","3 × 10¹⁰ m/s"],a:1,e:"Electromagnetic waves travel through a vacuum at approximately 3 × 10⁸ m/s."},
+
+{q:"Which electromagnetic radiation is commonly used in medical imaging to examine bones?",o:["Radio waves","Microwaves","X-rays","Infrared rays"],a:2,e:"X-rays can pass through soft tissues more easily than bones, making them useful for medical imaging."},
+
+{q:"Which electromagnetic radiation is used in television remote controls?",o:["Ultraviolet","Infrared","Gamma rays","X-rays"],a:1,e:"Television remote controls commonly use infrared radiation to transmit signals."},
+
+{q:"Which component allows current to flow mainly in one direction?",o:["Resistor","Capacitor","Diode","Transformer"],a:2,e:"A diode conducts current mainly in one direction and blocks it in the opposite direction."},
+
+{q:"Which semiconductor material is commonly used in electronic devices?",o:["Copper","Silicon","Rubber","Wood"],a:1,e:"Silicon is widely used in semiconductor devices such as transistors and integrated circuits."},
+
+{q:"A transistor is commonly used as:",o:["An amplifier and switch","A heater only","A mechanical lever","A source of fuel"],a:0,e:"Transistors are widely used for signal amplification and electronic switching."},
+
+{q:"Which device converts light energy directly into electrical energy?",o:["Electric motor","Photovoltaic cell","Transformer","Generator"],a:1,e:"A photovoltaic or solar cell converts light energy into electrical energy through the photovoltaic effect."},
+
+{q:"Which scientist developed the theory of relativity?",o:["Isaac Newton","Albert Einstein","Niels Bohr","Galileo Galilei"],a:1,e:"Albert Einstein developed the special and general theories of relativity."},
+
+{q:"According to Einstein's mass-energy equivalence, energy is given by:",o:["E = mc","E = mc²","E = m/c²","E = mv"],a:1,e:"Einstein's famous equation E = mc² expresses the equivalence of mass and energy."},
+
+{q:"Which phenomenon explains the emission of electrons from a metal surface when light falls on it?",o:["Photoelectric effect","Doppler effect","Compton effect","Magnetic effect"],a:0,e:"The photoelectric effect is the emission of electrons from a material when suitable-frequency light falls on it."},
+
+{q:"What is the smallest unit of light energy?",o:["Electron","Proton","Photon","Neutron"],a:2,e:"A photon is a quantum or packet of electromagnetic radiation energy."},
+
+{q:"Which instrument is used to detect charged particles in nuclear physics?",o:["Barometer","Geiger-Muller counter","Thermometer","Hygrometer"],a:1,e:"A Geiger-Muller counter detects ionizing radiation, including radiation from charged particles."}
+
+];
+
+const physicsBank = [
+  ...physicsBankPart1,
+  ...physicsBankPart2,
+  ...physicsBankPart3,
+  ...physicsBankPart4
+];
+
 const biologyBank = [
     ...biologyBankPart1,
     ...biologyBankPart2,
@@ -1172,12 +1400,9 @@ submitted=false;
 timeLeft=300;
 
 currentSubject=subject;
-currentBank =
-subject==='Pakistan Studies' ? pakistanBank :
-subject==='General Knowledge' ? generalKnowledgeBank :
-subject==='General Science' ? generalScienceBank :
-subject==='Biology' ? biologyBank :
-bank;
+
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : bank;
+
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
