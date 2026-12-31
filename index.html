@@ -214,6 +214,14 @@ Start Mock Test
 </button>
 </div>
 
+  <div class="card">
+<h3>Constitution and Law – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Constitution and Law')">
+Start Mock Test
+</button>
+  </div>
+  
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -408,7 +416,8 @@ const readySubjects=[
 'Physics',
 'Computer Science',
 'World Geography',
-'World History'
+'World History',
+'Constitution and Law'
 ];
 
 
@@ -2066,6 +2075,229 @@ const worldHistoryBankPart4 = [
 ];
 
   
+const constitutionLawBankPart1 = [
+
+{q:"When did the Constitution of Pakistan 1973 come into force?",o:["23 March 1973","14 August 1973","12 April 1973","25 December 1973"],a:1,e:"The Constitution of 1973 came into force on 14 August 1973."},
+
+{q:"Who presented the Objectives Resolution in the Constituent Assembly of Pakistan?",o:["Muhammad Ali Jinnah","Khawaja Nazimuddin","Liaquat Ali Khan","Ayub Khan"],a:2,e:"Liaquat Ali Khan presented the Objectives Resolution on 7 March 1949; it was adopted on 12 March 1949."},
+
+{q:"On which date was the Objectives Resolution adopted?",o:["23 March 1940","12 March 1949","14 August 1947","10 April 1973"],a:1,e:"The Constituent Assembly adopted the Objectives Resolution on 12 March 1949."},
+
+{q:"Which was the first Constitution of Pakistan?",o:["Constitution of 1956","Constitution of 1962","Constitution of 1973","Government of India Act 1935"],a:0,e:"Pakistan's first Constitution was promulgated in 1956."},
+
+{q:"When did Pakistan's first Constitution come into force?",o:["14 August 1947","23 March 1956","8 June 1962","14 August 1973"],a:1,e:"The first Constitution came into force on 23 March 1956."},
+
+{q:"Who was the first President of Pakistan?",o:["Ayub Khan","Iskander Mirza","Yahya Khan","Zulfikar Ali Bhutto"],a:1,e:"Iskander Mirza became Pakistan's first President under the 1956 Constitution."},
+
+{q:"Which Constitution introduced a presidential system in Pakistan?",o:["1956 Constitution","1962 Constitution","1973 Constitution","None of these"],a:1,e:"The Constitution of 1962 introduced a presidential form of government."},
+
+{q:"Who promulgated the Constitution of Pakistan in 1962?",o:["Iskander Mirza","Yahya Khan","Ayub Khan","Zulfikar Ali Bhutto"],a:2,e:"President Ayub Khan promulgated the 1962 Constitution."},
+
+{q:"The Constitution of 1973 established which form of government?",o:["Presidential","Parliamentary","Monarchical","Confederal"],a:1,e:"The 1973 Constitution established a parliamentary system."},
+
+{q:"Pakistan's Constitution of 1973 is primarily:",o:["Unwritten","Written","Flexible without amendment procedure","Based entirely on conventions"],a:1,e:"Pakistan has a written Constitution containing articles, parts and schedules."},
+
+{q:"How many Articles were originally contained in the Constitution of 1973?",o:["240","250","280","300"],a:2,e:"The original Constitution of 1973 contained 280 Articles."},
+
+{q:"Which Article declares Islam as the State religion of Pakistan?",o:["Article 1","Article 2","Article 2A","Article 3"],a:1,e:"Article 2 declares Islam to be the State religion of Pakistan."},
+
+{q:"Which Article makes the Objectives Resolution a substantive part of the Constitution?",o:["Article 2","Article 2A","Article 3","Article 4"],a:1,e:"Article 2A incorporates the Objectives Resolution into the Constitution."},
+
+{q:"Which Article deals with high treason?",o:["Article 4","Article 5","Article 6","Article 7"],a:2,e:"Article 6 deals with high treason, including unconstitutional abrogation or subversion of the Constitution."},
+
+{q:"Which Article provides that laws inconsistent with Fundamental Rights are void?",o:["Article 6","Article 7","Article 8","Article 9"],a:2,e:"Article 8 protects Fundamental Rights against inconsistent laws."},
+
+{q:"Which Article guarantees the security of person?",o:["Article 8","Article 9","Article 10","Article 11"],a:1,e:"Article 9 provides that no person shall be deprived of life or liberty except in accordance with law."},
+
+{q:"Which Article provides safeguards as to arrest and detention?",o:["Article 9","Article 10","Article 10A","Article 11"],a:1,e:"Article 10 deals with safeguards relating to arrest and detention."},
+
+{q:"The right to a fair trial and due process is guaranteed under which Article?",o:["Article 9","Article 10","Article 10A","Article 11"],a:2,e:"Article 10A guarantees the right to a fair trial and due process."},
+
+{q:"Which Article prohibits slavery and forced labour?",o:["Article 10","Article 11","Article 12","Article 13"],a:1,e:"Article 11 prohibits slavery, forced labour and human trafficking."},
+
+{q:"Which Article protects the dignity of man and privacy of the home?",o:["Article 12","Article 13","Article 14","Article 15"],a:2,e:"Article 14 protects human dignity and the privacy of the home."},
+
+{q:"Freedom of movement within Pakistan is guaranteed under which Article?",o:["Article 14","Article 15","Article 16","Article 17"],a:1,e:"Article 15 guarantees freedom of movement, subject to reasonable restrictions imposed by law."},
+
+{q:"Which Article guarantees freedom of peaceful assembly?",o:["Article 15","Article 16","Article 17","Article 18"],a:1,e:"Article 16 guarantees the right to assemble peacefully and without arms, subject to reasonable restrictions."},
+
+{q:"Freedom of association is guaranteed under which Article?",o:["Article 16","Article 17","Article 18","Article 19"],a:1,e:"Article 17 protects the right to form associations and unions, subject to constitutional restrictions."},
+
+{q:"Which Article guarantees freedom of speech and expression?",o:["Article 17","Article 18","Article 19","Article 19A"],a:2,e:"Article 19 guarantees freedom of speech and expression, subject to constitutional restrictions."},
+
+{q:"Which Article provides the right to information in matters of public importance?",o:["Article 18","Article 19","Article 19A","Article 20"],a:2,e:"Article 19A guarantees access to information in matters of public importance, subject to regulation and reasonable restrictions imposed by law."}
+
+];
+
+const constitutionLawBankPart2 = [
+
+{q:"Which Article guarantees freedom to profess religion and manage religious institutions?",o:["Article 19","Article 20","Article 21","Article 22"],a:1,e:"Article 20 protects freedom to profess, practise and propagate religion and manage religious institutions."},
+
+{q:"Which Article protects individuals from taxation for the promotion of a particular religion?",o:["Article 20","Article 21","Article 22","Article 23"],a:1,e:"Article 21 protects a person from being compelled to pay a special tax for the propagation or maintenance of a religion other than their own."},
+
+{q:"Which Article provides safeguards for educational institutions regarding religion?",o:["Article 20","Article 21","Article 22","Article 23"],a:2,e:"Article 22 provides safeguards relating to religious instruction and attendance at religious ceremonies in educational institutions."},
+
+{q:"The right to acquire, hold and dispose of property is guaranteed under which Article?",o:["Article 22","Article 23","Article 24","Article 25"],a:1,e:"Article 23 guarantees the right to acquire, hold and dispose of property, subject to the Constitution and law."},
+
+{q:"Which Article protects the right to property from compulsory acquisition?",o:["Article 23","Article 24","Article 25","Article 26"],a:1,e:"Article 24 provides protection against compulsory acquisition of property except in accordance with law."},
+
+{q:"Which Article guarantees equality of citizens?",o:["Article 24","Article 25","Article 26","Article 27"],a:1,e:"Article 25 establishes equality before law and equal protection of law."},
+
+{q:"Which Article specifically prohibits discrimination on the basis of sex?",o:["Article 24","Article 25","Article 26","Article 27"],a:1,e:"Article 25 prohibits discrimination on the basis of sex, while permitting special provisions for women and children."},
+
+{q:"The right to education for children aged 5 to 16 is provided under which Article?",o:["Article 24","Article 25","Article 25A","Article 26"],a:2,e:"Article 25A requires the State to provide free and compulsory education to children aged 5 to 16 years."},
+
+{q:"Which Article prohibits discrimination in access to public places?",o:["Article 25","Article 26","Article 27","Article 28"],a:1,e:"Article 26 prohibits discrimination in access to places of public entertainment or resort, subject to constitutional provisions."},
+
+{q:"Which Article protects against discrimination in services?",o:["Article 25","Article 26","Article 27","Article 28"],a:2,e:"Article 27 provides safeguards against discrimination in appointments to the service of Pakistan, subject to specified constitutional exceptions."},
+
+{q:"Which Article protects the preservation of language, script and culture?",o:["Article 26","Article 27","Article 28","Article 29"],a:2,e:"Article 28 protects the right of citizens to preserve and promote their distinct language, script or culture."},
+
+{q:"Fundamental Rights are primarily contained in which part of the Constitution of Pakistan?",o:["Part I","Part II, Chapter 1","Part II, Chapter 2","Part III"],a:1,e:"Fundamental Rights are contained in Part II, Chapter 1 of the Constitution."},
+
+{q:"Principles of Policy are contained in which chapter of the Constitution?",o:["Part I, Chapter 1","Part II, Chapter 1","Part II, Chapter 2","Part III, Chapter 1"],a:2,e:"Principles of Policy are contained in Part II, Chapter 2."},
+
+{q:"Which Article deals with the responsibility of the State to follow the Principles of Policy?",o:["Article 29","Article 30","Article 31","Article 32"],a:0,e:"Article 29 sets out the responsibility of State organs and authorities regarding the Principles of Policy."},
+
+{q:"Which Article deals with the Islamic way of life?",o:["Article 30","Article 31","Article 32","Article 33"],a:1,e:"Article 31 directs the State to enable Muslims to order their lives according to the fundamental principles and concepts of Islam."},
+
+{q:"Which Article encourages the promotion of local government institutions?",o:["Article 30","Article 31","Article 32","Article 33"],a:2,e:"Article 32 directs the State to encourage local government institutions composed of elected representatives."},
+
+{q:"Which Article relates to discouraging parochial and other similar prejudices?",o:["Article 31","Article 32","Article 33","Article 34"],a:2,e:"Article 33 directs the State to discourage parochial, racial, tribal, sectarian and provincial prejudices."},
+
+{q:"Which Article provides for the full participation of women in national life?",o:["Article 32","Article 33","Article 34","Article 35"],a:2,e:"Article 34 directs the State to ensure full participation of women in all spheres of national life."},
+
+{q:"Which Article deals with the protection of marriage, family, mother and child?",o:["Article 33","Article 34","Article 35","Article 36"],a:2,e:"Article 35 directs the State to protect marriage, family, mother and child."},
+
+{q:"Which Article protects the legitimate rights and interests of minorities?",o:["Article 34","Article 35","Article 36","Article 37"],a:2,e:"Article 36 directs the State to safeguard the legitimate rights and interests of minorities."},
+
+{q:"Which Article deals with the promotion of social justice and eradication of social evils?",o:["Article 35","Article 36","Article 37","Article 38"],a:2,e:"Article 37 concerns the promotion of social justice and the eradication of social evils."},
+
+{q:"Which Article deals with the promotion of social and economic well-being of the people?",o:["Article 36","Article 37","Article 38","Article 39"],a:2,e:"Article 38 directs the State to promote the social and economic well-being of the people."},
+
+{q:"Which Article deals with the participation of people in the Armed Forces?",o:["Article 37","Article 38","Article 39","Article 40"],a:2,e:"Article 39 directs the State to enable people from all parts of Pakistan to participate in the Armed Forces."},
+
+{q:"Which Article concerns strengthening relations with Muslim countries and promoting international peace?",o:["Article 37","Article 38","Article 39","Article 40"],a:3,e:"Article 40 concerns strengthening relations with Muslim countries and promoting international peace and security."},
+
+{q:"Which Article states that Principles of Policy cannot be enforced through court proceedings?",o:["Article 29","Article 30","Article 31","Article 32"],a:1,e:"Article 30 provides that the validity of an action or law cannot be questioned merely because it is inconsistent with the Principles of Policy."}
+
+];
+
+const constitutionLawBankPart3 = [
+
+{q:"Which Article provides for the Constitution of Parliament?",o:["Article 48","Article 49","Article 50","Article 51"],a:2,e:"Article 50 provides that Parliament consists of the President and two Houses: the National Assembly and the Senate."},
+
+{q:"What are the two Houses of Parliament in Pakistan?",o:["National Assembly and Provincial Assembly","Senate and National Assembly","Senate and Supreme Court","National Assembly and Cabinet"],a:1,e:"Pakistan has a bicameral Parliament consisting of the Senate and National Assembly."},
+
+{q:"Which Article deals with the composition of the National Assembly?",o:["Article 50","Article 51","Article 52","Article 53"],a:1,e:"Article 51 deals with the composition of the National Assembly."},
+
+{q:"What is the normal constitutional term of the National Assembly?",o:["3 years","4 years","5 years","6 years"],a:2,e:"Under Article 52, the National Assembly continues for five years unless sooner dissolved."},
+
+{q:"What is the minimum age required to become a member of the National Assembly?",o:["18 years","21 years","25 years","30 years"],a:2,e:"Article 62 requires a candidate for the National Assembly to be at least 25 years old."},
+
+{q:"What is the minimum age required to become a Senator?",o:["25 years","30 years","35 years","40 years"],a:1,e:"Article 62 prescribes 30 years as the minimum age for membership of the Senate."},
+
+{q:"Which Article deals with the duration of the Senate?",o:["Article 57","Article 58","Article 59","Article 60"],a:2,e:"Article 59 deals with the Senate. Senators serve six-year terms, with half retiring every three years."},
+
+{q:"What is the constitutional term of a Senator?",o:["3 years","4 years","5 years","6 years"],a:3,e:"A Senator serves a six-year term under Article 59."},
+
+{q:"Who presides over the sessions of the National Assembly?",o:["President","Prime Minister","Speaker","Chairman Senate"],a:2,e:"The Speaker presides over meetings of the National Assembly."},
+
+{q:"Who presides over the Senate?",o:["President","Chairman Senate","Speaker National Assembly","Prime Minister"],a:1,e:"The Chairman of the Senate presides over Senate sessions."},
+
+{q:"Which Article deals with the election of the President of Pakistan?",o:["Article 40","Article 41","Article 42","Article 43"],a:1,e:"Article 41 provides for the office and election of the President."},
+
+{q:"What is the constitutional term of the President of Pakistan?",o:["3 years","4 years","5 years","6 years"],a:2,e:"Under Article 44, the President holds office for five years."},
+
+{q:"What is the minimum age required to become President of Pakistan?",o:["35 years","40 years","45 years","50 years"],a:2,e:"Article 41 requires a presidential candidate to be at least 45 years old."},
+
+{q:"Who elects the President of Pakistan?",o:["Only National Assembly","Only Senate","Electoral College consisting of Parliament and Provincial Assemblies","Directly by the public"],a:2,e:"The President is elected by an Electoral College comprising members of both Houses of Parliament and the Provincial Assemblies."},
+
+{q:"Which Article deals with the qualifications for election as President?",o:["Article 40","Article 41","Article 42","Article 43"],a:1,e:"Article 41 sets out the qualifications and method of election of the President."},
+
+{q:"Who administers the oath of office to the President of Pakistan?",o:["Prime Minister","Chief Justice of Pakistan","Chairman Senate","Speaker National Assembly"],a:1,e:"Under Article 42, the President takes the oath before the Chief Justice of Pakistan."},
+
+{q:"Which Article deals with the Prime Minister and Federal Ministers?",o:["Article 89","Article 90","Article 91","Article 92"],a:2,e:"Article 91 deals with the Cabinet, Prime Minister and Federal Ministers."},
+
+{q:"Who elects the Prime Minister of Pakistan?",o:["Senate","National Assembly","President","Supreme Court"],a:1,e:"The National Assembly elects the Prime Minister from among its Muslim members."},
+
+{q:"Who is the chief executive of the Federation under the Constitution?",o:["President","Prime Minister","Chairman Senate","Speaker National Assembly"],a:1,e:"Article 90 provides that the Federal Government exercises executive authority in the name of the President and consists of the Prime Minister and Federal Ministers, with the Prime Minister as its chief executive."},
+
+{q:"Who appoints the Federal Ministers under the Constitution?",o:["Chief Justice","President on the advice of the Prime Minister","Chairman Senate","Speaker National Assembly"],a:1,e:"Under Article 92, the President appoints Federal Ministers on the advice of the Prime Minister."},
+
+{q:"Which Article deals with the vote of no-confidence against the Prime Minister?",o:["Article 93","Article 94","Article 95","Article 96"],a:2,e:"Article 95 provides the constitutional procedure for a vote of no-confidence against the Prime Minister."},
+
+{q:"Which Article empowers the President to promulgate Ordinances?",o:["Article 87","Article 88","Article 89","Article 90"],a:2,e:"Article 89 empowers the President to promulgate an Ordinance when the Senate or National Assembly is not in session, subject to constitutional conditions."},
+
+{q:"Which Article deals with the annual budget statement?",o:["Article 78","Article 79","Article 80","Article 81"],a:2,e:"Article 80 provides for the Federal Government to lay the annual budget statement before the National Assembly."},
+
+{q:"Which Article deals with the National Finance Commission?",o:["Article 158","Article 159","Article 160","Article 161"],a:2,e:"Article 160 provides for the constitution of the National Finance Commission."},
+
+{q:"Which Article provides for the Council of Common Interests?",o:["Article 151","Article 152","Article 153","Article 154"],a:2,e:"Article 153 provides for the Council of Common Interests, which deals with matters listed in Part II of the Federal Legislative List."}
+
+];
+
+const constitutionLawBankPart4 = [
+
+{q:"Which Article deals with the establishment and jurisdiction of courts in Pakistan?",o:["Article 170","Article 175","Article 180","Article 185"],a:1,e:"Article 175 deals with the establishment and jurisdiction of courts."},
+
+{q:"Which Article provides for the appointment of judges of the superior courts?",o:["Article 175","Article 175A","Article 176","Article 177"],a:1,e:"Article 175A provides the constitutional framework for appointment of judges of the superior judiciary."},
+
+{q:"Which Article deals with the Supreme Court of Pakistan?",o:["Article 175","Article 176","Article 177","Article 180"],a:1,e:"Article 176 deals with the composition of the Supreme Court."},
+
+{q:"Which Article deals with the appointment of the Chief Justice and other judges of the Supreme Court?",o:["Article 175A","Article 176","Article 177","Article 185"],a:2,e:"Article 177 deals with the appointment of judges of the Supreme Court."},
+
+{q:"Which Article deals with the establishment of High Courts?",o:["Article 190","Article 191","Article 192","Article 193"],a:2,e:"Article 192 provides for the constitution of High Courts."},
+
+{q:"Which Article deals with the appointment of judges of High Courts?",o:["Article 192","Article 193","Article 194","Article 195"],a:1,e:"Article 193 deals with the appointment of judges of High Courts."},
+
+{q:"Which Article deals with the transfer of judges from one High Court to another?",o:["Article 199","Article 200","Article 201","Article 202"],a:1,e:"Article 200 provides for the transfer of judges between High Courts."},
+
+{q:"Which Article deals with the binding effect of decisions of the Supreme Court?",o:["Article 188","Article 189","Article 190","Article 191"],a:1,e:"Article 189 provides that decisions of the Supreme Court on questions of law or principles of law are binding on other courts, subject to the Constitution."},
+
+{q:"Which Article requires all executive and judicial authorities throughout Pakistan to act in aid of the Supreme Court?",o:["Article 188","Article 189","Article 190","Article 191"],a:2,e:"Article 190 requires all executive and judicial authorities in Pakistan to act in aid of the Supreme Court."},
+
+{q:"Which Article provides for the power of High Courts to issue certain orders?",o:["Article 197","Article 198","Article 199","Article 200"],a:2,e:"Article 199 provides constitutional jurisdiction to High Courts to issue specified orders."},
+
+{q:"Which Article deals with the establishment of the Federal Shariat Court?",o:["Article 200","Article 201","Article 202","Article 203C"],a:3,e:"Article 203C provides for the establishment of the Federal Shariat Court."},
+
+{q:"Which Article provides for the Election Commission of Pakistan?",o:["Article 210","Article 211","Article 212","Article 213"],a:3,e:"Article 213 provides for the Chief Election Commissioner and the Election Commission framework."},
+
+{q:"Which Article deals with the duties of the Election Commission?",o:["Article 216","Article 217","Article 218","Article 219"],a:3,e:"Article 219 describes the duties of the Election Commission."},
+
+{q:"Which Article provides for elections to the National Assembly and Provincial Assemblies?",o:["Article 222","Article 223","Article 224","Article 225"],a:2,e:"Article 224 deals with the timing and conduct of elections to legislatures."},
+
+{q:"Which Article deals with the resolution of disputes relating to elections?",o:["Article 223","Article 224","Article 225","Article 226"],a:2,e:"Article 225 provides that disputes relating to elections are to be raised through election petitions before election tribunals."},
+
+{q:"Which Article provides the constitutional procedure for amendment of the Constitution?",o:["Article 235","Article 236","Article 237","Article 239"],a:3,e:"Article 239 lays down the procedure for constitutional amendments."},
+
+{q:"Under Article 239, what majority is generally required in each House of Parliament to pass a constitutional amendment bill?",o:["Simple majority","One-third majority","Two-thirds of total membership","Three-fourths of members present"],a:2,e:"A constitutional amendment bill must be passed by at least two-thirds of the total membership of each House."},
+
+{q:"Which amendment to the Constitution of Pakistan introduced major parliamentary and provincial devolution reforms?",o:["8th Amendment","13th Amendment","17th Amendment","18th Amendment"],a:3,e:"The 18th Amendment, passed in 2010, introduced major constitutional and provincial autonomy reforms."},
+
+{q:"Which amendment restored important parliamentary powers and reversed several changes introduced during military rule?",o:["8th Amendment","13th Amendment","17th Amendment","21st Amendment"],a:1,e:"The 13th Amendment of 1997 removed the President's discretionary power to dissolve the National Assembly under Article 58(2)(b). "},
+
+{q:"Which Article deals with the legislative powers of Parliament and Provincial Assemblies?",o:["Article 140","Article 141","Article 142","Article 143"],a:2,e:"Article 142 distributes legislative powers between Parliament and Provincial Assemblies."},
+
+{q:"Which Article deals with inconsistency between federal and provincial laws?",o:["Article 141","Article 142","Article 143","Article 144"],a:2,e:"Article 143 provides that federal law prevails over provincial law to the extent of inconsistency in matters where Parliament has legislative competence."},
+
+{q:"What is the meaning of the term 'Habeas Corpus'?",o:["To produce the body","To have the property","To prohibit an action","To command a public official"],a:0,e:"Habeas Corpus is a legal remedy requiring a detained person to be brought before a court to examine the legality of detention."},
+
+{q:"What does the legal term 'Prima Facie' mean?",o:["Beyond reasonable doubt","At first sight or on initial appearance","After final judgment","Without legal authority"],a:1,e:"Prima Facie means that something appears to be established on the face of available evidence."},
+
+{q:"What is the meaning of 'Audi Alteram Partem'?",o:["No one is above law","Hear the other side","Justice delayed is justice denied","Let the decision stand"],a:1,e:"Audi Alteram Partem is a principle of natural justice requiring that both sides be given an opportunity to be heard."},
+
+{q:"What does 'Stare Decisis' mean in legal terminology?",o:["Follow previous judicial decisions","Ignore earlier judgments","Punish without trial","Equality before taxation"],a:0,e:"Stare Decisis is the doctrine of following established judicial precedents."}
+
+];
+
+const constitutionLawBank = [
+...constitutionLawBankPart1,
+...constitutionLawBankPart2,
+...constitutionLawBankPart3,
+...constitutionLawBankPart4
+];
+  
 const worldHistoryBank = [
 ...worldHistoryBankPart1,
 ...worldHistoryBankPart2,
@@ -2114,8 +2346,8 @@ timeLeft=300;
 
 currentSubject=subject;
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : bank;
 
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : bank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
