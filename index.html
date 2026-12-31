@@ -183,7 +183,14 @@ Start Mock Test
 Start Mock Test
 </button>
   </div>
-  
+
+  <div class="card">
+<h3>World Geography – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('World Geography')">
+Start Mock Test
+</button>
+  </div>
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -376,7 +383,8 @@ const readySubjects=[
 'General Science',
 'Biology',
 'Physics',
-'Computer Science'
+'Computer Science',
+'World Geography'
 ];
 
 subjects.forEach((s,i)=>{
@@ -1601,6 +1609,226 @@ const physicsBankPart4 = [
 {q:"What is the purpose of an HTML hyperlink?",o:["To connect one web resource to another","To increase computer memory","To encrypt a hard disk","To format a spreadsheet"],a:0,e:"An HTML hyperlink allows users to navigate to another page, document or resource."}
 
 ];
+
+  const worldGeographyBankPart1 = [
+
+{q:"Which is the largest continent by area?",o:["Africa","Asia","Europe","North America"],a:1,e:"Asia is the largest continent, covering approximately 30% of Earth's total land area."},
+
+{q:"Which is the smallest continent by land area?",o:["Europe","Antarctica","Australia","South America"],a:2,e:"Australia is the smallest continent by land area."},
+
+{q:"Which is the largest ocean in the world?",o:["Atlantic Ocean","Indian Ocean","Arctic Ocean","Pacific Ocean"],a:3,e:"The Pacific Ocean is the largest and deepest ocean on Earth."},
+
+{q:"Which is the smallest ocean in the world?",o:["Indian Ocean","Arctic Ocean","Atlantic Ocean","Southern Ocean"],a:1,e:"The Arctic Ocean is the smallest and shallowest of the world's oceans."},
+
+{q:"Which is the longest river in Africa?",o:["Congo","Niger","Nile","Zambezi"],a:2,e:"The Nile River is traditionally regarded as the longest river in Africa and is commonly cited as the world's longest river."},
+
+{q:"Which is the largest hot desert in the world?",o:["Gobi","Sahara","Arabian","Kalahari"],a:1,e:"The Sahara is the largest hot desert in the world."},
+
+{q:"Which is the largest desert in the world overall?",o:["Sahara","Gobi","Antarctic Desert","Arabian Desert"],a:2,e:"Antarctica is the world's largest desert because of its extremely low precipitation."},
+
+{q:"Mount Everest is located in which mountain range?",o:["Andes","Alps","Himalayas","Rockies"],a:2,e:"Mount Everest is part of the Himalayan mountain range."},
+
+{q:"Which mountain is the highest peak in the world above sea level?",o:["K2","Kangchenjunga","Mount Everest","Lhotse"],a:2,e:"Mount Everest, at approximately 8,849 metres, is the highest mountain above sea level."},
+
+{q:"Which is the longest mountain range on land?",o:["Rocky Mountains","Andes","Himalayas","Alps"],a:1,e:"The Andes form the longest continental mountain range, extending along western South America."},
+
+{q:"Which river flows through Egypt?",o:["Amazon","Nile","Danube","Mississippi"],a:1,e:"The Nile River flows through Egypt and has historically supported its civilization."},
+
+{q:"Which river carries the greatest volume of water in the world?",o:["Nile","Yangtze","Amazon","Mississippi"],a:2,e:"The Amazon River has the greatest discharge volume of any river in the world."},
+
+{q:"Which country has the largest land area in the world?",o:["Canada","China","United States","Russia"],a:3,e:"Russia is the world's largest country by land area."},
+
+{q:"Which country has the largest population in the world?",o:["China","India","United States","Indonesia"],a:1,e:"India became the world's most populous country in 2023."},
+
+{q:"Which is the smallest country in the world by area?",o:["Monaco","Maldives","Vatican City","San Marino"],a:2,e:"Vatican City is the smallest independent state in the world by area."},
+
+{q:"Which continent has the greatest number of countries?",o:["Asia","Europe","Africa","South America"],a:2,e:"Africa has the greatest number of widely recognized sovereign countries, commonly counted as 54."},
+
+{q:"Which continent is known as the frozen continent?",o:["Europe","Antarctica","Asia","Australia"],a:1,e:"Antarctica is known as the frozen continent because it is covered largely by ice."},
+
+{q:"Which imaginary line divides Earth into Northern and Southern Hemispheres?",o:["Tropic of Cancer","Prime Meridian","Equator","Arctic Circle"],a:2,e:"The Equator divides Earth into the Northern and Southern Hemispheres."},
+
+{q:"Which imaginary line passes through Greenwich, England?",o:["Equator","Prime Meridian","International Date Line","Tropic of Capricorn"],a:1,e:"The Prime Meridian is the 0-degree longitude line passing through Greenwich."},
+
+{q:"What is the approximate latitude of the Equator?",o:["0°","23.5° N","66.5° S","90°"],a:0,e:"The Equator is located at 0 degrees latitude."},
+
+{q:"Which latitude marks the Tropic of Cancer?",o:["23.5° North","23.5° South","66.5° North","0°"],a:0,e:"The Tropic of Cancer lies approximately 23.5 degrees north of the Equator."},
+
+{q:"Which latitude marks the Tropic of Capricorn?",o:["23.5° North","23.5° South","66.5° South","0°"],a:1,e:"The Tropic of Capricorn lies approximately 23.5 degrees south of the Equator."},
+
+{q:"Which country is known as the Land of the Rising Sun?",o:["China","Thailand","Japan","South Korea"],a:2,e:"Japan is known as the Land of the Rising Sun."},
+
+{q:"Which strait separates Asia and North America?",o:["Strait of Hormuz","Bering Strait","Strait of Malacca","Gibraltar Strait"],a:1,e:"The Bering Strait separates Russia in Asia from Alaska in North America."},
+
+{q:"Which sea lies between Europe and Africa?",o:["Caribbean Sea","Mediterranean Sea","Arabian Sea","South China Sea"],a:1,e:"The Mediterranean Sea separates southern Europe from northern Africa."}
+
+];
+  const worldGeographyBankPart2 = [
+
+{q:"Which is the largest island in the world, excluding continents?",o:["Madagascar","Greenland","Borneo","New Guinea"],a:1,e:"Greenland is the world's largest island, excluding continental landmasses."},
+
+{q:"Which is the deepest ocean trench in the world?",o:["Java Trench","Puerto Rico Trench","Mariana Trench","Tonga Trench"],a:2,e:"The Mariana Trench in the western Pacific Ocean contains the deepest known point of the ocean."},
+
+{q:"What is the deepest known point in the world's oceans called?",o:["Challenger Deep","Milwaukee Deep","Java Deep","Horizon Deep"],a:0,e:"Challenger Deep is the deepest known location in the world's oceans, within the Mariana Trench."},
+
+{q:"Which lake is the largest freshwater lake by surface area?",o:["Lake Victoria","Lake Superior","Lake Baikal","Lake Tanganyika"],a:1,e:"Lake Superior is the largest freshwater lake by surface area."},
+
+{q:"Which lake is the deepest freshwater lake in the world?",o:["Lake Victoria","Lake Superior","Lake Baikal","Lake Malawi"],a:2,e:"Lake Baikal in Siberia, Russia, is the world's deepest freshwater lake."},
+
+{q:"Which is the largest inland body of water in the world?",o:["Black Sea","Caspian Sea","Aral Sea","Dead Sea"],a:1,e:"The Caspian Sea is the world's largest inland body of water."},
+
+{q:"Which river flows through the city of London?",o:["Seine","Thames","Rhine","Danube"],a:1,e:"The River Thames flows through London, the capital of the United Kingdom."},
+
+{q:"Which river flows through Paris?",o:["Danube","Rhine","Seine","Volga"],a:2,e:"The River Seine flows through Paris, France."},
+
+{q:"Which river flows through Baghdad?",o:["Euphrates","Tigris","Jordan","Nile"],a:1,e:"The Tigris River flows through Baghdad, Iraq."},
+
+{q:"Which two rivers form the historical region of Mesopotamia?",o:["Nile and Congo","Tigris and Euphrates","Indus and Ganges","Amazon and Orinoco"],a:1,e:"Ancient Mesopotamia developed between the Tigris and Euphrates rivers."},
+
+{q:"Which is the highest mountain in Africa?",o:["Mount Kenya","Mount Kilimanjaro","Mount Elgon","Mount Stanley"],a:1,e:"Mount Kilimanjaro in Tanzania is the highest mountain in Africa."},
+
+{q:"Mount Kilimanjaro is located in which country?",o:["Kenya","Uganda","Tanzania","Ethiopia"],a:2,e:"Mount Kilimanjaro is located in northeastern Tanzania."},
+
+{q:"Which is the highest mountain in Europe under the commonly used Caucasus boundary definition?",o:["Mont Blanc","Mount Elbrus","Matterhorn","Mount Olympus"],a:1,e:"Mount Elbrus in Russia is generally considered the highest mountain in Europe."},
+
+{q:"Which mountain range separates Europe from Asia?",o:["Alps","Andes","Ural Mountains","Atlas Mountains"],a:2,e:"The Ural Mountains are traditionally considered part of the boundary between Europe and Asia."},
+
+{q:"Which mountain range runs along the western coast of South America?",o:["Rockies","Andes","Appalachians","Atlas"],a:1,e:"The Andes extend along the western edge of South America."},
+
+{q:"Which desert is mainly located in Mongolia and northern China?",o:["Sahara","Gobi","Atacama","Kalahari"],a:1,e:"The Gobi Desert extends across southern Mongolia and northern China."},
+
+{q:"Which desert is located along the Pacific coast of northern Chile?",o:["Namib","Atacama","Sahara","Thar"],a:1,e:"The Atacama Desert in Chile is one of the driest non-polar deserts on Earth."},
+
+{q:"Which desert is located in southern Africa?",o:["Gobi","Kalahari","Mojave","Sonoran"],a:1,e:"The Kalahari Desert covers parts of Botswana, Namibia and South Africa."},
+
+{q:"Which country contains the largest portion of the Amazon Rainforest?",o:["Peru","Colombia","Brazil","Venezuela"],a:2,e:"Brazil contains the largest share of the Amazon Rainforest."},
+
+{q:"The Amazon Rainforest is primarily located on which continent?",o:["Africa","Asia","South America","Australia"],a:2,e:"The Amazon Rainforest is located in South America, mainly within the Amazon Basin."},
+
+{q:"Which is the largest peninsula in the world?",o:["Indian Peninsula","Arabian Peninsula","Iberian Peninsula","Scandinavian Peninsula"],a:1,e:"The Arabian Peninsula is the world's largest peninsula."},
+
+{q:"Which country occupies most of the Iberian Peninsula?",o:["France","Italy","Spain","Germany"],a:2,e:"Spain occupies most of the Iberian Peninsula, alongside Portugal and smaller territories."},
+
+{q:"Which channel separates Great Britain from France?",o:["Mozambique Channel","English Channel","Dover Strait","Bristol Channel"],a:1,e:"The English Channel separates southern England from northern France."},
+
+{q:"Which strait connects the Mediterranean Sea with the Atlantic Ocean?",o:["Bering Strait","Strait of Malacca","Strait of Gibraltar","Strait of Hormuz"],a:2,e:"The Strait of Gibraltar connects the Mediterranean Sea with the Atlantic Ocean."},
+
+{q:"Which canal connects the Mediterranean Sea with the Red Sea?",o:["Panama Canal","Kiel Canal","Suez Canal","Corinth Canal"],a:2,e:"The Suez Canal in Egypt connects the Mediterranean Sea with the Red Sea."}
+
+];
+  const worldGeographyBankPart3 = [
+
+{q:"Which country is known as the Land of a Thousand Lakes?",o:["Norway","Finland","Sweden","Iceland"],a:1,e:"Finland is known as the Land of a Thousand Lakes because it contains numerous lakes."},
+
+{q:"Which is the largest country in Africa by area?",o:["Sudan","Democratic Republic of the Congo","Algeria","Libya"],a:2,e:"Algeria is the largest country in Africa by total area."},
+
+{q:"Which is the smallest country in Africa by area?",o:["Gambia","Seychelles","Mauritius","Eswatini"],a:1,e:"Seychelles is the smallest African country by land area."},
+
+{q:"Which country is completely surrounded by South Africa?",o:["Botswana","Lesotho","Namibia","Zimbabwe"],a:1,e:"Lesotho is an independent country entirely surrounded by South Africa."},
+
+{q:"Which is the largest country in South America by area?",o:["Argentina","Peru","Brazil","Colombia"],a:2,e:"Brazil is the largest country in South America."},
+
+{q:"Which is the smallest independent country in South America by area?",o:["Suriname","Uruguay","Guyana","Ecuador"],a:0,e:"Suriname is the smallest sovereign country in South America by area."},
+
+{q:"Which country is known as the Land of the Midnight Sun?",o:["Egypt","Norway","India","Mexico"],a:1,e:"Norway is widely known as the Land of the Midnight Sun because parts of it experience continuous daylight during summer."},
+
+{q:"Which European country is famous for its fjords?",o:["Spain","Norway","Poland","Hungary"],a:1,e:"Norway is famous for its deep, narrow fjords formed by glaciers."},
+
+{q:"Which is the largest country in Europe by area, entirely within Europe?",o:["France","Ukraine","Spain","Germany"],a:1,e:"Ukraine is the largest country located entirely within Europe."},
+
+{q:"Which river is the longest in Europe?",o:["Danube","Rhine","Volga","Seine"],a:2,e:"The Volga River in Russia is the longest river in Europe."},
+
+{q:"Which river flows through several European capitals, including Vienna and Budapest?",o:["Rhine","Danube","Thames","Po"],a:1,e:"The Danube River flows through or along several European capitals, including Vienna and Budapest."},
+
+{q:"Which country has the largest population in South America?",o:["Argentina","Chile","Brazil","Peru"],a:2,e:"Brazil has the largest population in South America."},
+
+{q:"Which is the largest island in the Mediterranean Sea?",o:["Cyprus","Crete","Sicily","Sardinia"],a:2,e:"Sicily, belonging to Italy, is the largest island in the Mediterranean Sea."},
+
+{q:"Which sea lies between Europe and Africa?",o:["Caribbean Sea","Mediterranean Sea","Arabian Sea","Baltic Sea"],a:1,e:"The Mediterranean Sea separates southern Europe from northern Africa."},
+
+{q:"Which sea separates Saudi Arabia from northeastern Africa?",o:["Black Sea","Red Sea","Caspian Sea","Baltic Sea"],a:1,e:"The Red Sea lies between the Arabian Peninsula and northeastern Africa."},
+
+{q:"Which gulf lies between Iran and the Arabian Peninsula?",o:["Gulf of Mexico","Persian Gulf","Gulf of Guinea","Gulf of Aden"],a:1,e:"The Persian Gulf is located between Iran and the Arabian Peninsula."},
+
+{q:"Which strait connects the Persian Gulf with the Gulf of Oman?",o:["Strait of Gibraltar","Strait of Malacca","Strait of Hormuz","Bering Strait"],a:2,e:"The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman."},
+
+{q:"Which strait separates Asia from North America?",o:["Strait of Gibraltar","Bering Strait","Strait of Malacca","Dover Strait"],a:1,e:"The Bering Strait separates Russia's Chukotka Peninsula from Alaska."},
+
+{q:"Which canal connects the Atlantic and Pacific Oceans?",o:["Suez Canal","Panama Canal","Kiel Canal","Corinth Canal"],a:1,e:"The Panama Canal connects the Atlantic and Pacific Oceans through Central America."},
+
+{q:"Which country is home to the Great Barrier Reef?",o:["Indonesia","Australia","New Zealand","Philippines"],a:1,e:"The Great Barrier Reef lies off the northeastern coast of Australia."},
+
+{q:"Which is the largest coral reef system in the world?",o:["Belize Barrier Reef","Great Barrier Reef","Red Sea Coral Reef","New Caledonia Barrier Reef"],a:1,e:"The Great Barrier Reef is the world's largest coral reef system."},
+
+{q:"Which country is known as the Land of the Thunder Dragon?",o:["Nepal","Bhutan","Myanmar","Mongolia"],a:1,e:"Bhutan is traditionally known as the Land of the Thunder Dragon."},
+
+{q:"Which is the highest plateau in the world?",o:["Deccan Plateau","Tibetan Plateau","Colorado Plateau","Iranian Plateau"],a:1,e:"The Tibetan Plateau is the world's highest and largest plateau."},
+
+{q:"Which mountain range separates France and Spain?",o:["Alps","Carpathians","Pyrenees","Apennines"],a:2,e:"The Pyrenees Mountains form a natural boundary between France and Spain."},
+
+{q:"Which mountain range is located in western North America?",o:["Andes","Rocky Mountains","Ural Mountains","Atlas Mountains"],a:1,e:"The Rocky Mountains extend through western North America."}
+
+];
+  const worldGeographyBankPart4 = [
+
+{q:"Which is the largest country in Asia by area?",o:["China","India","Russia","Saudi Arabia"],a:2,e:"Russia is the largest country in Asia by area, although it spans both Europe and Asia."},
+
+{q:"Which is the smallest country in Asia by area?",o:["Maldives","Singapore","Bahrain","Brunei"],a:2,e:"Bahrain is the smallest sovereign country in Asia by land area."},
+
+{q:"Which is the longest river in Asia?",o:["Ganges","Yangtze","Mekong","Indus"],a:1,e:"The Yangtze River in China is the longest river in Asia."},
+
+{q:"Which river is known as the Yellow River?",o:["Yangtze","Mekong","Huang He","Amur"],a:2,e:"Huang He is also known as the Yellow River because of its yellowish sediment."},
+
+{q:"Which river is considered sacred in Hinduism?",o:["Indus","Ganges","Brahmaputra","Godavari"],a:1,e:"The Ganges River is regarded as sacred in Hinduism."},
+
+{q:"Which is the largest freshwater lake by volume?",o:["Lake Superior","Lake Victoria","Lake Baikal","Lake Tanganyika"],a:2,e:"Lake Baikal contains the largest volume of freshwater among freshwater lakes."},
+
+{q:"Which is the largest lake in Africa by surface area?",o:["Lake Tanganyika","Lake Malawi","Lake Victoria","Lake Chad"],a:2,e:"Lake Victoria is the largest lake in Africa by surface area."},
+
+{q:"Which African lake is the second-deepest freshwater lake in the world?",o:["Lake Victoria","Lake Tanganyika","Lake Chad","Lake Turkana"],a:1,e:"Lake Tanganyika is the world's second-deepest freshwater lake."},
+
+{q:"Which country has the largest number of natural lakes?",o:["Russia","Canada","United States","Finland"],a:1,e:"Canada has more lakes than any other country."},
+
+{q:"Which is the highest active volcano in the world?",o:["Mount Etna","Mount Fuji","Ojos del Salado","Mount Vesuvius"],a:2,e:"Ojos del Salado, on the Argentina-Chile border, is generally recognized as the world's highest active volcano."},
+
+{q:"The Ring of Fire is located around which ocean?",o:["Atlantic Ocean","Indian Ocean","Pacific Ocean","Arctic Ocean"],a:2,e:"The Pacific Ring of Fire is a zone of frequent earthquakes and volcanic activity."},
+
+{q:"Which country is known as the Land of Fire and Ice?",o:["Norway","Iceland","Greenland","Sweden"],a:1,e:"Iceland is known as the Land of Fire and Ice because of its volcanoes and glaciers."},
+
+{q:"Which is the driest non-polar desert in the world?",o:["Sahara","Gobi","Atacama","Kalahari"],a:2,e:"The Atacama Desert in South America is widely recognized as the driest non-polar desert."},
+
+{q:"Which desert is located in northern Africa?",o:["Kalahari","Sahara","Gobi","Atacama"],a:1,e:"The Sahara Desert covers much of North Africa."},
+
+{q:"Which country contains the largest part of the Sahara Desert?",o:["Egypt","Libya","Algeria","Morocco"],a:2,e:"Algeria contains the largest share of the Sahara Desert."},
+
+{q:"Which continent has the greatest number of countries?",o:["Asia","Europe","Africa","South America"],a:2,e:"Africa has 54 internationally recognized sovereign countries."},
+
+{q:"Which continent has no permanent native human population?",o:["Australia","Antarctica","South America","Europe"],a:1,e:"Antarctica has no permanent native population, although research personnel stay there temporarily."},
+
+{q:"Which is the largest country in the world without an ocean coastline?",o:["Mongolia","Kazakhstan","Chad","Bolivia"],a:1,e:"Kazakhstan is the world's largest landlocked country."},
+
+{q:"Which country is the most populous landlocked country?",o:["Mongolia","Afghanistan","Ethiopia","Nepal"],a:2,e:"Ethiopia is the most populous landlocked country."},
+
+{q:"Which is the largest archipelago country in the world by number of islands?",o:["Japan","Philippines","Indonesia","Maldives"],a:2,e:"Indonesia is a vast archipelagic country consisting of thousands of islands."},
+
+{q:"Which country is located in both Europe and Asia, with Istanbul spanning the two continents?",o:["Greece","Turkey","Italy","Bulgaria"],a:1,e:"Turkey is a transcontinental country, with territory in both Europe and Asia."},
+
+{q:"Which is the southernmost continent?",o:["Australia","South America","Antarctica","Africa"],a:2,e:"Antarctica surrounds the South Pole and is the southernmost continent."},
+
+{q:"Which imaginary line passes through the North and South Poles?",o:["Equator","Prime Meridian","International Date Line","Axis of Earth"],a:3,e:"Earth's axis is an imaginary line passing through the North and South Poles."},
+
+{q:"Which line is approximately opposite the Prime Meridian at 180 degrees longitude?",o:["Equator","International Date Line","Tropic of Cancer","Arctic Circle"],a:1,e:"The International Date Line generally follows the 180-degree meridian, with deviations to avoid dividing countries and island groups."},
+
+{q:"Which is the largest ocean in the world?",o:["Atlantic Ocean","Indian Ocean","Arctic Ocean","Pacific Ocean"],a:3,e:"The Pacific Ocean is the largest and deepest ocean on Earth."}
+
+];
+  const worldGeographyBank = [
+  ...worldGeographyBankPart1,
+  ...worldGeographyBankPart2,
+  ...worldGeographyBankPart3,
+  ...worldGeographyBankPart4
+];
+  
   const computerScienceBank = [
   ...computerScienceBankPart1,
   ...computerScienceBankPart2,
@@ -1635,7 +1863,7 @@ timeLeft=300;
 
 currentSubject=subject;
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : bank;
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : bank;
 
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
