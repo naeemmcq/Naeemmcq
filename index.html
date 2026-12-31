@@ -258,7 +258,7 @@ Start Mock Test
 </div>
 
 <div class="card">
-<h3>International Organisation – Full Mock Test</h3>
+<h3>International Organizations – Full Mock Test</h3>
 <p>Coming Soon</p>
 </div>
 
@@ -385,7 +385,7 @@ const subjects = [
 "World Geography",
 "World History",
 "Constitution and Law",
-"International Organisation",
+'International Organizations',
 'Pakistan Affairs',
 
 "English Grammar & Composition",
@@ -2828,35 +2828,48 @@ String(min).padStart(2,'0')+':'+String(sec).padStart(2,'0');
 if(timeLeft<=60)document.getElementById('timer').classList.add('danger');
 }
 
+
 function submitTest(){
 if(submitted)return;
 submitted=true;
 clearInterval(timerInterval);
+
 let score=0;
 let attempted=0;
 let review='<h3>Answer Review</h3>';
+
 selected.forEach((q,i)=>{
 const answer=document.querySelector(`input[name="q${i}"]:checked`);
 const choice=answer?Number(answer.value):-1;
+
 if(choice!==-1)attempted++;
 if(choice===q.a)score++;
-review+=`<div class="question"><p><b>${i+1}. ${q.q}</b></p>
+
+review+=`<div class="question">
+<p><b>${i+1}. ${q.q}</b></p>
 <p>Your answer: ${choice===-1?'Not attempted':q.o[choice]}</p>
 <p>Correct answer: ${q.o[q.a]}</p>
-<p class="small">${q.e}</p></div>`;
+<p class="small">${q.e}</p>
+</div>`;
 });
+
 const percent=Math.round(score/selected.length*100);
 const result=document.getElementById('result');
+
 result.style.display='block';
-Score: ${score} / ${selected.length}</h3>
+result.innerHTML=`
+<h3>Score: ${score} / ${selected.length}</h3>
 <p>Percentage: ${percent}%</p>
 <p>Attempted: ${attempted} | Unattempted: ${selected.length-attempted}</p>
 ${review}
 <button class="btn" onclick="startTest(currentSubject)">Try Another Test</button>
-<button class="btn" onclick="showSection('subjects')">Back to Subjects</button>`;
+<button class="btn" onclick="showSection('subjects')">Back to Subjects</button>
+`;
+
 document.getElementById('questions').innerHTML='';
 document.querySelector('#test .card').scrollIntoView({behavior:'smooth'});
 }
+
 renderSubjects();
 </script>
 </body>
