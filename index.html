@@ -191,6 +191,15 @@ Start Mock Test
 Start Mock Test
 </button>
   </div>
+
+<div class="card">
+<h3>World History – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('World History')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -384,8 +393,10 @@ const readySubjects=[
 'Biology',
 'Physics',
 'Computer Science',
-'World Geography'
+'World Geography',
+'World History'
 ];
+
 
 subjects.forEach((s,i)=>{
 const active=readySubjects.includes(s);
@@ -1822,6 +1833,232 @@ const physicsBankPart4 = [
 {q:"Which is the largest ocean in the world?",o:["Atlantic Ocean","Indian Ocean","Arctic Ocean","Pacific Ocean"],a:3,e:"The Pacific Ocean is the largest and deepest ocean on Earth."}
 
 ];
+
+  
+const worldHistoryBankPart1 = [
+
+{q:"Which ancient civilization developed along the Nile River?",o:["Mesopotamian","Egyptian","Greek","Roman"],a:1,e:"Ancient Egyptian civilization developed along the Nile River."},
+
+{q:"Who was the first emperor of Rome?",o:["Julius Caesar","Augustus","Nero","Constantine"],a:1,e:"Augustus became the first Roman emperor in 27 BCE."},
+
+{q:"Who founded the Mongol Empire?",o:["Kublai Khan","Attila","Genghis Khan","Timur"],a:2,e:"Genghis Khan united Mongol tribes and founded the Mongol Empire."},
+
+{q:"The Renaissance began in which country?",o:["France","Germany","Italy","England"],a:2,e:"The Renaissance began in Italy during the 14th century."},
+
+{q:"Who discovered the sea route to India around the Cape of Good Hope?",o:["Christopher Columbus","Vasco da Gama","Ferdinand Magellan","James Cook"],a:1,e:"Vasco da Gama reached India by sea in 1498."},
+
+{q:"Who reached the Americas in 1492?",o:["Vasco da Gama","Christopher Columbus","Marco Polo","Amerigo Vespucci"],a:1,e:"Christopher Columbus reached the Caribbean in 1492."},
+
+{q:"The French Revolution began in which year?",o:["1776","1789","1799","1815"],a:1,e:"The French Revolution began in 1789."},
+
+{q:"Who was the king of France during the French Revolution?",o:["Louis XIV","Louis XV","Louis XVI","Napoleon"],a:2,e:"Louis XVI was the French monarch when the revolution began."},
+
+{q:"Who became Emperor of France in 1804?",o:["Louis XVI","Napoleon Bonaparte","Charles de Gaulle","Robespierre"],a:1,e:"Napoleon Bonaparte crowned himself Emperor of France in 1804."},
+
+{q:"The Battle of Waterloo was fought in which year?",o:["1805","1812","1815","1820"],a:2,e:"Napoleon was defeated at Waterloo in 1815."},
+
+{q:"Who was the principal author of the Declaration of Independence of the United States?",o:["George Washington","Benjamin Franklin","Thomas Jefferson","John Adams"],a:2,e:"Thomas Jefferson was the principal author of the Declaration of Independence."},
+
+{q:"The American Declaration of Independence was adopted in:",o:["1775","1776","1783","1789"],a:1,e:"The Declaration of Independence was adopted on 4 July 1776."},
+
+{q:"Who was the first President of the United States?",o:["Abraham Lincoln","John Adams","George Washington","Thomas Jefferson"],a:2,e:"George Washington became the first US President in 1789."},
+
+{q:"Which event is generally regarded as the beginning of World War I?",o:["Invasion of Poland","Assassination of Archduke Franz Ferdinand","Russian Revolution","Treaty of Versailles"],a:1,e:"The assassination of Archduke Franz Ferdinand in 1914 triggered the July Crisis and the outbreak of World War I."},
+
+{q:"World War I ended in which year?",o:["1916","1917","1918","1919"],a:2,e:"The fighting ended with the Armistice of 11 November 1918."},
+
+{q:"Which treaty formally ended the state of war between Germany and the Allied Powers after World War I?",o:["Treaty of Paris","Treaty of Versailles","Treaty of Vienna","Treaty of Rome"],a:1,e:"The Treaty of Versailles was signed in 1919."},
+
+{q:"The Russian Revolution took place in:",o:["1905","1914","1917","1921"],a:2,e:"The Russian Revolution of 1917 led to the overthrow of the monarchy and later the Bolshevik takeover."},
+
+{q:"Who led the Bolshevik Revolution in Russia?",o:["Joseph Stalin","Vladimir Lenin","Leon Trotsky","Mikhail Gorbachev"],a:1,e:"Vladimir Lenin led the Bolsheviks during the October Revolution of 1917."},
+
+{q:"Who was the leader of Nazi Germany during World War II?",o:["Benito Mussolini","Adolf Hitler","Joseph Stalin","Hermann Göring"],a:1,e:"Adolf Hitler led Nazi Germany from 1933 to 1945."},
+
+{q:"World War II began in which year?",o:["1937","1938","1939","1941"],a:2,e:"World War II began in Europe in September 1939 following Germany's invasion of Poland."},
+
+{q:"Which organization was established in 1945 to promote international peace and security?",o:["League of Nations","European Union","United Nations","NATO"],a:2,e:"The United Nations was established in October 1945."},
+
+{q:"Who was the first Secretary-General of the United Nations?",o:["Dag Hammarskjöld","Trygve Lie","U Thant","Kofi Annan"],a:1,e:"Trygve Lie of Norway became the first UN Secretary-General in 1946."},
+
+{q:"The Cold War was primarily between which two superpowers?",o:["Britain and France","USA and USSR","China and Japan","Germany and Italy"],a:1,e:"The Cold War was mainly a geopolitical rivalry between the United States and the Soviet Union."},
+
+{q:"The Berlin Wall fell in which year?",o:["1985","1987","1989","1991"],a:2,e:"The Berlin Wall opened on 9 November 1989."},
+
+{q:"The Soviet Union officially dissolved in which year?",o:["1989","1990","1991","1993"],a:2,e:"The Soviet Union officially dissolved in December 1991."}
+
+];
+
+const worldHistoryBankPart2 = [
+
+{q:"Which civilization built the famous city of Machu Picchu?",o:["Maya","Aztec","Inca","Olmec"],a:2,e:"Machu Picchu was built by the Inca civilization in present-day Peru."},
+
+{q:"Who was the founder of the Maurya Empire?",o:["Ashoka","Chandragupta Maurya","Bindusara","Harsha"],a:1,e:"Chandragupta Maurya founded the Maurya Empire around 322 BCE."},
+
+{q:"Which Mauryan emperor embraced Buddhism after the Kalinga War?",o:["Chandragupta","Bindusara","Ashoka","Dasharatha"],a:2,e:"Emperor Ashoka embraced Buddhism after witnessing the devastation of the Kalinga War."},
+
+{q:"Who founded the Mughal Empire in India?",o:["Akbar","Babur","Humayun","Shah Jahan"],a:1,e:"Babur founded the Mughal Empire after winning the First Battle of Panipat in 1526."},
+
+{q:"The First Battle of Panipat was fought in which year?",o:["1526","1556","1576","1605"],a:0,e:"Babur defeated Ibrahim Lodi in the First Battle of Panipat in 1526."},
+
+{q:"Who built the Taj Mahal?",o:["Akbar","Jahangir","Shah Jahan","Aurangzeb"],a:2,e:"Mughal Emperor Shah Jahan commissioned the Taj Mahal in memory of Mumtaz Mahal."},
+
+{q:"Who was known as the Iron Chancellor of Germany?",o:["Adolf Hitler","Otto von Bismarck","Kaiser Wilhelm II","Frederick the Great"],a:1,e:"Otto von Bismarck played a major role in German unification."},
+
+{q:"Germany was unified in which year?",o:["1848","1866","1871","1914"],a:2,e:"The German Empire was proclaimed in 1871."},
+
+{q:"Who was the first Chancellor of unified Germany?",o:["Otto von Bismarck","Adolf Hitler","Konrad Adenauer","Helmut Kohl"],a:0,e:"Otto von Bismarck became the first Chancellor of the German Empire in 1871."},
+
+{q:"The Industrial Revolution first began in:",o:["France","Germany","Great Britain","United States"],a:2,e:"The Industrial Revolution began in Great Britain in the 18th century."},
+
+{q:"Who invented the printing press in Europe?",o:["Galileo Galilei","Johannes Gutenberg","Isaac Newton","Leonardo da Vinci"],a:1,e:"Johannes Gutenberg developed the movable-type printing press in Europe around 1450."},
+
+{q:"Who was the first woman to win a Nobel Prize?",o:["Mother Teresa","Marie Curie","Rosalind Franklin","Jane Addams"],a:1,e:"Marie Curie received the Nobel Prize in Physics in 1903."},
+
+{q:"The Meiji Restoration took place in which country?",o:["China","Japan","Korea","Thailand"],a:1,e:"The Meiji Restoration began in Japan in 1868."},
+
+{q:"Who was the first Emperor of modern unified China?",o:["Sun Yat-sen","Mao Zedong","Qin Shi Huang","Kublai Khan"],a:2,e:"Qin Shi Huang unified China in 221 BCE and became its first emperor."},
+
+{q:"Who founded the People's Republic of China in 1949?",o:["Chiang Kai-shek","Mao Zedong","Deng Xiaoping","Sun Yat-sen"],a:1,e:"Mao Zedong proclaimed the People's Republic of China on 1 October 1949."},
+
+{q:"The Cuban Missile Crisis occurred in which year?",o:["1956","1961","1962","1965"],a:2,e:"The Cuban Missile Crisis occurred in October 1962."},
+
+{q:"Who was the first human to travel into space?",o:["Neil Armstrong","Buzz Aldrin","Yuri Gagarin","Alan Shepard"],a:2,e:"Soviet cosmonaut Yuri Gagarin became the first human in space in 1961."},
+
+{q:"Who was the first person to walk on the Moon?",o:["Yuri Gagarin","Neil Armstrong","Michael Collins","Buzz Aldrin"],a:1,e:"Neil Armstrong became the first person to walk on the Moon in 1969."},
+
+{q:"The Suez Crisis occurred in which year?",o:["1948","1956","1967","1973"],a:1,e:"The Suez Crisis occurred in 1956 following Egypt's nationalization of the Suez Canal."},
+
+{q:"Nelson Mandela became President of South Africa in:",o:["1990","1992","1994","1996"],a:2,e:"Nelson Mandela became South Africa's first Black president in 1994."},
+
+{q:"Who was the first female Prime Minister of the United Kingdom?",o:["Theresa May","Margaret Thatcher","Angela Merkel","Indira Gandhi"],a:1,e:"Margaret Thatcher became Britain's first female Prime Minister in 1979."},
+
+{q:"The League of Nations was established after:",o:["World War I","World War II","Cold War","French Revolution"],a:0,e:"The League of Nations was established in 1920 following World War I."},
+
+{q:"Which ancient city was buried by the eruption of Mount Vesuvius in 79 CE?",o:["Athens","Pompeii","Sparta","Carthage"],a:1,e:"Pompeii was buried by volcanic ash during the eruption of Mount Vesuvius."},
+
+{q:"Who was the famous queen of ancient Egypt associated with Julius Caesar and Mark Antony?",o:["Nefertiti","Cleopatra VII","Hatshepsut","Isis"],a:1,e:"Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt."},
+
+{q:"The American Civil War was fought between:",o:["North and South","East and West","USA and Britain","USA and Mexico"],a:0,e:"The American Civil War was fought between the Union in the North and the Confederacy in the South from 1861 to 1865."}
+
+];
+
+const worldHistoryBankPart3 = [
+
+{q:"Which ancient civilization developed the earliest known writing system called cuneiform?",o:["Egyptian","Sumerian","Greek","Roman"],a:1,e:"The Sumerians of Mesopotamia developed cuneiform writing."},
+
+{q:"The Code of Hammurabi belongs to which ancient civilization?",o:["Babylonian","Roman","Persian","Greek"],a:0,e:"Hammurabi was a Babylonian king famous for his written law code."},
+
+{q:"Who was the Greek philosopher and teacher of Alexander the Great?",o:["Socrates","Plato","Aristotle","Pythagoras"],a:2,e:"Aristotle tutored Alexander the Great during his youth."},
+
+{q:"Who is known as the Father of History?",o:["Thucydides","Herodotus","Aristotle","Plato"],a:1,e:"Herodotus is traditionally known as the Father of History."},
+
+{q:"Which Greek city-state was famous for its military society?",o:["Athens","Sparta","Corinth","Thebes"],a:1,e:"Sparta was renowned for its military discipline and training."},
+
+{q:"Who was the founder of the Persian Empire?",o:["Darius I","Xerxes I","Cyrus the Great","Cambyses II"],a:2,e:"Cyrus the Great founded the Achaemenid Persian Empire."},
+
+{q:"The ancient Olympic Games originated in:",o:["Rome","Egypt","Greece","Persia"],a:2,e:"The ancient Olympic Games originated in Olympia, Greece."},
+
+{q:"Who was the famous Carthaginian general who crossed the Alps?",o:["Scipio Africanus","Hannibal","Julius Caesar","Augustus"],a:1,e:"Hannibal crossed the Alps during the Second Punic War."},
+
+{q:"Which Roman emperor legalized Christianity through the Edict of Milan?",o:["Nero","Constantine I","Augustus","Trajan"],a:1,e:"Constantine and Licinius issued the Edict of Milan in 313 CE."},
+
+{q:"The Western Roman Empire fell in which year?",o:["395 CE","410 CE","476 CE","500 CE"],a:2,e:"The traditional date for the fall of the Western Roman Empire is 476 CE."},
+
+{q:"Who was crowned Emperor of the Romans in 800 CE?",o:["Charlemagne","Otto I","William the Conqueror","Louis XIV"],a:0,e:"Pope Leo III crowned Charlemagne Emperor in 800 CE."},
+
+{q:"The Magna Carta was signed in England in:",o:["1066","1215","1314","1492"],a:1,e:"King John accepted the Magna Carta in 1215."},
+
+{q:"Which English king accepted the Magna Carta?",o:["Henry VIII","Richard I","King John","Edward I"],a:2,e:"King John sealed the Magna Carta in 1215."},
+
+{q:"The Hundred Years' War was mainly fought between:",o:["England and France","France and Spain","England and Scotland","Germany and France"],a:0,e:"The Hundred Years' War was a series of conflicts between England and France."},
+
+{q:"Who led French forces during the later stages of the Hundred Years' War?",o:["Cleopatra","Joan of Arc","Queen Victoria","Elizabeth I"],a:1,e:"Joan of Arc inspired French forces during the Hundred Years' War."},
+
+{q:"Who conquered Constantinople in 1453?",o:["Suleiman the Magnificent","Mehmed II","Selim I","Osman I"],a:1,e:"Ottoman Sultan Mehmed II captured Constantinople in 1453."},
+
+{q:"The Byzantine Empire came to an end with the fall of:",o:["Rome","Athens","Constantinople","Jerusalem"],a:2,e:"The fall of Constantinople in 1453 ended the Byzantine Empire."},
+
+{q:"Who initiated the Protestant Reformation in 1517?",o:["John Calvin","Martin Luther","Henry VIII","John Wycliffe"],a:1,e:"Martin Luther challenged Church practices through his Ninety-Five Theses in 1517."},
+
+{q:"Who established the Church of England as a separate institution from the Roman Catholic Church?",o:["Henry VII","Henry VIII","Edward VI","James I"],a:1,e:"Henry VIII separated the Church of England from papal authority."},
+
+{q:"Who completed the first circumnavigation of the Earth after Magellan's death?",o:["Christopher Columbus","Vasco da Gama","Juan Sebastián Elcano","James Cook"],a:2,e:"Juan Sebastián Elcano completed the expedition in 1522 after Magellan died."},
+
+{q:"The Spanish Armada was defeated by England in:",o:["1565","1588","1603","1620"],a:1,e:"England defeated the Spanish Armada in 1588."},
+
+{q:"Who was the first Mughal emperor to establish a strong centralized administration in India?",o:["Babur","Akbar","Jahangir","Aurangzeb"],a:1,e:"Akbar strengthened Mughal administration and introduced important reforms."},
+
+{q:"The American Civil War ended in:",o:["1861","1863","1865","1870"],a:2,e:"The American Civil War ended in 1865 with the defeat of the Confederacy."},
+
+{q:"Who issued the Emancipation Proclamation in the United States?",o:["George Washington","Abraham Lincoln","Thomas Jefferson","Ulysses Grant"],a:1,e:"Abraham Lincoln issued the Emancipation Proclamation during the American Civil War."},
+
+{q:"Which country sold Alaska to the United States in 1867?",o:["Britain","France","Russia","Spain"],a:2,e:"Russia sold Alaska to the United States in 1867."}
+
+];
+
+const worldHistoryBankPart4 = [
+
+{q:"Who was the first President of the Republic of Turkey?",o:["Suleiman Demirel","Mustafa Kemal Atatürk","Recep Tayyip Erdoğan","İsmet İnönü"],a:1,e:"Mustafa Kemal Atatürk became the first President of Turkey in 1923."},
+
+{q:"The Ottoman Empire officially ended in:",o:["1918","1920","1922","1924"],a:2,e:"The Ottoman Sultanate was abolished in 1922."},
+
+{q:"Who was the last Ottoman Sultan?",o:["Abdul Hamid II","Mehmed VI","Mehmed V","Abdulmejid II"],a:1,e:"Mehmed VI was the last Ottoman Sultan."},
+
+{q:"The Russian Revolution of February 1917 resulted in the abdication of:",o:["Lenin","Stalin","Tsar Nicholas II","Alexander III"],a:2,e:"Tsar Nicholas II abdicated in March 1917 (February according to the Russian calendar then in use)."}, 
+
+{q:"Who was the leader of Italy during most of World War II?",o:["Benito Mussolini","Victor Emmanuel III","Giuseppe Garibaldi","Pietro Badoglio"],a:0,e:"Benito Mussolini led Fascist Italy during most of World War II."},
+
+{q:"The attack on Pearl Harbor occurred in:",o:["1939","1940","1941","1942"],a:2,e:"Japan attacked Pearl Harbor in December 1941."},
+
+{q:"Which country was the first to use atomic bombs in warfare?",o:["Germany","United States","Soviet Union","Japan"],a:1,e:"The United States used atomic bombs against Hiroshima and Nagasaki in 1945."},
+
+{q:"The United Nations headquarters is located in:",o:["Geneva","Paris","New York","London"],a:2,e:"The main headquarters of the United Nations is in New York City."},
+
+{q:"NATO was established in which year?",o:["1945","1947","1949","1955"],a:2,e:"The North Atlantic Treaty Organization was established in 1949."},
+
+{q:"The Warsaw Pact was established in:",o:["1949","1952","1955","1960"],a:2,e:"The Warsaw Pact was established in 1955."},
+
+{q:"Who was the first Chancellor of West Germany after World War II?",o:["Willy Brandt","Konrad Adenauer","Helmut Kohl","Otto von Bismarck"],a:1,e:"Konrad Adenauer became the first Chancellor of West Germany in 1949."},
+
+{q:"Which country launched Sputnik 1, the first artificial satellite?",o:["United States","Soviet Union","China","Japan"],a:1,e:"The Soviet Union launched Sputnik 1 in October 1957."},
+
+{q:"The Vietnam War ended in which year?",o:["1968","1973","1975","1979"],a:2,e:"The Vietnam War ended in 1975 with the fall of Saigon."},
+
+{q:"Who was the first Prime Minister of independent India?",o:["Mahatma Gandhi","Jawaharlal Nehru","Sardar Patel","Rajendra Prasad"],a:1,e:"Jawaharlal Nehru became India's first Prime Minister in 1947."},
+
+{q:"Who was the first Governor-General of independent Pakistan?",o:["Liaquat Ali Khan","Muhammad Ali Jinnah","Khawaja Nazimuddin","Ayub Khan"],a:1,e:"Muhammad Ali Jinnah became Pakistan's first Governor-General in 1947."},
+
+{q:"The Bandung Conference was held in which year?",o:["1945","1950","1955","1960"],a:2,e:"The Bandung Conference of Asian and African countries took place in 1955 in Indonesia."},
+
+{q:"The Non-Aligned Movement was formally established in:",o:["1955","1961","1965","1971"],a:1,e:"The Non-Aligned Movement was formally established at the Belgrade Conference in 1961."},
+
+{q:"Who was the first Secretary-General of the Non-Aligned Movement?",o:["Jawaharlal Nehru","Josip Broz Tito","Sukarno","Gamal Abdel Nasser"],a:1,e:"Josip Broz Tito of Yugoslavia was the first Secretary-General of the Non-Aligned Movement."},
+
+{q:"The Iranian Revolution took place in:",o:["1969","1973","1979","1985"],a:2,e:"The Iranian Revolution of 1979 overthrew the monarchy."},
+
+{q:"Who became the first Supreme Leader of Iran after the 1979 Revolution?",o:["Ali Khamenei","Ruhollah Khomeini","Mahmoud Ahmadinejad","Mohammad Khatami"],a:1,e:"Ayatollah Ruhollah Khomeini became Iran's first Supreme Leader."},
+
+{q:"The European Union was formally established by the Maastricht Treaty in:",o:["1989","1991","1993","1995"],a:2,e:"The Maastricht Treaty entered into force in 1993, establishing the European Union."},
+
+{q:"Who was the first female Prime Minister of India?",o:["Sarojini Naidu","Indira Gandhi","Pratibha Patil","Sonia Gandhi"],a:1,e:"Indira Gandhi became India's first female Prime Minister in 1966."},
+
+{q:"The Tiananmen Square protests took place in which year?",o:["1987","1988","1989","1991"],a:2,e:"The major Tiananmen Square protests took place in 1989."},
+
+{q:"Which South African leader spent 27 years in prison before becoming President?",o:["Desmond Tutu","Nelson Mandela","Thabo Mbeki","F. W. de Klerk"],a:1,e:"Nelson Mandela was imprisoned for 27 years before his release in 1990."},
+
+{q:"Who was the first Secretary-General of the Organization of African Unity?",o:["Kofi Annan","Diallo Telli","Nelson Mandela","Kwame Nkrumah"],a:1,e:"Guinean diplomat Diallo Telli became the first Secretary-General of the OAU in 1963."}
+
+];
+
+  
+const worldHistoryBank = [
+...worldHistoryBankPart1,
+...worldHistoryBankPart2,
+...worldHistoryBankPart3,
+...worldHistoryBankPart4
+];
+
   const worldGeographyBank = [
   ...worldGeographyBankPart1,
   ...worldGeographyBankPart2,
@@ -1863,7 +2100,7 @@ timeLeft=300;
 
 currentSubject=subject;
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : bank;
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : bank;
 
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
