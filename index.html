@@ -2723,6 +2723,11 @@ const pakistanAffairsBankPart2 = [
 
 ];
 
+  const pakistanAffairsBank = [
+...pakistanAffairsBankPart1,
+...pakistanAffairsBankPart2
+];
+  
   const internationalOrganizationsBank = [
 ...internationalOrganizationsBankPart1,
 ...internationalOrganizationsBankPart2,
@@ -2785,7 +2790,7 @@ timeLeft=300;
 currentSubject=subject;
 
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : bank;
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : subject==='Pakistan Affairs' ? pakistanAffairsBank : bank;
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
 showSection('test');
@@ -2845,8 +2850,7 @@ review+=`<div class="question"><p><b>${i+1}. ${q.q}</b></p>
 const percent=Math.round(score/selected.length*100);
 const result=document.getElementById('result');
 result.style.display='block';
-result.innerHTML=`<h2>Test Result</h2>
-<h3>Score: ${score} / ${selected.length}</h3>
+Score: ${score} / ${selected.length}</h3>
 <p>Percentage: ${percent}%</p>
 <p>Attempted: ${attempted} | Unattempted: ${selected.length-attempted}</p>
 ${review}
