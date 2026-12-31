@@ -347,23 +347,36 @@ document.getElementById(id).classList.add('active');
 window.scrollTo(0,0);
 }
 
+
 function renderSubjects(){
 const grid=document.getElementById('subjectGrid');
 grid.innerHTML='';
+
+const readySubjects=[
+'Islamic Studies',
+'Pakistan Studies',
+'General Knowledge',
+'General Science',
+'Biology'
+];
+
 subjects.forEach((s,i)=>{
-const active=i<28;
-  
+const active=readySubjects.includes(s);
+
 const div=document.createElement('div');
 div.className='subject';
+
 div.innerHTML=`
 <h3>${s}</h3>
 <p>${active?'Conceptual MCQs and timed practice tests.':'Question bank is being prepared.'}</p>
-<button class="btn ${active?'':'coming'}" ${active?`onclick="startTest('${s}')"`:'disabled'}
+<button class="btn ${active?'':'coming'}" ${active?`onclick="startTest('${s}')"`:'disabled'}>
 ${active?'Start Test':'Coming Soon'}
 </button>`;
+
 grid.appendChild(div);
 });
 }
+
 
 const bank=[
 {q:"Which Quranic principle establishes that human honour is based on righteousness rather than lineage?",o:["Wealth","Taqwa","Tribe","Nationality"],a:1,e:"The Quran identifies righteousness (taqwa) as the basis of honour."},
