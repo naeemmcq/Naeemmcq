@@ -1090,7 +1090,7 @@ result.innerHTML=`<h2>Test Result</h2>
 <p>Percentage: ${percent}%</p>
 <p>Attempted: ${attempted} | Unattempted: ${selected.length-attempted}</p>
 ${review}
-<button class="btn" onclick="startTest()">Try Another Test</button>
+<button class="btn" onclick="startTest(currentSubject)">Try Another Test</button>
 <button class="btn" onclick="showSection('subjects')">Back to Subjects</button>`;
 document.getElementById('questions').innerHTML='';
 document.querySelector('#test .card').scrollIntoView({behavior:'smooth'});
