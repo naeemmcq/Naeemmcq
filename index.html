@@ -191,7 +191,9 @@ const subjects=[
 "Pakistan Studies",
 "General Knowledge",
 "General Science",
+"Biology",
 "Computer Science",
+"Physics",
 "World Geography",
 "World History",
 "Constitution and Law",
@@ -783,6 +785,227 @@ const generalScienceBank = [
 
 ];
 
+const biologyBankPart1 = [
+
+{q:"Which cellular organelle is primarily responsible for the modification, sorting and packaging of proteins?",o:["Lysosome","Golgi apparatus","Ribosome","Peroxisome"],a:1,e:"The Golgi apparatus modifies, sorts and packages proteins into vesicles for transport or secretion."},
+
+{q:"The fluid mosaic model of the plasma membrane was proposed by:",o:["Watson and Crick","Singer and Nicolson","Schleiden and Schwann","Meselson and Stahl"],a:1,e:"Singer and Nicolson proposed the fluid mosaic model in 1972, describing proteins embedded in a fluid phospholipid bilayer."},
+
+{q:"Which stage of cellular respiration produces the greatest amount of ATP under aerobic conditions?",o:["Glycolysis","Krebs cycle","Electron transport and oxidative phosphorylation","Fermentation"],a:2,e:"The electron transport chain establishes a proton gradient that drives ATP synthesis through ATP synthase."},
+
+{q:"In eukaryotic cells, the Krebs cycle occurs in the:",o:["Cytoplasm","Mitochondrial matrix","Inner mitochondrial membrane","Nucleus"],a:1,e:"The Krebs cycle takes place mainly in the mitochondrial matrix."},
+
+{q:"Which enzyme joins Okazaki fragments during DNA replication?",o:["DNA helicase","DNA ligase","DNA primase","RNA polymerase"],a:1,e:"DNA ligase seals the gaps between Okazaki fragments by forming phosphodiester bonds."},
+
+{q:"The enzyme responsible for unwinding the DNA double helix during replication is:",o:["Ligase","Helicase","Topoisomerase","Polymerase"],a:1,e:"DNA helicase separates the two strands by disrupting hydrogen bonds between complementary bases."},
+
+{q:"A change in a single nucleotide of DNA is generally known as a:",o:["Chromosomal mutation","Point mutation","Genomic duplication","Translocation"],a:1,e:"A point mutation involves a change in one nucleotide or base pair."},
+
+{q:"Which nitrogenous base is present in RNA but absent in DNA?",o:["Thymine","Guanine","Uracil","Cytosine"],a:2,e:"RNA contains uracil instead of thymine."},
+
+{q:"The process by which information in mRNA is used to synthesize a protein is called:",o:["Replication","Transcription","Translation","Translocation"],a:2,e:"During translation, ribosomes read mRNA codons and assemble amino acids into a polypeptide."},
+
+{q:"Which type of RNA carries amino acids to the ribosome during protein synthesis?",o:["mRNA","rRNA","tRNA","snRNA"],a:2,e:"Transfer RNA carries specific amino acids to the ribosome according to the codons on mRNA."},
+
+{q:"In Mendelian genetics, the observable characteristics of an organism are called its:",o:["Genotype","Phenotype","Alleles","Genome"],a:1,e:"Phenotype refers to observable traits resulting from the interaction of genotype and environment."},
+
+{q:"A heterozygous individual for a trait has which genetic constitution?",o:["AA","aa","Aa","AAA"],a:2,e:"A heterozygous individual possesses two different alleles for a particular gene."},
+
+{q:"Which genetic principle explains the separation of two alleles during gamete formation?",o:["Law of dominance","Law of segregation","Law of independent assortment","Law of linkage"],a:1,e:"Mendel's law of segregation states that allele pairs separate during gamete formation."},
+
+{q:"The probability of obtaining a homozygous recessive offspring from a cross Aa × Aa is:",o:["25%","50%","75%","100%"],a:0,e:"The genotypic ratio is 1 AA : 2 Aa : 1 aa, so the probability of aa is 25%."},
+
+{q:"Which blood group is considered the universal red blood cell donor in the ABO and Rh systems?",o:["AB positive","A negative","O negative","O positive"],a:2,e:"O negative red blood cells lack A, B and Rh(D) antigens, making them the standard universal donor type for red cell transfusion."},
+
+{q:"Which component of blood is primarily responsible for clot formation?",o:["Erythrocytes","Leukocytes","Platelets","Plasma albumin"],a:2,e:"Platelets aggregate at damaged blood vessels and help initiate the clotting process."},
+
+{q:"Which white blood cells are mainly responsible for producing antibodies?",o:["Neutrophils","B lymphocytes","Eosinophils","Monocytes"],a:1,e:"B lymphocytes can differentiate into plasma cells, which produce antibodies."},
+
+{q:"The functional unit of the kidney is the:",o:["Neuron","Nephron","Alveolus","Glomerulus"],a:1,e:"The nephron is the structural and functional unit of the kidney, performing filtration and urine formation."},
+
+{q:"Which hormone lowers blood glucose concentration?",o:["Glucagon","Insulin","Adrenaline","Cortisol"],a:1,e:"Insulin promotes glucose uptake by many tissues and supports glycogen formation, lowering blood glucose."},
+
+{q:"Which part of the brain is primarily responsible for maintaining balance and coordinating voluntary movements?",o:["Cerebrum","Medulla oblongata","Cerebellum","Hypothalamus"],a:2,e:"The cerebellum coordinates movement, posture and balance."},
+
+{q:"The exchange of gases between blood and body tissues is known as:",o:["External respiration","Internal respiration","Pulmonary ventilation","Cellular digestion"],a:1,e:"Internal respiration refers to gas exchange between systemic blood and body tissues."},
+
+{q:"Which structure prevents food from entering the trachea during swallowing?",o:["Larynx","Epiglottis","Pharynx","Uvula"],a:1,e:"The epiglottis helps cover the laryngeal opening during swallowing, protecting the airway."},
+
+{q:"In plants, the upward transport of water and dissolved minerals mainly occurs through:",o:["Phloem","Xylem","Cambium","Epidermis"],a:1,e:"Xylem transports water and mineral ions from roots toward the aerial parts of plants."},
+
+{q:"Which plant hormone is most closely associated with cell elongation and apical dominance?",o:["Ethylene","Auxin","Abscisic acid","Cytokinin"],a:1,e:"Auxin promotes cell elongation and helps maintain apical dominance by suppressing lateral bud growth."},
+
+{q:"The opening and closing of stomata are primarily regulated by changes in the turgor pressure of:",o:["Epidermal cells","Guard cells","Xylem vessels","Root hair cells"],a:1,e:"Changes in guard-cell turgor pressure regulate the opening and closing of stomatal pores."}
+
+];
+
+const biologyBankPart2 = [
+
+{q:"Which part of the human eye controls the amount of light entering it?",o:["Retina","Cornea","Iris","Lens"],a:2,e:"The iris adjusts pupil diameter to regulate the amount of light entering the eye."},
+
+{q:"The image formed on the human retina is normally:",o:["Virtual and erect","Real and inverted","Virtual and inverted","Real and erect"],a:1,e:"The convex lens of the eye forms a real, inverted and diminished image on the retina."},
+
+{q:"Which cells of the pancreas secrete glucagon?",o:["Alpha cells","Beta cells","Delta cells","Acinar cells"],a:0,e:"Pancreatic alpha cells secrete glucagon, which increases blood glucose concentration."},
+
+{q:"Which hormone is released by the posterior pituitary gland to promote water reabsorption in kidneys?",o:["Thyroxine","ADH","Insulin","Oxytocin"],a:1,e:"Antidiuretic hormone (ADH), synthesized in the hypothalamus and released by the posterior pituitary, increases water reabsorption in the kidneys."},
+
+{q:"The natural pacemaker of the human heart is the:",o:["AV node","SA node","Bundle of His","Purkinje fibres"],a:1,e:"The sinoatrial node initiates the electrical impulses that normally regulate the heartbeat."},
+
+{q:"Which blood vessels carry oxygenated blood from the lungs to the heart?",o:["Pulmonary arteries","Pulmonary veins","Aorta","Venae cavae"],a:1,e:"Pulmonary veins carry oxygen-rich blood from the lungs to the left atrium."},
+
+{q:"Which component of the nervous system controls involuntary activities such as digestion and heart rate?",o:["Somatic nervous system","Autonomic nervous system","Central nervous system only","Sensory nervous system"],a:1,e:"The autonomic nervous system regulates involuntary functions of internal organs and glands."},
+
+{q:"The gap between two communicating neurons is called the:",o:["Axon","Dendrite","Synapse","Myelin sheath"],a:2,e:"A synapse is the junction where a neuron communicates with another neuron or an effector cell."},
+
+{q:"Which part of the respiratory system is the principal site of gaseous exchange?",o:["Trachea","Bronchi","Alveoli","Larynx"],a:2,e:"Alveoli provide a large, thin-walled surface for diffusion of oxygen and carbon dioxide."},
+
+{q:"Which enzyme in saliva begins the digestion of starch?",o:["Pepsin","Trypsin","Salivary amylase","Lipase"],a:2,e:"Salivary amylase begins starch digestion by breaking it into smaller carbohydrates."},
+
+{q:"Pepsin is most active in which environment?",o:["Strongly acidic","Neutral","Strongly alkaline","Slightly alkaline"],a:0,e:"Pepsin functions optimally in the acidic environment of the stomach."},
+
+{q:"Bile helps in the digestion of fats primarily by:",o:["Breaking peptide bonds","Emulsifying fats","Converting glucose into glycogen","Digesting cellulose"],a:1,e:"Bile salts emulsify large fat droplets into smaller droplets, increasing the surface area for lipase action."},
+
+{q:"Which organ produces bile?",o:["Gallbladder","Pancreas","Liver","Small intestine"],a:2,e:"The liver produces bile, which is stored and concentrated in the gallbladder."},
+
+{q:"The primary function of villi in the small intestine is to:",o:["Secrete hydrochloric acid","Increase surface area for absorption","Produce bile","Store undigested food"],a:1,e:"Villi and microvilli greatly increase the absorptive surface area of the small intestine."},
+
+{q:"Which microorganism is responsible for tuberculosis?",o:["Vibrio cholerae","Mycobacterium tuberculosis","Salmonella typhi","Clostridium tetani"],a:1,e:"Tuberculosis is caused by the bacterium Mycobacterium tuberculosis."},
+
+{q:"Malaria is transmitted to humans through the bite of an infected:",o:["Male Anopheles mosquito","Female Anopheles mosquito","Aedes mosquito","Culex mosquito"],a:1,e:"Female Anopheles mosquitoes transmit Plasmodium parasites to humans."},
+
+{q:"Which stage of Plasmodium enters human liver cells after an infected mosquito bite?",o:["Merozoite","Gametocyte","Sporozoite","Ookinete"],a:2,e:"Sporozoites enter the bloodstream and invade liver cells, where they develop further."},
+
+{q:"Antibiotics are generally ineffective against viral infections because viruses:",o:["Have a thick cell wall","Lack bacterial metabolic machinery and reproduce inside host cells","Are larger than bacteria","Contain no genetic material"],a:1,e:"Antibiotics target bacterial structures or processes that viruses do not possess."},
+
+{q:"Vaccination primarily provides protection by stimulating:",o:["Passive immunity only","Specific immune memory","Immediate destruction of all pathogens","Red blood cell production"],a:1,e:"Vaccines stimulate adaptive immune responses and the formation of memory cells."},
+
+{q:"Which cells are primarily responsible for cell-mediated immunity?",o:["Red blood cells","T lymphocytes","Platelets","Erythroblasts"],a:1,e:"T lymphocytes play central roles in cell-mediated immunity, including the destruction of infected cells."},
+
+{q:"The theory of natural selection is most closely associated with:",o:["Gregor Mendel","Charles Darwin","Louis Pasteur","Robert Hooke"],a:1,e:"Charles Darwin explained evolution through natural selection in his work on the origin of species."},
+
+{q:"The term 'survival of the fittest' refers primarily to:",o:["The strongest organisms always surviving","Organisms with greater reproductive success passing on their traits","The oldest organisms surviving","Organisms avoiding all mutations"],a:1,e:"Evolutionary fitness means reproductive success in a particular environment, not simply physical strength."},
+
+{q:"A group of individuals of the same species living in a particular area is called a:",o:["Community","Population","Ecosystem","Biome"],a:1,e:"A population consists of members of the same species occupying a particular area."},
+
+{q:"Which ecological pyramid is always upright?",o:["Pyramid of numbers","Pyramid of biomass","Pyramid of energy","All pyramids"],a:2,e:"Energy decreases at each successive trophic level, so the energy pyramid is always upright."},
+
+{q:"The major role of decomposers in an ecosystem is to:",o:["Produce solar energy","Recycle nutrients by breaking down organic matter","Consume only living plants","Convert oxygen into nitrogen"],a:1,e:"Decomposers such as bacteria and fungi break down dead organisms and wastes, returning nutrients to the ecosystem."}
+
+];
+
+const biologyBankPart3 = [
+
+{q:"Which photosynthetic pigment directly participates in the light reactions of photosynthesis?",o:["Chlorophyll a","Chlorophyll b","Carotene","Xanthophyll"],a:0,e:"Chlorophyll a is the primary reaction-centre pigment in photosystems."},
+
+{q:"The Calvin cycle takes place in which part of the chloroplast?",o:["Thylakoid lumen","Stroma","Outer membrane","Granum"],a:1,e:"The Calvin cycle occurs in the stroma, where carbon dioxide is fixed into organic molecules."},
+
+{q:"During photosynthesis, the oxygen released into the atmosphere originates from:",o:["Carbon dioxide","Glucose","Water","Chlorophyll"],a:2,e:"Photolysis of water during the light-dependent reactions releases oxygen."},
+
+{q:"Which enzyme catalyses the fixation of carbon dioxide in the Calvin cycle?",o:["ATP synthase","RuBisCO","Catalase","Amylase"],a:1,e:"RuBisCO catalyses the addition of carbon dioxide to ribulose-1,5-bisphosphate."},
+
+{q:"Which plants are adapted to reduce photorespiration by initially fixing carbon dioxide into a four-carbon compound?",o:["C3 plants","C4 plants","CAM plants only","Non-vascular plants"],a:1,e:"C4 plants initially fix carbon dioxide into a four-carbon compound, concentrating CO2 around RuBisCO."},
+
+{q:"In CAM plants, stomata generally open during:",o:["The daytime","The night","Both day and night equally","Only during rainfall"],a:1,e:"CAM plants open stomata at night to reduce water loss in dry environments."},
+
+{q:"Which plant tissue transports manufactured food from leaves to other parts of the plant?",o:["Xylem","Phloem","Cortex","Endodermis"],a:1,e:"Phloem transports sugars and other organic nutrients from sources to sinks."},
+
+{q:"The upward movement of water in tall trees is mainly explained by:",o:["Root pressure alone","Transpiration pull and cohesion-tension","Active transport in xylem","Diffusion through bark"],a:1,e:"Transpiration creates tension in xylem, while cohesion between water molecules helps maintain a continuous water column."},
+
+{q:"Which tissue is responsible for secondary growth in dicot stems?",o:["Apical meristem","Vascular cambium","Epidermis","Parenchyma"],a:1,e:"Vascular cambium produces secondary xylem and secondary phloem, increasing stem thickness."},
+
+{q:"Which plant hormone is primarily associated with fruit ripening?",o:["Auxin","Gibberellin","Ethylene","Cytokinin"],a:2,e:"Ethylene is a gaseous plant hormone that promotes fruit ripening."},
+
+{q:"Which hormone generally promotes seed dormancy and helps plants respond to water stress?",o:["Abscisic acid","Auxin","Gibberellin","Cytokinin"],a:0,e:"Abscisic acid promotes seed dormancy and helps regulate stomatal closure during water stress."},
+
+{q:"The formation of haploid spores through meiosis in plants occurs in:",o:["Gametophyte only","Sporophyte","Zygote only","Endosperm"],a:1,e:"The diploid sporophyte produces haploid spores by meiosis."},
+
+{q:"Double fertilization is a characteristic feature of:",o:["Bryophytes","Pteridophytes","Gymnosperms","Angiosperms"],a:3,e:"In angiosperms, one sperm fertilizes the egg and another fuses with the polar nuclei to form the endosperm nucleus."},
+
+{q:"Which structure develops into the seed after fertilization in flowering plants?",o:["Ovary wall","Ovule","Stigma","Anther"],a:1,e:"The fertilized ovule develops into a seed, while the ovary usually develops into the fruit."},
+
+{q:"In humans, which chromosome combination normally determines a male individual's sex?",o:["XX","XY","YY","XO"],a:1,e:"Typical human males have XY sex chromosomes, while typical females have XX."},
+
+{q:"A trait controlled by a gene located on the X chromosome is described as:",o:["Autosomal","X-linked","Polygenic only","Mitochondrial"],a:1,e:"X-linked traits are controlled by genes located on the X chromosome."},
+
+{q:"Haemophilia is commonly inherited as:",o:["Autosomal dominant","X-linked recessive","Y-linked dominant","Mitochondrial"],a:1,e:"The common forms of haemophilia A and B are X-linked recessive disorders."},
+
+{q:"Which process produces genetic variation by exchanging segments between homologous chromosomes?",o:["Binary fission","Crossing over","Translation","DNA repair"],a:1,e:"Crossing over occurs during prophase I of meiosis and creates new allele combinations."},
+
+{q:"The genetic material of most organisms is:",o:["RNA only","DNA","Protein","Lipid"],a:1,e:"DNA is the hereditary material in almost all cellular organisms, although some viruses use RNA."},
+
+{q:"Which technique is commonly used to amplify a specific DNA segment in the laboratory?",o:["ELISA","PCR","Chromatography","Electrophoresis alone"],a:1,e:"Polymerase chain reaction amplifies selected DNA sequences through repeated cycles of denaturation, annealing and extension."},
+
+{q:"Restriction endonucleases are used in genetic engineering because they:",o:["Join amino acids","Cut DNA at specific recognition sequences","Produce ATP","Translate mRNA"],a:1,e:"Restriction enzymes recognize particular DNA sequences and cut DNA at or near those sites."},
+
+{q:"Which organism is commonly used as a vector in genetic engineering to transfer genes into plants?",o:["Escherichia coli","Agrobacterium tumefaciens","Plasmodium vivax","Saccharomyces cerevisiae"],a:1,e:"Agrobacterium tumefaciens naturally transfers DNA into plant cells and is widely used in plant genetic engineering."},
+
+{q:"The main purpose of gel electrophoresis in molecular biology is to:",o:["Synthesize DNA","Separate DNA fragments according to size","Destroy proteins","Produce antibodies"],a:1,e:"DNA fragments migrate through a gel under an electric field and are separated mainly by size."},
+
+{q:"Which organelle contains enzymes responsible for intracellular digestion?",o:["Ribosome","Lysosome","Chloroplast","Centrosome"],a:1,e:"Lysosomes contain hydrolytic enzymes that digest cellular waste and unwanted materials."},
+
+{q:"Which cellular structure is primarily responsible for aerobic ATP production?",o:["Golgi apparatus","Mitochondrion","Nucleolus","Rough endoplasmic reticulum"],a:1,e:"Mitochondria generate most ATP through oxidative phosphorylation during aerobic respiration."}
+
+];
+
+const biologyBankPart4 = [
+
+{q:"Which phase of meiosis is characterized by the separation of homologous chromosomes?",o:["Prophase I","Metaphase II","Anaphase I","Anaphase II"],a:2,e:"During anaphase I, homologous chromosomes separate and move towards opposite poles."},
+
+{q:"The crossing over of genetic material occurs during which stage of meiosis?",o:["Leptotene","Zygotene","Pachytene","Diplotene"],a:2,e:"Crossing over occurs during pachytene of prophase I, when homologous chromosomes exchange corresponding DNA segments."},
+
+{q:"Which type of cell division is responsible for growth and tissue repair in humans?",o:["Meiosis","Mitosis","Binary fission","Budding"],a:1,e:"Mitosis produces genetically similar daughter cells and is essential for growth and tissue repair."},
+
+{q:"The diploid chromosome number in a normal human somatic cell is:",o:["23","44","46","48"],a:2,e:"Human somatic cells normally contain 46 chromosomes arranged in 23 pairs."},
+
+{q:"Which hormone triggers ovulation in human females?",o:["FSH","LH","Progesterone","Prolactin"],a:1,e:"A surge in luteinizing hormone triggers ovulation, the release of an egg from the mature follicle."},
+
+{q:"Which hormone maintains the uterine lining during pregnancy?",o:["Testosterone","Progesterone","Adrenaline","Thyroxine"],a:1,e:"Progesterone maintains the endometrium and supports conditions necessary for pregnancy."},
+
+{q:"Fertilization in humans normally takes place in the:",o:["Uterus","Cervix","Ampulla of the fallopian tube","Vagina"],a:2,e:"Fertilization most commonly occurs in the ampullary region of the fallopian tube."},
+
+{q:"Which embryonic structure gives rise to the central nervous system?",o:["Mesoderm","Endoderm","Ectoderm","Trophoblast"],a:2,e:"The ectoderm forms the neural plate, which develops into the brain and spinal cord."},
+
+{q:"The placenta performs all of the following functions EXCEPT:",o:["Exchange of gases","Transfer of nutrients","Removal of fetal wastes","Production of red blood cells throughout adult life"],a:3,e:"The placenta supports exchange between maternal and fetal blood and produces hormones; it does not produce adult red blood cells throughout life."},
+
+{q:"Which genetic disorder results from the presence of an extra chromosome 21?",o:["Turner syndrome","Klinefelter syndrome","Down syndrome","Cri-du-chat syndrome"],a:2,e:"Down syndrome is most commonly caused by trisomy 21."},
+
+{q:"Turner syndrome is typically associated with which chromosome constitution?",o:["XXY","XO","XXX","XYY"],a:1,e:"Turner syndrome usually results from complete or partial absence of one X chromosome, commonly represented as 45,X."},
+
+{q:"Which scientist is widely known for establishing the principles of bacterial transformation through experiments with pneumococcus?",o:["Frederick Griffith","Louis Pasteur","Robert Koch","Alexander Fleming"],a:0,e:"Frederick Griffith demonstrated bacterial transformation in 1928 using Streptococcus pneumoniae."},
+
+{q:"The experiment demonstrating that DNA is the genetic material of bacteriophages was conducted by:",o:["Watson and Crick","Hershey and Chase","Meselson and Stahl","Beadle and Tatum"],a:1,e:"Hershey and Chase used radioactive labeling of DNA and protein to demonstrate that DNA enters bacterial cells during phage infection."},
+
+{q:"Which experiment demonstrated that DNA replication is semiconservative?",o:["Griffith's experiment","Meselson-Stahl experiment","Hershey-Chase experiment","Miller-Urey experiment"],a:1,e:"Meselson and Stahl demonstrated semiconservative DNA replication using nitrogen isotope labeling."},
+
+{q:"The Miller-Urey experiment provided experimental support for the possibility of:",o:["Evolution by natural selection","Organic molecule formation under simulated early-Earth conditions","DNA replication","Cell division"],a:1,e:"The experiment produced organic compounds, including amino acids, under simulated early-Earth atmospheric conditions."},
+
+{q:"Which evolutionary process changes allele frequencies through random sampling, especially in small populations?",o:["Natural selection","Genetic drift","Gene expression","Artificial selection"],a:1,e:"Genetic drift causes random changes in allele frequencies and can have a strong effect in small populations."},
+
+{q:"The independent evolution of similar adaptations in unrelated organisms is called:",o:["Divergent evolution","Convergent evolution","Co-evolution","Artificial selection"],a:1,e:"Convergent evolution occurs when unrelated organisms independently develop similar features under similar selective pressures."},
+
+{q:"Which of the following is an example of a vestigial structure in humans?",o:["Heart","Appendix","Liver","Kidney"],a:1,e:"The human appendix is commonly cited as a vestigial structure, although it also has immune-related functions."},
+
+{q:"The scientific naming system consisting of genus and species was popularized by:",o:["Charles Darwin","Carolus Linnaeus","Gregor Mendel","Aristotle"],a:1,e:"Carolus Linnaeus developed and popularized binomial nomenclature for naming organisms."},
+
+{q:"In binomial nomenclature, the first word of a scientific name represents the:",o:["Species","Family","Genus","Order"],a:2,e:"The first word represents the genus, while the second is the specific epithet."},
+
+{q:"Which taxonomic category is the broadest among the following?",o:["Class","Order","Family","Phylum"],a:3,e:"Phylum is broader than class, order and family in the standard taxonomic hierarchy."},
+
+{q:"Which ecological relationship benefits one organism while harming the other?",o:["Mutualism","Commensalism","Parasitism","Neutralism"],a:2,e:"In parasitism, the parasite benefits while the host is harmed."},
+
+{q:"The maximum population size that an environment can sustain over time is called:",o:["Biotic potential","Carrying capacity","Population density","Ecological succession"],a:1,e:"Carrying capacity is the population size an environment can support sustainably with available resources."},
+
+{q:"Which biogeochemical cycle has no significant gaseous phase under natural conditions?",o:["Carbon cycle","Nitrogen cycle","Phosphorus cycle","Water cycle"],a:2,e:"The phosphorus cycle is primarily sedimentary and lacks a substantial atmospheric phase."},
+
+{q:"Which process converts atmospheric nitrogen into ammonia through the action of certain microorganisms?",o:["Nitrification","Denitrification","Nitrogen fixation","Ammonification"],a:2,e:"Nitrogen-fixing microorganisms convert atmospheric nitrogen into ammonia or related forms usable in biological systems."}
+
+];
+const biologyBank = [
+    ...biologyBankPart1,
+    ...biologyBankPart2,
+    ...biologyBankPart3,
+    ...biologyBankPart4
+];
 let selected=[];
 let timerInterval=null;
 let timeLeft=300;
