@@ -230,6 +230,14 @@ Start Mock Test
 </button>
   </div>
   
+<div class="card">
+<h3>English Grammar & Composition – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('English Grammar & Composition')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -428,7 +436,8 @@ const readySubjects=[
 'World History',
 'Constitution and Law',
 'International Organizations',
-'Pakistan Affairs'
+'Pakistan Affairs',
+  'English Grammar & Composition'
 ];
 
 subjects.forEach((s,i)=>{
@@ -2720,6 +2729,214 @@ const pakistanAffairsBankPart2 = [
  {q:"Which Pakistani city hosted the fourth SAARC Summit in 1988?",o:["Lahore","Karachi","Islamabad","Peshawar"],a:2,e:"The fourth SAARC Summit was held in Islamabad in December 1988."}, 
 
 ];
+  const englishGrammarBank = [
+
+{q:"Which of the following is a noun?",o:["Beautiful","Quickly","Honesty","Run"],a:2,e:"Honesty is an abstract noun representing a quality."},
+
+{q:"Identify the adjective in the sentence: She is an intelligent girl.",o:["She","Is","Intelligent","Girl"],a:2,e:"Intelligent describes the noun 'girl'."},
+
+{q:"Which of the following is an adverb?",o:["Careful","Carefully","Care","Caring"],a:1,e:"Carefully modifies a verb, adjective or another adverb."},
+
+{q:"Choose the correct plural of 'Criterion'.",o:["Criterions","Criteria","Criteriones","Criterias"],a:1,e:"Criteria is the correct plural form of criterion."},
+
+{q:"What is the past participle of 'Write'?",o:["Wrote","Writing","Written","Writes"],a:2,e:"Written is the past participle of write."},
+
+{q:"Choose the correct article: He is ___ honest man.",o:["A","An","The","No article"],a:1,e:"An is used before a vowel sound; honest begins with a vowel sound."},
+
+{q:"Choose the correct preposition: He is good ___ mathematics.",o:["In","At","On","For"],a:1,e:"The correct expression is 'good at'."},
+
+{q:"Identify the pronoun: They are playing cricket.",o:["Are","Playing","Cricket","They"],a:3,e:"They is a personal pronoun."},
+
+{q:"Which sentence is grammatically correct?",o:["She do her work.","She does her work.","She doing her work.","She done her work."],a:1,e:"A singular third-person subject takes does in the simple present tense."},
+
+{q:"Choose the correct synonym of 'Abundant'.",o:["Scarce","Plentiful","Limited","Insufficient"],a:1,e:"Abundant means plentiful or available in large quantities."},
+
+{q:"Choose the antonym of 'Ancient'.",o:["Old","Historic","Modern","Antique"],a:2,e:"Modern is the opposite of ancient."},
+
+{q:"What is the comparative degree of 'Good'?",o:["Gooder","Best","Better","More good"],a:2,e:"Better is the comparative degree of good."},
+
+{q:"Choose the correct passive voice: He writes a letter.",o:["A letter wrote by him.","A letter is written by him.","A letter was written by him.","A letter has written by him."],a:1,e:"Simple present active voice changes to is/am/are + past participle in passive voice."},
+
+{q:"Choose the correct indirect speech: He said, 'I am busy.'",o:["He said that I am busy.","He said that he was busy.","He says that he was busy.","He said he is busy."],a:1,e:"In reported speech, present simple of be changes to past simple when the reporting verb is past."},
+
+{q:"Identify the conjunction: I was tired but continued working.",o:["I","Tired","But","Working"],a:2,e:"But is a coordinating conjunction expressing contrast."},
+
+{q:"Choose the correct spelling.",o:["Accomodation","Accommodation","Acommodation","Accommadation"],a:1,e:"Accommodation is the correct spelling."},
+
+{q:"Which of the following is an abstract noun?",o:["Table","Chair","Freedom","Book"],a:2,e:"Freedom is an abstract noun representing a concept."},
+
+{q:"Choose the correct form: Neither Ali nor Ahmed ___ present.",o:["Are","Were","Is","Have"],a:2,e:"With neither...nor, the verb agrees with the nearer singular subject Ahmed."},
+
+{q:"What is the plural of 'Mouse'?",o:["Mouses","Mice","Mices","Mouse"],a:1,e:"Mice is the irregular plural of mouse."},
+
+{q:"Choose the correct preposition: She is interested ___ music.",o:["At","On","In","For"],a:2,e:"The correct expression is interested in."},
+
+{q:"Which tense is used in: 'I have completed my work'?",o:["Simple past","Present perfect","Past perfect","Present continuous"],a:1,e:"Have + past participle forms the present perfect tense."},
+
+{q:"Choose the correct sentence.",o:["He has went home.","He have gone home.","He has gone home.","He gone home."],a:2,e:"Has + gone is the correct present perfect construction."},
+
+{q:"Identify the subject: The children are playing in the park.",o:["Are playing","In the park","The children","Playing"],a:2,e:"The children perform the action and are the subject."},
+
+{q:"Choose the antonym of 'Expand'.",o:["Increase","Enlarge","Contract","Extend"],a:2,e:"Contract means to become smaller or reduce in size."},
+
+{q:"Choose the synonym of 'Brave'.",o:["Cowardly","Courageous","Fearful","Weak"],a:1,e:"Courageous means brave."},
+
+{q:"Which is a collective noun?",o:["Boy","Team","Player","Girl"],a:1,e:"Team refers to a group of individuals."},
+
+{q:"Choose the correct form: If I ___ rich, I would help the poor.",o:["Am","Was","Were","Be"],a:2,e:"Were is used in the hypothetical second conditional."},
+
+{q:"What is the superlative degree of 'Bad'?",o:["Badder","Worst","Worse","More bad"],a:1,e:"Worst is the superlative degree of bad."},
+
+{q:"Choose the correct article: She bought ___ umbrella.",o:["A","An","The","No article"],a:1,e:"An is used before the vowel sound in umbrella."},
+
+{q:"Identify the interjection: Hurrah! We have won the match.",o:["We","Match","Hurrah","Won"],a:2,e:"Hurrah expresses joy or excitement."},
+
+{q:"Choose the correct preposition: He depends ___ his parents.",o:["At","On","With","For"],a:1,e:"The correct expression is depends on."},
+
+{q:"Which sentence is in the future tense?",o:["I went to school.","I go to school.","I will go to school.","I am going to school yesterday."],a:2,e:"Will go expresses a future action."},
+
+{q:"Choose the correct spelling.",o:["Separate","Seperate","Seperete","Separete"],a:0,e:"Separate is the correct spelling."},
+
+{q:"What is the opposite of 'Generous'?",o:["Kind","Helpful","Selfish","Charitable"],a:2,e:"Selfish is an antonym of generous."},
+
+{q:"Identify the verb: Birds fly in the sky.",o:["Birds","Fly","Sky","The"],a:1,e:"Fly is the action verb in the sentence."},
+
+{q:"Choose the correct form: Each of the students ___ a book.",o:["Have","Has","Are having","Were"],a:1,e:"Each is singular and takes a singular verb."},
+
+{q:"What is the plural of 'Analysis'?",o:["Analysises","Analysis","Analyses","Analysies"],a:2,e:"Analyses is the correct plural form of analysis."},
+
+{q:"Choose the correct preposition: He was born ___ 1990.",o:["At","On","In","By"],a:2,e:"In is used with years."},
+
+{q:"Which of the following is a proper noun?",o:["City","Country","Pakistan","River"],a:2,e:"Pakistan is the specific name of a country."},
+
+{q:"Choose the correct synonym of 'Rapid'.",o:["Slow","Fast","Weak","Late"],a:1,e:"Rapid means fast or quick."},
+
+{q:"Choose the correct antonym of 'Victory'.",o:["Success","Triumph","Defeat","Achievement"],a:2,e:"Defeat is the opposite of victory."},
+
+{q:"Which sentence contains a possessive pronoun?",o:["This book is mine.","I read a book.","He reads daily.","They are playing."],a:0,e:"Mine indicates ownership and is a possessive pronoun."},
+
+{q:"Choose the correct form: The news ___ true.",o:["Are","Were","Is","Have"],a:2,e:"News is grammatically singular."},
+
+{q:"Identify the adverb: He runs quickly.",o:["He","Runs","Quickly","None"],a:2,e:"Quickly describes how he runs."},
+
+{q:"Choose the correct preposition: She is afraid ___ dogs.",o:["From","Of","At","With"],a:1,e:"The correct expression is afraid of."},
+
+{q:"Which is the correct past tense of 'Teach'?",o:["Teached","Taught","Teaching","Teaches"],a:1,e:"Taught is the simple past tense of teach."},
+
+{q:"Choose the correct sentence.",o:["I prefer tea than coffee.","I prefer tea to coffee.","I prefer tea from coffee.","I prefer tea over than coffee."],a:1,e:"The standard construction is prefer one thing to another."},
+
+{q:"What is the feminine gender of 'Nephew'?",o:["Niece","Aunt","Sister","Mother"],a:0,e:"Niece is the feminine form of nephew."},
+
+{q:"Choose the correct preposition: The teacher divided the class ___ four groups.",o:["Between","Among","Into","With"],a:2,e:"Divided into is the correct expression when forming groups."},
+
+{q:"Identify the sentence type: Please close the door.",o:["Interrogative","Imperative","Exclamatory","Assertive"],a:1,e:"An imperative sentence expresses a command or request."}
+
+];
+  const englishGrammarBankPart2 = [
+
+{q:"Choose the correct form: By next year, she ___ her degree.",o:["Completes","Will complete","Will have completed","Has completed"],a:2,e:"Future perfect describes an action completed before a specified future time."},
+
+{q:"Identify the type of clause: I know that he is honest.",o:["Adverb clause","Noun clause","Adjective clause","Independent clause"],a:1,e:"That he is honest functions as the object of the verb know."},
+
+{q:"Choose the correct indirect speech: She said, 'I have finished my work.'",o:["She said that she has finished her work.","She said that she had finished her work.","She says that she finished her work.","She said that I had finished my work."],a:1,e:"Present perfect changes to past perfect in reported speech when the reporting verb is past."},
+
+{q:"Choose the correct passive voice: They are building a bridge.",o:["A bridge is built by them.","A bridge was being built by them.","A bridge is being built by them.","A bridge has been built by them."],a:2,e:"Present continuous passive uses is/am/are + being + past participle."},
+
+{q:"Which of the following is a compound sentence?",o:["Although he was tired, he worked.","He was tired, but he continued working.","Working hard is important.","When he arrived, we left."],a:1,e:"A compound sentence joins independent clauses using a coordinating conjunction."},
+
+{q:"Choose the correct preposition: He is senior ___ me.",o:["Than","To","From","With"],a:1,e:"Senior takes the preposition to, not than."},
+
+{q:"What does the idiom 'Once in a blue moon' mean?",o:["Very frequently","Very rarely","Every night","Unexpectedly"],a:1,e:"It means something that happens very rarely."},
+
+{q:"Choose the correct spelling.",o:["Privilege","Priviledge","Privelege","Privilage"],a:0,e:"Privilege is the correct spelling."},
+
+{q:"Identify the figure of speech: The wind whispered through the trees.",o:["Simile","Metaphor","Personification","Hyperbole"],a:2,e:"Personification gives a human quality, whispering, to the wind."},
+
+{q:"Choose the correct form: Neither of the two boys ___ present.",o:["Are","Were","Is","Have"],a:2,e:"Neither is treated as singular in standard formal English."},
+
+{q:"Choose the correct synonym of 'Obsolete'.",o:["Modern","Outdated","Current","Recent"],a:1,e:"Obsolete means no longer in use or outdated."},
+
+{q:"Choose the antonym of 'Hostile'.",o:["Aggressive","Unfriendly","Friendly","Violent"],a:2,e:"Friendly is the opposite of hostile."},
+
+{q:"Which sentence is grammatically correct?",o:["He is one of those students who works hard.","He is one of those students who work hard.","He are one of those students who work hard.","He is one of those student who works hard."],a:1,e:"The relative pronoun who refers to students, so the verb is plural."},
+
+{q:"Choose the correct preposition: She congratulated me ___ my success.",o:["For","At","On","With"],a:2,e:"The correct expression is congratulate someone on something."},
+
+{q:"What is the past tense of 'Seek'?",o:["Seeked","Sought","Seeking","Seeks"],a:1,e:"Sought is the simple past tense and past participle of seek."},
+
+{q:"Choose the correct article: He is ___ European citizen.",o:["An","A","The","No article"],a:1,e:"European begins with the consonant sound /j/, so a is correct."},
+
+{q:"Identify the main verb: She has been studying for three hours.",o:["Has","Been","Studying","Three"],a:2,e:"Studying is the main lexical verb; has and been are auxiliary verbs."},
+
+{q:"Choose the correct sentence.",o:["No sooner he arrived than it started raining.","No sooner had he arrived than it started raining.","No sooner he had arrived when it started raining.","No sooner did he arrived than it started raining."],a:1,e:"No sooner is commonly followed by inversion with had, and then."},
+
+{q:"What does the idiom 'Break the ice' mean?",o:["To destroy something","To start a friendly conversation","To become angry","To end a relationship"],a:1,e:"It means to overcome initial awkwardness and begin social interaction."},
+
+{q:"Choose the correct antonym of 'Benevolent'.",o:["Kind","Generous","Malevolent","Helpful"],a:2,e:"Malevolent means having an evil or harmful disposition."},
+
+{q:"Which of the following is a complex sentence?",o:["Ali and Ahmed play cricket.","He worked hard, and he succeeded.","Although it was raining, we went out.","The sun rises in the east."],a:2,e:"It contains a dependent clause and an independent clause."},
+
+{q:"Choose the correct preposition: He abstained ___ smoking.",o:["From","Of","With","At"],a:0,e:"The correct expression is abstain from."},
+
+{q:"Choose the correct form: If she had studied harder, she ___ the examination.",o:["Would pass","Will pass","Would have passed","Passed"],a:2,e:"The third conditional uses if + past perfect and would have + past participle."},
+
+{q:"Identify the type of noun: Childhood is the happiest period of life.",o:["Proper noun","Collective noun","Abstract noun","Material noun"],a:2,e:"Childhood is an abstract noun representing a state or period of life."},
+
+{q:"Choose the correct indirect speech: He said to me, 'Do you know him?'",o:["He asked me if I knew him.","He asked me do I know him.","He told me if I knew him.","He said whether I know him."],a:0,e:"A yes/no question in reported speech uses if or whether and statement word order."},
+
+{q:"Choose the correct passive voice: Someone has stolen my bicycle.",o:["My bicycle was stolen.","My bicycle has been stolen.","My bicycle is stolen.","My bicycle had stolen."],a:1,e:"Present perfect passive uses has/have been + past participle."},
+
+{q:"Which punctuation mark is used to indicate possession?",o:["Comma","Colon","Apostrophe","Semicolon"],a:2,e:"An apostrophe indicates possession, as in John's book."},
+
+{q:"Choose the correct spelling.",o:["Acquaintance","Aquantance","Acquantance","Acquaintence"],a:0,e:"Acquaintance is the correct spelling."},
+
+{q:"What is the synonym of 'Diligent'?",o:["Lazy","Careless","Hardworking","Negligent"],a:2,e:"Diligent means hardworking and careful."},
+
+{q:"Choose the antonym of 'Transparent'.",o:["Clear","Obvious","Opaque","Visible"],a:2,e:"Opaque means not allowing light to pass through; it is the opposite of transparent."},
+
+{q:"Choose the correct form: The committee ___ submitted its report.",o:["Have","Has","Are","Were"],a:1,e:"A committee acting as one unit takes a singular verb in this sentence."},
+
+{q:"Identify the phrase: The man wearing a black coat is my uncle.",o:["The man","Wearing a black coat","Is my uncle","My uncle"],a:1,e:"Wearing a black coat is a participial phrase describing the man."},
+
+{q:"Choose the correct preposition: He was accused ___ theft.",o:["For","With","Of","By"],a:2,e:"The correct expression is accused of."},
+
+{q:"What does the idiom 'A blessing in disguise' mean?",o:["A hidden problem","Something good that initially seems bad","An unexpected punishment","A false promise"],a:1,e:"It refers to something that appears unfortunate but later proves beneficial."},
+
+{q:"Choose the correct sentence.",o:["She is married with a doctor.","She is married to a doctor.","She married with a doctor.","She is marry to a doctor."],a:1,e:"The correct expression is married to someone."},
+
+{q:"Which of the following is an example of a simile?",o:["He is a lion in battle.","The world is a stage.","Her smile was like sunshine.","Time is money."],a:2,e:"A simile compares two things using like or as."},
+
+{q:"Choose the correct form: Hardly had I reached the station ___ the train arrived.",o:["Than","When","Then","That"],a:1,e:"The standard construction is hardly...when."},
+
+{q:"Identify the type of sentence: What a beautiful painting!",o:["Assertive","Imperative","Interrogative","Exclamatory"],a:3,e:"It expresses strong emotion or admiration."},
+
+{q:"Choose the correct preposition: He is capable ___ doing this work.",o:["To","For","Of","With"],a:2,e:"The correct expression is capable of."},
+
+{q:"Choose the correct plural of 'Phenomenon'.",o:["Phenomenons","Phenomena","Phenomenas","Phenomenae"],a:1,e:"Phenomena is the correct plural of phenomenon."},
+
+{q:"Which word is a conjunction of contrast?",o:["Because","Although","Therefore","Moreover"],a:1,e:"Although introduces a contrasting or concessive clause."},
+
+{q:"Choose the correct form: I wish I ___ a bird.",o:["Am","Was","Were","Be"],a:2,e:"Were is traditionally used in hypothetical expressions after wish."},
+
+{q:"What is the meaning of the phrasal verb 'Give up'?",o:["Continue","Surrender or stop trying","Distribute","Collect"],a:1,e:"Give up means to stop trying or abandon something."},
+
+{q:"Choose the correct sentence.",o:["Each student must bring their book.","Each student must bring his or her book.","Each students must bring his book.","Each student must brings his book."],a:1,e:"His or her is traditionally used to agree with the singular antecedent each student."},
+
+{q:"Which of the following is a dangling modifier?",o:["Walking along the road, I saw a bird.","Walking along the road, the flowers looked beautiful.","I saw a bird while walking along the road.","The flowers looked beautiful in the garden."],a:1,e:"The introductory phrase incorrectly appears to modify the flowers as if they were walking."},
+
+{q:"Choose the correct preposition: The train arrived ___ time.",o:["At","In","On","By"],a:2,e:"On time means punctual or at the scheduled time."},
+
+{q:"Which of the following is an example of alliteration?",o:["The stars danced in the sky.","Peter Piper picked a peck of pickled peppers.","Life is a journey.","He is as brave as a lion."],a:1,e:"Alliteration is the repetition of initial consonant sounds in nearby words."},
+
+{q:"Choose the correct word: The principal gave me some useful ___.",o:["Advices","Advice","An advice","Advises"],a:1,e:"Advice is an uncountable noun and does not normally take a plural form."},
+
+{q:"What is the primary purpose of a thesis statement in an essay?",o:["To provide the bibliography","To state the central argument or main idea","To introduce every paragraph","To conclude the essay"],a:1,e:"A thesis statement presents the central argument or controlling idea of an essay."}
+
+];
+  const englishGrammarCompositionBank = [
+...englishGrammarBank,
+...englishGrammarBankPart2
+];
 
   const pakistanAffairsBank = [
 ...pakistanAffairsBankPart1,
@@ -2782,20 +2999,19 @@ let currentBank=bank;
 
 function startTest(subject='Islamic Studies'){
 clearInterval(timerInterval);
-submitted=false;
-timeLeft=300;
-
-currentSubject=subject;
-
-
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : subject==='Pakistan Affairs' ? pakistanAffairsBank : bank;
-selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
 showSection('test');
 document.querySelector('#test h2').textContent=subject+' Test';
 document.getElementById('result').style.display='none';
 document.getElementById('timer').classList.remove('danger');
+  submitted=false;
+timeLeft=300;
 
+currentSubject=subject;
+
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : subject==='Pakistan Affairs' ? pakistanAffairsBank : subject==='English Grammar & Composition' ? englishGrammarCompositionBank : bank;
+
+selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 renderQuestions();
 updateTimer();
 
