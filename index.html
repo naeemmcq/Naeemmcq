@@ -296,6 +296,14 @@ Start Mock Test
 </button>
   </div>
 
+  <div class="card">
+<h3>Election Act, 2017 (Pakistan) – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Election Act, 2017 (Pakistan)')">
+Start Mock Test
+</button>
+  </div>
+  
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -502,7 +510,8 @@ const readySubjects=[
   'Pedagogy & Educational Psychology',
   'Chemistry',
   'Current Affairs',
-'Urdu Grammar & Literature'
+'Urdu Grammar & Literature',
+  'Election Act, 2017 (Pakistan)'
 ];
 
 subjects.forEach((s,i)=>{
@@ -4435,6 +4444,108 @@ const urduGrammarBank = [
 
 ];
 
+  const electionActBank = [
+{q:"In which year was the Elections Act enacted in Pakistan?",o:["2015","2016","2017","2018"],a:2,e:"The Elections Act was enacted in 2017."},
+{q:"What is the Act number of the Elections Act, 2017?",o:["XXXI of 2017","XXXII of 2017","XXXIII of 2017","XXXIV of 2017"],a:2,e:"The Elections Act, 2017 is Act No. XXXIII of 2017."},
+{q:"On which date did the Elections Act, 2017 receive presidential assent?",o:["14 August 2017","2 October 2017","25 December 2017","1 January 2018"],a:1,e:"The Act received presidential assent on 2 October 2017."},
+{q:"The Elections Act, 2017 extends to:",o:["Punjab only","All provinces except Islamabad","The whole of Pakistan","Federal areas only"],a:2,e:"Section 1 extends the Act to the whole of Pakistan."},
+{q:"Which section deals with the short title, extent and commencement?",o:["Section 1","Section 2","Section 3","Section 4"],a:0,e:"Section 1 deals with the short title, extent and commencement."},
+{q:"Which section of the Elections Act contains definitions?",o:["Section 1","Section 2","Section 5","Section 10"],a:1,e:"Section 2 contains definitions used in the Act."},
+{q:"Which institution is primarily responsible for conducting elections in Pakistan?",o:["Supreme Court","Election Commission of Pakistan","National Assembly","Ministry of Interior"],a:1,e:"The Election Commission of Pakistan is responsible for organizing and conducting elections."},
+{q:"The Election Commission of Pakistan is constitutionally established under which Article?",o:["Article 213","Article 218","Article 220","Article 224"],a:1,e:"Article 218 of the Constitution provides for the Election Commission."},
+{q:"Which chapter of the Elections Act deals with the Election Commission of Pakistan?",o:["Chapter I","Chapter II","Chapter III","Chapter IV"],a:1,e:"Chapter II deals with the Election Commission of Pakistan."},
+{q:"Section 3 of the Elections Act deals with:",o:["Delimitation","Procedure of the Commission","Electoral rolls","Political parties"],a:1,e:"Section 3 concerns the procedure of the Commission."},
+{q:"Which section empowers the Commission to issue directions?",o:["Section 3","Section 4","Section 5","Section 6"],a:1,e:"Section 4 deals with the power to issue directions."},
+{q:"Which section deals with assistance to the Election Commission?",o:["Section 4","Section 5","Section 6","Section 7"],a:1,e:"Section 5 concerns assistance to the Commission."},
+{q:"Which section deals with delegation of powers by the Commission?",o:["Section 5","Section 6","Section 7","Section 8"],a:1,e:"Section 6 deals with delegation of powers."},
+{q:"Which section empowers the Commission to requisition property?",o:["Section 6","Section 7","Section 8","Section 9"],a:1,e:"Section 7 provides the power to requisition property."},
+{q:"Which section deals with ensuring fair elections?",o:["Section 7","Section 8","Section 9","Section 10"],a:1,e:"Section 8 empowers the Commission to ensure fair elections."},
+{q:"Under which section may the Commission declare a poll void?",o:["Section 7","Section 8","Section 9","Section 11"],a:2,e:"Section 9 deals with the power of the Commission to declare a poll void."},
+{q:"Which section deals with the Commission's power to punish for contempt?",o:["Section 8","Section 9","Section 10","Section 12"],a:2,e:"Section 10 deals with the power to punish for contempt."},
+{q:"Which section provides for an annual report by the Commission?",o:["Section 12","Section 14","Section 16","Section 18"],a:2,e:"Section 16 requires the Commission to submit an annual report."},
+{q:"Which chapter deals with delimitation of constituencies?",o:["Chapter II","Chapter III","Chapter IV","Chapter V"],a:1,e:"Chapter III deals with delimitation of constituencies."},
+{q:"Which section deals with the Commission's power to delimit constituencies?",o:["Section 15","Section 16","Section 17","Section 18"],a:2,e:"Section 17 concerns delimitation of constituencies."},
+{q:"Which section deals with the principles of delimitation?",o:["Section 18","Section 19","Section 20","Section 21"],a:2,e:"Section 20 sets out the principles of delimitation."},
+{q:"Which chapter deals with electoral rolls?",o:["Chapter II","Chapter III","Chapter IV","Chapter VI"],a:2,e:"Chapter IV deals with electoral rolls."},
+{q:"Which section deals with preparation and computerization of electoral rolls?",o:["Section 20","Section 21","Section 23","Section 25"],a:2,e:"Section 23 deals with preparation and computerization of electoral rolls."},
+{q:"Which organization transmits relevant data for electoral rolls to the Commission?",o:["FIA","NADRA","FBR","PBS"],a:1,e:"NADRA transmits relevant data under Section 25."},
+{q:"NADRA stands for:",o:["National Authority for Data Registration","National Database and Registration Authority","National Department of Registration Affairs","National Data Records Agency"],a:1,e:"NADRA stands for National Database and Registration Authority."},
+{q:"Which section deals with preliminary publication of electoral rolls?",o:["Section 26","Section 27","Section 28","Section 29"],a:2,e:"Section 28 deals with preliminary publication."},
+{q:"Which section deals with claims and objections regarding electoral rolls?",o:["Section 28","Section 29","Section 30","Section 31"],a:2,e:"Section 30 provides the period for lodging claims and objections."},
+{q:"Which section deals with final publication of electoral rolls?",o:["Section 32","Section 33","Section 34","Section 35"],a:3,e:"Section 35 deals with final publication."},
+{q:"Which section deals with periodical revision of electoral rolls?",o:["Section 34","Section 35","Section 36","Section 37"],a:2,e:"Section 36 deals with periodical revision."},
+{q:"Which section deals with preparation of electoral rolls afresh?",o:["Section 36","Section 37","Section 38","Section 39"],a:2,e:"Section 38 deals with preparation of rolls afresh."},
+{q:"Which chapter deals with conduct of elections?",o:["Chapter IV","Chapter V","Chapter VI","Chapter VII"],a:2,e:"Chapter VI deals with the conduct of elections."},
+{q:"Which section deals with the appointment of Returning Officers?",o:["Section 45","Section 46","Section 47","Section 48"],a:1,e:"Section 46 deals with the appointment of Returning Officers."},
+{q:"Who appoints the Returning Officers under the Elections Act?",o:["President","Prime Minister","Election Commission","Chief Justice of Pakistan"],a:2,e:"The Election Commission appoints Returning Officers."},
+{q:"Who is responsible for receiving nomination papers in a constituency?",o:["Presiding Officer","Returning Officer","Polling Agent","District Police Officer"],a:1,e:"The Returning Officer receives nomination papers."},
+{q:"Which section deals with the appointment of Presiding Officers?",o:["Section 51","Section 52","Section 53","Section 54"],a:2,e:"Section 53 deals with the appointment of Presiding Officers."},
+{q:"Who supervises polling at a polling station?",o:["Returning Officer","Presiding Officer","District Returning Officer","Election Tribunal"],a:1,e:"The Presiding Officer supervises polling at the polling station."},
+{q:"Who is responsible for maintaining order at a polling station?",o:["Presiding Officer","Polling Agent","Candidate","Returning Officer only"],a:0,e:"The Presiding Officer is responsible for maintaining order at the polling station."},
+{q:"Which section deals with the announcement of election dates?",o:["Section 55","Section 56","Section 57","Section 58"],a:2,e:"Section 57 deals with the announcement of election dates, subject to the Constitution."},
+{q:"Which section deals with alteration of the election programme?",o:["Section 56","Section 57","Section 58","Section 59"],a:2,e:"Section 58 deals with alteration of the election programme."},
+{q:"Which section deals with the polling scheme?",o:["Section 59","Section 60","Section 61","Section 62"],a:0,e:"Section 59 deals with the polling scheme."},
+{q:"Which section deals with nomination of candidates?",o:["Section 59","Section 60","Section 61","Section 62"],a:1,e:"Section 60 deals with nomination of candidates."},
+{q:"Which section deals with scrutiny of nomination papers?",o:["Section 61","Section 62","Section 63","Section 64"],a:2,e:"Section 63 deals with scrutiny of nomination papers."},
+{q:"Which section deals with appeals against decisions of Returning Officers?",o:["Section 62","Section 63","Section 64","Section 65"],a:2,e:"Section 64 deals with appeals against decisions of Returning Officers."},
+{q:"Which section deals with withdrawal of candidature?",o:["Section 62","Section 63","Section 65","Section 67"],a:2,e:"Section 65 deals with withdrawal of candidature."},
+{q:"Which section deals with allocation of election symbols?",o:["Section 66","Section 67","Section 68","Section 69"],a:1,e:"Section 67 deals with allocation of election symbols."},
+{q:"Which section deals with polling hours?",o:["Section 83","Section 84","Section 85","Section 86"],a:2,e:"Section 85 deals with hours of poll."},
+{q:"Which section deals with the secrecy of the ballot?",o:["Section 81","Section 82","Section 83","Section 84"],a:2,e:"Section 83 deals with secrecy of the ballot."},
+{q:"Which section deals with counting of votes?",o:["Section 88","Section 89","Section 90","Section 91"],a:1,e:"Section 89 deals with the count."},
+{q:"Who prepares the result of the count at a polling station?",o:["Presiding Officer","District Returning Officer","Election Tribunal","Polling Agent"],a:0,e:"The Presiding Officer prepares the result of the count."},
+{q:"Which section deals with consolidation of election results?",o:["Section 94","Section 95","Section 96","Section 97"],a:1,e:"Section 95 deals with consolidation of results."},
+{q:"Which section deals with party lists for reserved seats in an Assembly?",o:["Section 102","Section 103","Section 104","Section 105"],a:2,e:"Section 104 deals with party lists for reserved seats."},
+{q:"Which section deals with consent of an independent returned candidate to join a political party?",o:["Section 102","Section 103","Section 104","Section 104A"],a:3,e:"Section 104A deals with consent for joining a political party by an independent returned candidate."},
+{q:"Which chapter deals with elections to the Senate?",o:["Chapter V","Chapter VI","Chapter VII","Chapter VIII"],a:2,e:"Chapter VII deals with the conduct of elections to the Senate."},
+{q:"Which section deals with Returning Officers and Polling Officers for Senate elections?",o:["Section 103","Section 104","Section 105","Section 106"],a:2,e:"Section 105 deals with Returning Officers and Polling Officers for Senate elections."},
+{q:"Which section deals with the notification for Senate elections?",o:["Section 105","Section 106","Section 107","Section 108"],a:2,e:"Section 107 deals with notification for Senate elections."},
+{q:"Which section deals with nomination for Senate elections?",o:["Section 108","Section 109","Section 110","Section 111"],a:2,e:"Section 110 deals with nomination for Senate elections."},
+{q:"Which section deals with scrutiny of nomination papers for Senate elections?",o:["Section 110","Section 111","Section 112","Section 113"],a:2,e:"Section 112 deals with scrutiny of nomination papers."},
+{q:"Which section deals with declaration of the result of a Senate election?",o:["Section 122","Section 123","Section 124","Section 125"],a:2,e:"Section 124 deals with declaration of the result of a Senate election."},
+{q:"Which chapter deals with election expenses and statements of assets and liabilities?",o:["Chapter VI","Chapter VII","Chapter VIII","Chapter IX"],a:2,e:"Chapter VIII deals with election expenses and statements of assets and liabilities."},
+{q:"Which section deals with restriction on election expenses?",o:["Section 130","Section 131","Section 132","Section 133"],a:2,e:"Section 132 deals with restriction on election expenses."},
+{q:"Which section requires a bank account for election expenses?",o:["Section 131","Section 132","Section 133","Section 134"],a:2,e:"Section 133 deals with the bank account for election expenses."},
+{q:"Which section deals with the return of election expenses?",o:["Section 132","Section 133","Section 134","Section 135"],a:2,e:"Section 134 deals with the return of election expenses."},
+{q:"Which section deals with submission of statements of assets and liabilities?",o:["Section 135","Section 136","Section 137","Section 138"],a:2,e:"Section 137 deals with submission of statements of assets and liabilities."},
+{q:"Which section deals with publication of statements of assets and liabilities?",o:["Section 136","Section 137","Section 138","Section 139"],a:2,e:"Section 138 deals with publication of statements of assets and liabilities."},
+{q:"Which chapter deals with election disputes?",o:["Chapter VII","Chapter VIII","Chapter IX","Chapter X"],a:2,e:"Chapter IX deals with election disputes."},
+{q:"Which section deals with an election petition?",o:["Section 137","Section 138","Section 139","Section 140"],a:2,e:"Section 139 deals with election petitions."},
+{q:"Which section deals with appointment of Election Tribunals?",o:["Section 139","Section 140","Section 141","Section 142"],a:1,e:"Section 140 deals with appointment of Election Tribunals."},
+{q:"Which section deals with the powers of an Election Tribunal?",o:["Section 140","Section 141","Section 142","Section 143"],a:1,e:"Section 141 deals with the powers of an Election Tribunal."},
+{q:"Which section deals with the presentation of an election petition?",o:["Section 141","Section 142","Section 143","Section 144"],a:1,e:"Section 142 deals with presentation of an election petition."},
+{q:"Which section deals with the decision of an Election Tribunal?",o:["Section 152","Section 153","Section 154","Section 155"],a:2,e:"Section 154 deals with the decision of an Election Tribunal."},
+{q:"Which section deals with appeal against the decision of an Election Tribunal?",o:["Section 153","Section 154","Section 155","Section 156"],a:2,e:"Section 155 deals with appeals against decisions of Election Tribunals."},
+{q:"Which chapter deals with offences, penalties and procedures?",o:["Chapter VIII","Chapter IX","Chapter X","Chapter XI"],a:2,e:"Chapter X deals with offences, penalties and procedures."},
+{q:"Which section defines corrupt practice?",o:["Section 165","Section 166","Section 167","Section 168"],a:2,e:"Section 167 deals with corrupt practice."},
+{q:"Which section deals with bribery in elections?",o:["Section 167","Section 168","Section 169","Section 170"],a:1,e:"Section 168 deals with bribery."},
+{q:"Which section deals with personation in elections?",o:["Section 168","Section 169","Section 170","Section 171"],a:1,e:"Section 169 deals with personation."},
+{q:"Which section deals with undue influence?",o:["Section 168","Section 169","Section 170","Section 171"],a:2,e:"Section 170 deals with undue influence."},
+{q:"Which section deals with capturing a polling station or polling booth?",o:["Section 169","Section 170","Section 171","Section 172"],a:2,e:"Section 171 deals with capturing a polling station or polling booth."},
+{q:"Which section deals with tampering with election papers?",o:["Section 170","Section 171","Section 172","Section 173"],a:2,e:"Section 172 deals with tampering with papers."},
+{q:"Which section deals with making or publishing a false statement or declaration?",o:["Section 171","Section 172","Section 173","Section 174"],a:2,e:"Section 173 deals with making or publishing a false statement or declaration."},
+{q:"Which section deals with disorderly conduct near a polling station?",o:["Section 174","Section 175","Section 176","Section 177"],a:2,e:"Section 176 deals with disorderly conduct near a polling station."},
+{q:"Which section prohibits canvassing in or near a polling station?",o:["Section 175","Section 176","Section 177","Section 178"],a:2,e:"Section 177 deals with canvassing in or near a polling station."},
+{q:"Which section deals with interference with the secrecy of voting?",o:["Section 176","Section 177","Section 178","Section 179"],a:2,e:"Section 178 deals with interference with the secrecy of voting."},
+{q:"Which section prohibits public meetings during a certain period?",o:["Section 180","Section 181","Section 182","Section 183"],a:2,e:"Section 182 deals with prohibition of public meetings during a specified period."},
+{q:"Which section deals with failure to maintain secrecy?",o:["Section 183","Section 184","Section 185","Section 186"],a:2,e:"Section 185 deals with failure to maintain secrecy."},
+{q:"Which section deals with officials influencing voters?",o:["Section 184","Section 185","Section 186","Section 187"],a:2,e:"Section 186 prohibits officials from influencing voters."},
+{q:"Which chapter deals with political parties?",o:["Chapter IX","Chapter X","Chapter XI","Chapter XII"],a:2,e:"Chapter XI deals with political parties."},
+{q:"Which section deals with the formation of political parties?",o:["Section 199","Section 200","Section 201","Section 202"],a:1,e:"Section 200 deals with the formation of political parties."},
+{q:"Which section deals with the constitution of political parties?",o:["Section 200","Section 201","Section 202","Section 203"],a:1,e:"Section 201 deals with the constitution of political parties."},
+{q:"Which section deals with enlistment of political parties?",o:["Section 201","Section 202","Section 203","Section 204"],a:1,e:"Section 202 deals with enlistment of political parties."},
+{q:"Which section deals with membership of political parties?",o:["Section 202","Section 203","Section 204","Section 205"],a:1,e:"Section 203 deals with membership of political parties."},
+{q:"Which section deals with elections within a political party?",o:["Section 206","Section 207","Section 208","Section 209"],a:2,e:"Section 208 deals with elections within a political party."},
+{q:"Which section deals with information about the sources of political party funds?",o:["Section 208","Section 209","Section 210","Section 211"],a:2,e:"Section 210 deals with information about the sources of funds."},
+{q:"Which chapter deals with allocation of election symbols?",o:["Chapter X","Chapter XI","Chapter XII","Chapter XIII"],a:2,e:"Chapter XII deals with allocation of election symbols."},
+{q:"Which section deals with the list of election symbols?",o:["Section 212","Section 213","Section 214","Section 215"],a:2,e:"Section 214 deals with the list of election symbols."},
+{q:"Which section deals with eligibility of a political party to obtain an election symbol?",o:["Section 214","Section 215","Section 216","Section 217"],a:1,e:"Section 215 deals with eligibility of a political party to obtain an election symbol."},
+{q:"Which chapter deals with caretaker government?",o:["Chapter XII","Chapter XIII","Chapter XIV","Chapter XV"],a:2,e:"Chapter XIV deals with caretaker government."},
+{q:"Which section deals with the functions of caretaker government?",o:["Section 228","Section 229","Section 230","Section 231"],a:2,e:"Section 230 deals with the functions of caretaker government."},
+{q:"Which section deals with qualifications and disqualifications?",o:["Section 229","Section 230","Section 231","Section 232"],a:2,e:"In the current consolidated Act, Section 231 is headed Qualifications and disqualifications."},
+{q:"Which section deals with the Code of Conduct?",o:["Section 231","Section 232","Section 233","Section 234"],a:2,e:"Section 233 deals with the Code of Conduct."},
+{q:"Which section gives the Election Commission power to make rules?",o:["Section 237","Section 238","Section 239","Section 240"],a:2,e:"Section 239 deals with the power to make rules."}
+];
 
   
 
@@ -4539,6 +4650,7 @@ subject==='Analytical & Logical Reasoning' ? analyticalReasoningBank :
 subject==='Pedagogy & Educational Psychology' ? pedagogyBank :
 subject==='Current Affairs' ? currentAffairsBank :
 subject==='Urdu Grammar & Literature' ? urduGrammarBank :
+subject==='Election Act, 2017 (Pakistan)' ? electionActBank :
 bank;
 
 
