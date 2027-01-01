@@ -271,6 +271,15 @@ Start Mock Test
 </button>
 </div>
 
+  
+<div class="card">
+<h3>Chemistry – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Chemistry')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -3789,6 +3798,212 @@ const pedagogyBank = [
 
   
 ];
+
+const chemistryBank = [
+
+{q:"What is the smallest unit of an element that retains its chemical properties?",o:["Molecule","Atom","Compound","Ion"],a:1,e:"An atom is the smallest unit of an element that retains its chemical properties."},
+
+{q:"Who proposed the atomic theory?",o:["Rutherford","Bohr","John Dalton","Thomson"],a:2,e:"John Dalton proposed the modern atomic theory in 1803."},
+
+{q:"What is the atomic number of an element?",o:["Number of neutrons","Number of protons","Number of protons and neutrons","Number of electrons and neutrons"],a:1,e:"Atomic number is equal to the number of protons in the nucleus."},
+
+{q:"Which subatomic particle carries a negative charge?",o:["Proton","Neutron","Electron","Positron"],a:2,e:"Electrons carry a negative electrical charge."},
+
+{q:"Who discovered the electron?",o:["Ernest Rutherford","J.J. Thomson","James Chadwick","Niels Bohr"],a:1,e:"J.J. Thomson discovered the electron in 1897."},
+
+{q:"Who discovered the neutron?",o:["James Chadwick","J.J. Thomson","Rutherford","Bohr"],a:0,e:"James Chadwick discovered the neutron in 1932."},
+
+{q:"What is the charge of a neutron?",o:["Positive","Negative","Neutral","Variable"],a:2,e:"A neutron has no electrical charge."},
+
+{q:"Which particle has the smallest mass?",o:["Proton","Neutron","Electron","Alpha particle"],a:2,e:"An electron has a much smaller mass than a proton or neutron."},
+
+{q:"What is the maximum number of electrons in the K shell?",o:["2","8","18","32"],a:0,e:"The K shell has principal quantum number n=1; maximum electrons = 2n² = 2."},
+
+{q:"What is the maximum number of electrons in the L shell?",o:["2","8","18","32"],a:1,e:"The L shell has n=2; maximum electrons = 2(2)² = 8."},
+
+{q:"Which gas is used in electric bulbs?",o:["Oxygen","Nitrogen","Argon","Hydrogen"],a:2,e:"Argon is commonly used in incandescent bulbs because it is chemically inert."},
+
+{q:"Which element has the chemical symbol Na?",o:["Nitrogen","Sodium","Neon","Nickel"],a:1,e:"Na is the chemical symbol for sodium, derived from the Latin word Natrium."},
+
+{q:"What is the chemical symbol of potassium?",o:["P","Po","K","Pt"],a:2,e:"Potassium has the symbol K, derived from the Latin name Kalium."},
+
+{q:"Which element is known as the lightest element?",o:["Helium","Hydrogen","Lithium","Oxygen"],a:1,e:"Hydrogen is the lightest chemical element."},
+
+{q:"What is the molecular formula of water?",o:["HO","H2O","H2O2","OH2O"],a:1,e:"One water molecule contains two hydrogen atoms and one oxygen atom."},
+
+{q:"What is the chemical formula of common salt?",o:["KCl","NaCl","CaCl2","Na2CO3"],a:1,e:"Common table salt is sodium chloride, NaCl."},
+
+{q:"What is the pH of pure water at 25°C?",o:["5","6","7","8"],a:2,e:"Pure water is neutral at 25°C, with a pH of 7."},
+
+{q:"A substance with a pH less than 7 is:",o:["Acidic","Basic","Neutral","Salty"],a:0,e:"At 25°C, solutions with pH below 7 are acidic."},
+
+{q:"Which of the following is a strong acid?",o:["Acetic acid","Carbonic acid","Hydrochloric acid","Citric acid"],a:2,e:"Hydrochloric acid ionizes almost completely in water."},
+
+{q:"Which of the following is a strong base?",o:["NH4OH","NaOH","CH3COOH","H2CO3"],a:1,e:"Sodium hydroxide is a strong base that dissociates almost completely in water."},
+
+{q:"What is the chemical formula of sulfuric acid?",o:["HCl","HNO3","H2SO4","H2CO3"],a:2,e:"Sulfuric acid has the chemical formula H2SO4."},
+
+{q:"What is the chemical formula of nitric acid?",o:["HNO3","HNO2","H2SO4","HCl"],a:0,e:"Nitric acid is represented by the formula HNO3."},
+
+{q:"Which gas is released when an acid reacts with a metal?",o:["Oxygen","Nitrogen","Hydrogen","Carbon dioxide"],a:2,e:"Acid-metal reactions commonly produce a salt and hydrogen gas."},
+
+{q:"Which gas turns limewater milky?",o:["Oxygen","Carbon dioxide","Hydrogen","Nitrogen"],a:1,e:"Carbon dioxide reacts with limewater to form insoluble calcium carbonate."},
+
+{q:"What is the chemical formula of baking soda?",o:["Na2CO3","NaHCO3","CaCO3","NaOH"],a:1,e:"Baking soda is sodium hydrogen carbonate, NaHCO3."},
+
+{q:"What is the chemical formula of washing soda?",o:["NaCl","Na2CO3·10H2O","NaHCO3","CaCO3"],a:1,e:"Washing soda is sodium carbonate decahydrate."},
+
+{q:"Which gas is essential for combustion?",o:["Nitrogen","Carbon dioxide","Oxygen","Helium"],a:2,e:"Oxygen supports combustion and is an essential oxidizing agent in ordinary burning."},
+
+{q:"Which gas is commonly known as laughing gas?",o:["NO2","N2O","NO","CO2"],a:1,e:"Nitrous oxide (N2O) is commonly called laughing gas."},
+
+{q:"Which gas is known as marsh gas?",o:["Ethane","Methane","Propane","Butane"],a:1,e:"Methane is the main component of natural gas and is also called marsh gas."},
+
+{q:"What is the main constituent of natural gas?",o:["Ethane","Methane","Propane","Butane"],a:1,e:"Methane is generally the major component of natural gas."},
+
+{q:"Which of the following is a noble gas?",o:["Chlorine","Nitrogen","Argon","Hydrogen"],a:2,e:"Argon belongs to Group 18, the noble gases."},
+
+{q:"Which element is the most abundant in Earth's crust by mass?",o:["Silicon","Aluminium","Oxygen","Iron"],a:2,e:"Oxygen is the most abundant element in Earth's crust by mass."},
+
+{q:"Which is the most abundant gas in Earth's atmosphere?",o:["Oxygen","Carbon dioxide","Nitrogen","Argon"],a:2,e:"Nitrogen makes up approximately 78% of Earth's atmosphere."},
+
+{q:"What is the approximate percentage of oxygen in dry air?",o:["21%","30%","50%","78%"],a:0,e:"Oxygen accounts for approximately 21% of dry atmospheric air."},
+
+{q:"Which metal is liquid at room temperature?",o:["Iron","Mercury","Copper","Aluminium"],a:1,e:"Mercury is a metal that remains liquid at ordinary room temperature."},
+
+{q:"Which non-metal is liquid at room temperature?",o:["Sulfur","Carbon","Bromine","Iodine"],a:2,e:"Bromine is a non-metal that is liquid at room temperature."},
+
+{q:"Which metal is the best conductor of electricity?",o:["Copper","Gold","Silver","Aluminium"],a:2,e:"Silver has the highest electrical conductivity among metals at room temperature."},
+
+{q:"Which metal is commonly used in electrical wiring?",o:["Lead","Copper","Mercury","Zinc"],a:1,e:"Copper is widely used in electrical wiring because of its high conductivity and ductility."},
+
+{q:"Which metal is extracted from bauxite?",o:["Iron","Copper","Aluminium","Zinc"],a:2,e:"Bauxite is the principal ore used to extract aluminium."},
+
+{q:"What is the main ore of iron?",o:["Bauxite","Hematite","Galena","Cinnabar"],a:1,e:"Hematite (Fe2O3) is an important iron ore."},
+
+{q:"Which metal is protected from corrosion by galvanization?",o:["Copper","Iron","Gold","Silver"],a:1,e:"Galvanization protects iron or steel by coating it with zinc."},
+
+{q:"What is rust chemically?",o:["Iron sulfide","Hydrated iron(III) oxide","Iron carbonate","Iron chloride"],a:1,e:"Rust is mainly hydrated iron(III) oxide."},
+
+{q:"Which process is used to separate crude oil into different fractions?",o:["Filtration","Crystallization","Fractional distillation","Sublimation"],a:2,e:"Fractional distillation separates crude oil components according to their boiling points."},
+
+{q:"Which type of bond is formed by sharing electrons?",o:["Ionic bond","Covalent bond","Metallic bond","Hydrogen bond"],a:1,e:"A covalent bond forms when atoms share electron pairs."},
+
+{q:"Which type of bond is formed by the transfer of electrons?",o:["Covalent bond","Ionic bond","Hydrogen bond","Metallic bond"],a:1,e:"An ionic bond results from electron transfer and electrostatic attraction between oppositely charged ions."},
+
+{q:"What is the valency of oxygen in most of its compounds?",o:["1","2","3","4"],a:1,e:"Oxygen generally has a valency of 2."},
+
+{q:"What is the chemical formula of ammonia?",o:["NH3","NH4","N2H4","NO2"],a:0,e:"Ammonia contains one nitrogen atom and three hydrogen atoms."},
+
+{q:"Which scientist proposed the planetary model of the atom?",o:["Dalton","Rutherford","Avogadro","Mendeleev"],a:1,e:"Ernest Rutherford proposed the nuclear model of the atom based on the gold foil experiment."},
+
+{q:"Who is known as the father of the periodic table?",o:["John Dalton","Dmitri Mendeleev","Robert Boyle","Henry Moseley"],a:1,e:"Dmitri Mendeleev developed an influential periodic table in 1869."},
+
+{q:"How many groups are present in the modern periodic table?",o:["7","8","18","16"],a:2,e:"The modern periodic table contains 18 vertical columns called groups."},
+
+
+{q:"Which law states that matter can neither be created nor destroyed in a chemical reaction?",o:["Law of definite proportions","Law of conservation of mass","Boyle's law","Charles's law"],a:1,e:"The law of conservation of mass states that total mass remains constant during a chemical reaction."},
+
+{q:"Who formulated the law of conservation of mass?",o:["John Dalton","Antoine Lavoisier","Robert Boyle","Avogadro"],a:1,e:"Antoine Lavoisier formulated the law of conservation of mass."},
+
+{q:"What is Avogadro's number?",o:["6.022 × 10²³","3.0 × 10⁸","9.8 × 10²","1.6 × 10⁻¹⁹"],a:0,e:"One mole contains approximately 6.022 × 10²³ elementary entities."},
+
+{q:"What is the SI unit of amount of substance?",o:["Gram","Kilogram","Mole","Litre"],a:2,e:"The mole is the SI base unit for amount of substance."},
+
+{q:"What is the molar mass of water?",o:["16 g/mol","18 g/mol","20 g/mol","22 g/mol"],a:1,e:"Water has a molar mass of 18 g/mol: 2(1) + 16 = 18."},
+
+{q:"Which gas law states that pressure is inversely proportional to volume at constant temperature?",o:["Charles's law","Boyle's law","Avogadro's law","Gay-Lussac's law"],a:1,e:"Boyle's law states that pressure multiplied by volume remains constant at constant temperature."},
+
+{q:"Which gas law relates volume and temperature at constant pressure?",o:["Boyle's law","Charles's law","Dalton's law","Graham's law"],a:1,e:"Charles's law states that gas volume is directly proportional to absolute temperature at constant pressure."},
+
+{q:"What is the SI unit of pressure?",o:["Atmosphere","Bar","Pascal","Torr"],a:2,e:"The pascal (Pa) is the SI unit of pressure."},
+
+{q:"What is the approximate value of Avogadro's constant?",o:["6.022 × 10²³ mol⁻¹","6.022 × 10²² mol⁻¹","3.14 × 10²³ mol⁻¹","9.8 × 10²³ mol⁻¹"],a:0,e:"Avogadro's constant is approximately 6.022 × 10²³ particles per mole."},
+
+{q:"Which of the following is an example of a physical change?",o:["Burning paper","Rusting iron","Melting ice","Digestion of food"],a:2,e:"Melting ice changes only the physical state of water, not its chemical composition."},
+
+{q:"Which of the following is a chemical change?",o:["Breaking glass","Boiling water","Burning wood","Melting wax"],a:2,e:"Burning wood produces new substances such as carbon dioxide, water vapour and ash."},
+
+{q:"What is the process of changing a solid directly into gas called?",o:["Condensation","Sublimation","Freezing","Evaporation"],a:1,e:"Sublimation is the direct conversion of a solid into gas without passing through the liquid state."},
+
+{q:"Which substance undergoes sublimation?",o:["Sodium chloride","Sugar","Camphor","Water"],a:2,e:"Camphor can change directly from solid to vapour through sublimation."},
+
+{q:"Which allotrope of carbon is the hardest naturally occurring substance?",o:["Graphite","Coal","Diamond","Charcoal"],a:2,e:"Diamond has a strong three-dimensional covalent network, making it extremely hard."},
+
+{q:"Which allotrope of carbon conducts electricity?",o:["Diamond","Graphite","Charcoal","Fullerene only"],a:1,e:"Graphite conducts electricity because it contains delocalized electrons between carbon layers."},
+
+{q:"What is the chemical formula of carbon dioxide?",o:["CO","CO2","C2O","C2O2"],a:1,e:"Carbon dioxide contains one carbon atom and two oxygen atoms."},
+
+{q:"Which gas is responsible for the greenhouse effect?",o:["Oxygen only","Nitrogen only","Carbon dioxide","Helium"],a:2,e:"Carbon dioxide is an important greenhouse gas that absorbs infrared radiation."},
+
+{q:"Which gas is mainly responsible for acid rain?",o:["Oxygen and hydrogen","Sulfur dioxide and nitrogen oxides","Helium and neon","Methane and argon"],a:1,e:"Sulfur dioxide and nitrogen oxides react in the atmosphere to form acids."},
+
+{q:"What is the chemical formula of ozone?",o:["O2","O3","CO2","O4"],a:1,e:"Ozone is a form of oxygen containing three oxygen atoms per molecule."},
+
+{q:"Which layer of the atmosphere contains most of the ozone layer?",o:["Troposphere","Stratosphere","Mesosphere","Thermosphere"],a:1,e:"Most atmospheric ozone is concentrated in the stratosphere."},
+
+{q:"Which element is essential for the formation of haemoglobin?",o:["Calcium","Iron","Sodium","Potassium"],a:1,e:"Iron is an essential component of haemoglobin, which carries oxygen in blood."},
+
+{q:"Which element is present in all organic compounds?",o:["Oxygen","Nitrogen","Carbon","Sulfur"],a:2,e:"Organic compounds are generally characterized by the presence of carbon."},
+
+{q:"What is the general formula of alkanes?",o:["CnH2n","CnH2n+2","CnH2n-2","CnHn"],a:1,e:"Alkanes are saturated hydrocarbons with the general formula CnH2n+2."},
+
+{q:"What is the simplest alkane?",o:["Ethane","Propane","Methane","Butane"],a:2,e:"Methane (CH4) is the simplest member of the alkane family."},
+
+{q:"What is the molecular formula of ethane?",o:["CH4","C2H6","C2H4","C3H8"],a:1,e:"Ethane is an alkane containing two carbon atoms and six hydrogen atoms."},
+
+{q:"Which hydrocarbon contains a carbon-carbon double bond?",o:["Alkane","Alkene","Alkyne","Cycloalkane"],a:1,e:"Alkenes contain at least one carbon-carbon double bond."},
+
+{q:"What is the general formula of alkenes with one double bond and an open chain?",o:["CnH2n+2","CnH2n","CnH2n-2","CnHn"],a:1,e:"Acyclic alkenes with one double bond have the general formula CnH2n."},
+
+{q:"What is the molecular formula of benzene?",o:["C6H6","C6H12","C2H6","C6H14"],a:0,e:"Benzene is an aromatic hydrocarbon with the molecular formula C6H6."},
+
+{q:"Which functional group is present in alcohols?",o:["-COOH","-CHO","-OH","-NH2"],a:2,e:"Alcohols contain the hydroxyl functional group (-OH)."}, 
+
+{q:"What is the functional group of carboxylic acids?",o:["-OH","-COOH","-CHO","-CO-"],a:1,e:"Carboxylic acids contain the carboxyl functional group (-COOH)."},
+
+{q:"Which acid is present in vinegar?",o:["Citric acid","Lactic acid","Acetic acid","Formic acid"],a:2,e:"Vinegar contains dilute acetic acid."},
+
+{q:"Which acid is found in citrus fruits?",o:["Sulfuric acid","Citric acid","Hydrochloric acid","Nitric acid"],a:1,e:"Citric acid naturally occurs in lemons, oranges and other citrus fruits."},
+
+{q:"Which acid is present in the stomach?",o:["Acetic acid","Sulfuric acid","Hydrochloric acid","Nitric acid"],a:2,e:"The stomach secretes hydrochloric acid, which helps digestion and kills many microbes."},
+
+{q:"Which vitamin contains cobalt?",o:["Vitamin A","Vitamin B12","Vitamin C","Vitamin D"],a:1,e:"Vitamin B12, also called cobalamin, contains the element cobalt."},
+
+{q:"What is the chemical formula of glucose?",o:["C6H12O6","C12H22O11","C2H5OH","CH4"],a:0,e:"Glucose is a simple sugar with the molecular formula C6H12O6."},
+
+{q:"Which element is commonly used in the manufacture of fertilizers?",o:["Nitrogen","Gold","Silver","Mercury"],a:0,e:"Nitrogen is an essential plant nutrient and is widely used in fertilizers."},
+
+{q:"Which fertilizer supplies nitrogen, phosphorus and potassium?",o:["Urea","NPK fertilizer","Gypsum","Ammonium chloride only"],a:1,e:"NPK fertilizers provide the three primary plant nutrients: nitrogen, phosphorus and potassium."},
+
+{q:"What is the chemical formula of urea?",o:["CO(NH2)2","NH4Cl","NaNO3","CaCO3"],a:0,e:"Urea has the chemical formula CO(NH2)2 and is widely used as a nitrogen fertilizer."},
+
+{q:"Which metal is used in thermometers traditionally?",o:["Iron","Mercury","Copper","Zinc"],a:1,e:"Mercury was traditionally used in thermometers because it expands uniformly with temperature."},
+
+{q:"Which metal is commonly used for coating food cans?",o:["Tin","Lead","Mercury","Sodium"],a:0,e:"Tin is used to coat steel food cans because it resists corrosion."},
+
+{q:"Which metal is used in the filament of an electric bulb?",o:["Copper","Aluminium","Tungsten","Iron"],a:2,e:"Tungsten has a very high melting point, making it suitable for traditional bulb filaments."},
+
+{q:"Which metal is the main component of stainless steel?",o:["Iron","Copper","Aluminium","Silver"],a:0,e:"Stainless steel is primarily an iron-based alloy containing chromium and often nickel."},
+
+{q:"What is the main purpose of a catalyst in a chemical reaction?",o:["Increase product mass","Lower activation energy","Change equilibrium constant","Get permanently consumed"],a:1,e:"A catalyst provides an alternative reaction pathway with lower activation energy."},
+
+{q:"What is the oxidation number of oxygen in most compounds?",o:["+1","-1","-2","+2"],a:2,e:"Oxygen usually has an oxidation number of -2 in its compounds."},
+
+{q:"What is the oxidation number of hydrogen in most compounds?",o:["+1","-1","+2","0"],a:0,e:"Hydrogen generally has an oxidation number of +1, except in metal hydrides."},
+
+{q:"Which process involves the loss of electrons?",o:["Reduction","Oxidation","Neutralization","Hydrolysis"],a:1,e:"Oxidation is defined as the loss of electrons."},
+
+{q:"Which process involves the gain of electrons?",o:["Oxidation","Combustion","Reduction","Neutralization"],a:2,e:"Reduction is defined as the gain of electrons."},
+
+{q:"Which instrument is used to measure the pH of a solution?",o:["Barometer","Thermometer","pH meter","Hygrometer"],a:2,e:"A pH meter measures the acidity or alkalinity of a solution."},
+
+{q:"Which separation technique is used to obtain pure crystals from a solution?",o:["Filtration","Crystallization","Decantation","Chromatography"],a:1,e:"Crystallization is used to obtain purified solid crystals from a solution."}
+
+];
+  
+
+];
   
 
   const englishVocabularyCompositionBank = [
@@ -3878,6 +4093,7 @@ subject==='General Knowledge' ? generalKnowledgeBank :
 subject==='General Science' ? generalScienceBank :
 subject==='Biology' ? biologyBank :
 subject==='Physics' ? physicsBank :
+subject==='Chemistry' ? chemistryBank :
 subject==='Computer Science' ? computerScienceBank :
 subject==='World Geography' ? worldGeographyBank :
 subject==='World History' ? worldHistoryBank :
@@ -3890,6 +4106,7 @@ subject==='Mathematics & Quantitative Aptitude' ? mathematicsBankPart1 :
 subject==='Analytical & Logical Reasoning' ? analyticalReasoningBank :
 subject==='Pedagogy & Educational Psychology' ? pedagogyBank :
 bank;
+
 
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
