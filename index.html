@@ -238,6 +238,14 @@ Start Mock Test
 </button>
 </div>
 
+  <div class="card">
+<h3>English Vocabulary & Synonyms/Antonyms – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('English Vocabulary & Synonyms/Antonyms')">
+Start Mock Test
+</button>
+  </div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -437,7 +445,8 @@ const readySubjects=[
 'Constitution and Law',
 'International Organizations',
 'Pakistan Affairs',
-  'English Grammar & Composition'
+  'English Grammar & Composition',
+  'English Vocabulary & Synonyms/Antonyms'
 ];
 
 subjects.forEach((s,i)=>{
@@ -2933,6 +2942,219 @@ const pakistanAffairsBankPart2 = [
 {q:"What is the primary purpose of a thesis statement in an essay?",o:["To provide the bibliography","To state the central argument or main idea","To introduce every paragraph","To conclude the essay"],a:1,e:"A thesis statement presents the central argument or controlling idea of an essay."}
 
 ];
+
+  const englishVocabularyBank = [
+
+{q:"Choose the synonym of 'Abundant'.",o:["Scarce","Plentiful","Limited","Rare"],a:1,e:"Abundant means plentiful or available in large quantities."},
+
+{q:"Choose the antonym of 'Benevolent'.",o:["Kind","Generous","Malevolent","Compassionate"],a:2,e:"Malevolent means having an evil or harmful disposition."},
+
+{q:"Choose the synonym of 'Candid'.",o:["Frank","Deceitful","Reserved","Dishonest"],a:0,e:"Candid means honest, direct and straightforward."},
+
+{q:"Choose the antonym of 'Diligent'.",o:["Hardworking","Industrious","Lazy","Careful"],a:2,e:"Lazy is the opposite of diligent."},
+
+{q:"Choose the synonym of 'Eloquent'.",o:["Inarticulate","Fluent","Silent","Confused"],a:1,e:"Eloquent means fluent and persuasive in speaking or writing."},
+
+{q:"Choose the antonym of 'Fragile'.",o:["Delicate","Weak","Sturdy","Brittle"],a:2,e:"Sturdy means strong and not easily damaged."},
+
+{q:"Choose the synonym of 'Hostile'.",o:["Friendly","Unfriendly","Helpful","Peaceful"],a:1,e:"Hostile means unfriendly or antagonistic."},
+
+{q:"Choose the antonym of 'Immaculate'.",o:["Spotless","Clean","Stained","Perfect"],a:2,e:"Stained means marked or soiled, opposite to immaculate."},
+
+{q:"Choose the synonym of 'Jubilant'.",o:["Miserable","Joyful","Angry","Anxious"],a:1,e:"Jubilant means feeling or expressing great happiness."},
+
+{q:"Choose the antonym of 'Keen'.",o:["Eager","Sharp","Indifferent","Enthusiastic"],a:2,e:"Indifferent means lacking interest or enthusiasm."},
+
+{q:"Choose the synonym of 'Lucid'.",o:["Confusing","Clear","Obscure","Vague"],a:1,e:"Lucid means clear and easy to understand."},
+
+{q:"Choose the antonym of 'Modest'.",o:["Humble","Unassuming","Arrogant","Simple"],a:2,e:"Arrogant means having an exaggerated sense of importance."},
+
+{q:"Choose the synonym of 'Obsolete'.",o:["Modern","Outdated","Current","Recent"],a:1,e:"Obsolete means no longer in use."},
+
+{q:"Choose the antonym of 'Permanent'.",o:["Lasting","Enduring","Temporary","Constant"],a:2,e:"Temporary means lasting for a limited time."},
+
+{q:"Choose the synonym of 'Quaint'.",o:["Ordinary","Old-fashioned","Modern","Common"],a:1,e:"Quaint means attractively unusual or old-fashioned."},
+
+{q:"Choose the antonym of 'Rigid'.",o:["Stiff","Inflexible","Flexible","Strict"],a:2,e:"Flexible means capable of bending or changing."},
+
+{q:"Choose the synonym of 'Sincere'.",o:["Genuine","False","Artificial","Deceptive"],a:0,e:"Sincere means genuine and free from pretence."},
+
+{q:"Choose the antonym of 'Tranquil'.",o:["Calm","Peaceful","Agitated","Quiet"],a:2,e:"Agitated means disturbed or troubled."},
+
+{q:"Choose the synonym of 'Ubiquitous'.",o:["Rare","Everywhere","Unusual","Limited"],a:1,e:"Ubiquitous means present or found everywhere."},
+
+{q:"Choose the antonym of 'Vague'.",o:["Unclear","Ambiguous","Definite","Uncertain"],a:2,e:"Definite means clear, precise and certain."},
+
+{q:"Choose the synonym of 'Wary'.",o:["Careless","Cautious","Reckless","Trusting"],a:1,e:"Wary means being cautious or watchful."},
+
+{q:"Choose the antonym of 'Zealous'.",o:["Passionate","Enthusiastic","Indifferent","Dedicated"],a:2,e:"Indifferent means showing no particular interest or enthusiasm."},
+
+{q:"Choose the synonym of 'Alleviate'.",o:["Worsen","Relieve","Increase","Aggravate"],a:1,e:"Alleviate means to make pain or difficulty less severe."},
+
+{q:"Choose the antonym of 'Ample'.",o:["Sufficient","Abundant","Insufficient","Plentiful"],a:2,e:"Insufficient means not enough."},
+
+{q:"Choose the synonym of 'Ambiguous'.",o:["Clear","Uncertain","Obvious","Definite"],a:1,e:"Ambiguous means having more than one possible meaning."},
+
+{q:"Choose the antonym of 'Barren'.",o:["Unproductive","Infertile","Fertile","Dry"],a:2,e:"Fertile means capable of producing vegetation or crops."},
+
+{q:"Choose the synonym of 'Concise'.",o:["Lengthy","Brief","Verbose","Detailed"],a:1,e:"Concise means expressing much in few words."},
+
+{q:"Choose the antonym of 'Conceal'.",o:["Hide","Cover","Reveal","Suppress"],a:2,e:"Reveal means to make something known or visible."},
+
+{q:"Choose the synonym of 'Deceive'.",o:["Mislead","Inform","Guide","Assist"],a:0,e:"Deceive means to mislead someone deliberately."},
+
+{q:"Choose the antonym of 'Eminent'.",o:["Distinguished","Prominent","Unknown","Famous"],a:2,e:"Unknown means not recognized or well-known."},
+
+{q:"Choose the synonym of 'Feasible'.",o:["Impossible","Practical","Unrealistic","Difficult"],a:1,e:"Feasible means possible and practical to accomplish."},
+
+{q:"Choose the antonym of 'Genuine'.",o:["Authentic","Real","Fake","Original"],a:2,e:"Fake means not genuine or authentic."},
+
+{q:"Choose the synonym of 'Hinder'.",o:["Assist","Obstruct","Promote","Encourage"],a:1,e:"Hinder means to create difficulties or obstacles."},
+
+{q:"Choose the antonym of 'Innocent'.",o:["Guiltless","Blameless","Guilty","Harmless"],a:2,e:"Guilty is the opposite of innocent."},
+
+{q:"Choose the synonym of 'Mitigate'.",o:["Intensify","Lessen","Aggravate","Increase"],a:1,e:"Mitigate means to make something less severe."},
+
+{q:"Choose the antonym of 'Optimistic'.",o:["Hopeful","Positive","Pessimistic","Confident"],a:2,e:"Pessimistic means expecting negative outcomes."},
+
+{q:"Choose the synonym of 'Prudent'.",o:["Wise","Careless","Foolish","Reckless"],a:0,e:"Prudent means showing good judgment and careful decision-making."},
+
+{q:"Choose the antonym of 'Scarce'.",o:["Rare","Limited","Abundant","Insufficient"],a:2,e:"Abundant means available in large quantities."},
+
+{q:"Choose the synonym of 'Tedious'.",o:["Interesting","Boring","Exciting","Pleasant"],a:1,e:"Tedious means long, tiring and boring."},
+
+{q:"Choose the antonym of 'Vibrant'.",o:["Lively","Energetic","Dull","Dynamic"],a:2,e:"Dull means lacking brightness, energy or excitement."},
+
+{q:"Choose the synonym of 'Arduous'.",o:["Easy","Difficult","Simple","Effortless"],a:1,e:"Arduous means requiring considerable effort or hard work."},
+
+{q:"Choose the antonym of 'Brittle'.",o:["Fragile","Delicate","Flexible","Breakable"],a:2,e:"Flexible means capable of bending without breaking."},
+
+{q:"Choose the synonym of 'Commence'.",o:["Finish","Begin","Terminate","Conclude"],a:1,e:"Commence means to begin or start."},
+
+{q:"Choose the antonym of 'Dormant'.",o:["Inactive","Sleeping","Active","Idle"],a:2,e:"Active means functioning or operating."},
+
+{q:"Choose the synonym of 'Eradicate'.",o:["Establish","Eliminate","Preserve","Create"],a:1,e:"Eradicate means to destroy or remove completely."},
+
+{q:"Choose the antonym of 'Explicit'.",o:["Clear","Direct","Implicit","Obvious"],a:2,e:"Implicit means suggested rather than directly expressed."},
+
+{q:"Choose the synonym of 'Futile'.",o:["Effective","Useless","Successful","Productive"],a:1,e:"Futile means incapable of producing a useful result."},
+
+{q:"Choose the antonym of 'Humble'.",o:["Modest","Arrogant","Simple","Unassuming"],a:1,e:"Arrogant means excessively proud or self-important."},
+
+{q:"Choose the synonym of 'Inevitable'.",o:["Avoidable","Unavoidable","Uncertain","Optional"],a:1,e:"Inevitable means certain to happen and impossible to avoid."}
+
+];
+  const englishVocabularyBankPart2 = [
+
+{q:"Choose the antonym of 'Lenient'.",o:["Tolerant","Merciful","Strict","Forgiving"],a:2,e:"Strict means demanding obedience or compliance, opposite to lenient."},
+
+{q:"Choose the synonym of 'Magnanimous'.",o:["Generous","Selfish","Cruel","Petty"],a:0,e:"Magnanimous means generous and forgiving, especially toward a rival."},
+
+{q:"Choose the antonym of 'Meticulous'.",o:["Careful","Thorough","Careless","Precise"],a:2,e:"Careless means lacking attention or concern for detail."},
+
+{q:"Choose the synonym of 'Novice'.",o:["Expert","Beginner","Master","Veteran"],a:1,e:"A novice is a person new to a subject or activity."},
+
+{q:"Choose the antonym of 'Omit'.",o:["Exclude","Ignore","Include","Remove"],a:2,e:"Include means to add or contain something."},
+
+{q:"Choose the synonym of 'Peril'.",o:["Safety","Danger","Comfort","Security"],a:1,e:"Peril means serious and immediate danger."},
+
+{q:"Choose the antonym of 'Placid'.",o:["Calm","Peaceful","Turbulent","Serene"],a:2,e:"Turbulent means disturbed, violent or disorderly."},
+
+{q:"Choose the synonym of 'Reprimand'.",o:["Praise","Rebuke","Reward","Appreciate"],a:1,e:"Reprimand means to express disapproval or criticize formally."},
+
+{q:"Choose the antonym of 'Reluctant'.",o:["Unwilling","Hesitant","Willing","Resistant"],a:2,e:"Willing means ready or prepared to do something."},
+
+{q:"Choose the synonym of 'Scrutinize'.",o:["Ignore","Examine","Neglect","Overlook"],a:1,e:"Scrutinize means to examine something very carefully."},
+
+{q:"Choose the antonym of 'Superficial'.",o:["Shallow","Surface-level","Profound","Artificial"],a:2,e:"Profound means deep or thorough."},
+
+{q:"Choose the synonym of 'Tenacious'.",o:["Weak","Persistent","Irresolute","Flexible"],a:1,e:"Tenacious means persistent and determined."},
+
+{q:"Choose the antonym of 'Thrive'.",o:["Prosper","Flourish","Decline","Succeed"],a:2,e:"Decline means to deteriorate or become weaker."},
+
+{q:"Choose the synonym of 'Venerate'.",o:["Despise","Respect","Insult","Disregard"],a:1,e:"Venerate means to regard with great respect or reverence."},
+
+{q:"Choose the antonym of 'Abstain'.",o:["Refrain","Avoid","Indulge","Resist"],a:2,e:"Indulge means to allow oneself to enjoy or participate in something."},
+
+{q:"Choose the synonym of 'Adept'.",o:["Incompetent","Skilled","Untrained","Clumsy"],a:1,e:"Adept means highly skilled or proficient."},
+
+{q:"Choose the antonym of 'Adversity'.",o:["Hardship","Misfortune","Prosperity","Difficulty"],a:2,e:"Prosperity means success and favorable circumstances."},
+
+{q:"Choose the synonym of 'Apathy'.",o:["Enthusiasm","Indifference","Passion","Concern"],a:1,e:"Apathy means lack of interest, enthusiasm or concern."},
+
+{q:"Choose the antonym of 'Cautious'.",o:["Careful","Prudent","Reckless","Alert"],a:2,e:"Reckless means acting without considering the risks."},
+
+{q:"Choose the synonym of 'Coherent'.",o:["Confusing","Logical","Disorganized","Unclear"],a:1,e:"Coherent means logical, consistent and easy to understand."},
+
+{q:"Choose the antonym of 'Compulsory'.",o:["Mandatory","Obligatory","Optional","Essential"],a:2,e:"Optional means not compulsory or required."},
+
+{q:"Choose the synonym of 'Discrepancy'.",o:["Agreement","Difference","Similarity","Consistency"],a:1,e:"Discrepancy means a difference or inconsistency between things."},
+
+{q:"Choose the antonym of 'Eccentric'.",o:["Unusual","Odd","Conventional","Strange"],a:2,e:"Conventional means following accepted customs or standards."},
+
+{q:"Choose the synonym of 'Elated'.",o:["Depressed","Overjoyed","Disappointed","Worried"],a:1,e:"Elated means extremely happy or excited."},
+
+{q:"Choose the antonym of 'Enhance'.",o:["Improve","Strengthen","Diminish","Increase"],a:2,e:"Diminish means to make or become smaller or less."},
+
+{q:"Choose the synonym of 'Exemplary'.",o:["Inferior","Outstanding","Ordinary","Defective"],a:1,e:"Exemplary means serving as an excellent example."},
+
+{q:"Choose the antonym of 'Fervent'.",o:["Passionate","Ardent","Apathetic","Enthusiastic"],a:2,e:"Apathetic means showing little or no interest or emotion."},
+
+{q:"Choose the synonym of 'Gregarious'.",o:["Antisocial","Sociable","Reserved","Solitary"],a:1,e:"Gregarious means enjoying the company of others."},
+
+{q:"Choose the antonym of 'Hostile'.",o:["Aggressive","Antagonistic","Amicable","Unfriendly"],a:2,e:"Amicable means friendly and peaceful."},
+
+{q:"Choose the synonym of 'Impartial'.",o:["Biased","Neutral","Prejudiced","Unfair"],a:1,e:"Impartial means fair and not favoring either side."},
+
+{q:"Choose the antonym of 'Incessant'.",o:["Continuous","Constant","Intermittent","Unending"],a:2,e:"Intermittent means occurring at intervals rather than continuously."},
+
+{q:"Choose the synonym of 'Lament'.",o:["Celebrate","Mourn","Rejoice","Applaud"],a:1,e:"Lament means to express sorrow or grief."},
+
+{q:"Choose the antonym of 'Mandatory'.",o:["Required","Compulsory","Voluntary","Obligatory"],a:2,e:"Voluntary means done by choice rather than obligation."},
+
+{q:"Choose the synonym of 'Meagre'.",o:["Abundant","Scanty","Plentiful","Sufficient"],a:1,e:"Meagre means lacking in quantity or quality."},
+
+{q:"Choose the antonym of 'Notorious'.",o:["Infamous","Disreputable","Reputable","Scandalous"],a:2,e:"Reputable means having a good reputation."},
+
+{q:"Choose the synonym of 'Ostensible'.",o:["Apparent","Hidden","Secret","Uncertain"],a:0,e:"Ostensible means appearing or stated to be true, though not necessarily so."},
+
+{q:"Choose the antonym of 'Plausible'.",o:["Credible","Believable","Implausible","Reasonable"],a:2,e:"Implausible means unlikely or difficult to believe."},
+
+{q:"Choose the synonym of 'Prolific'.",o:["Unproductive","Productive","Inactive","Fruitless"],a:1,e:"Prolific means producing a large amount of something."},
+
+{q:"Choose the antonym of 'Resilient'.",o:["Strong","Adaptable","Fragile","Tough"],a:2,e:"Fragile means easily damaged or weakened."},
+
+{q:"Choose the synonym of 'Reticent'.",o:["Talkative","Reserved","Outspoken","Expressive"],a:1,e:"Reticent means unwilling to speak freely or reveal thoughts."},
+
+{q:"Choose the antonym of 'Sporadic'.",o:["Occasional","Irregular","Regular","Infrequent"],a:2,e:"Regular means occurring at consistent intervals."},
+
+{q:"Choose the synonym of 'Substantial'.",o:["Insignificant","Considerable","Trivial","Minor"],a:1,e:"Substantial means considerable in size, importance or value."},
+
+{q:"Choose the antonym of 'Taciturn'.",o:["Silent","Reserved","Talkative","Quiet"],a:2,e:"Talkative means tending to speak a great deal."},
+
+{q:"Choose the synonym of 'Transient'.",o:["Permanent","Temporary","Enduring","Lasting"],a:1,e:"Transient means lasting only for a short time."},
+
+{q:"Choose the antonym of 'Vigilant'.",o:["Watchful","Alert","Negligent","Attentive"],a:2,e:"Negligent means failing to take proper care or attention."},
+
+{q:"Choose the synonym of 'Wane'.",o:["Increase","Decline","Expand","Strengthen"],a:1,e:"Wane means to decrease gradually in strength or intensity."},
+
+{q:"Choose the antonym of 'Yield'.",o:["Surrender","Submit","Resist","Concede"],a:2,e:"Resist means to oppose or refuse to give way."},
+
+{q:"Choose the synonym of 'Zeal'.",o:["Apathy","Enthusiasm","Indifference","Laziness"],a:1,e:"Zeal means great energy or enthusiasm for a cause."},
+
+{q:"Choose the antonym of 'Artificial'.",o:["Synthetic","Man-made","Natural","Fake"],a:2,e:"Natural means existing in or produced by nature."},
+
+{q:"Choose the synonym of 'Conspicuous'.",o:["Hidden","Noticeable","Obscure","Invisible"],a:1,e:"Conspicuous means easily seen or noticed."},
+
+{q:"Choose the antonym of 'Deplete'.",o:["Exhaust","Drain","Replenish","Consume"],a:2,e:"Replenish means to fill or restore something that has been used up."}
+
+];
+
+  const englishVocabularyCompositionBank = [
+...englishVocabularyBank,
+...englishVocabularyBankPart2
+];
+  
   const englishGrammarCompositionBank = [
 ...englishGrammarBank,
 ...englishGrammarBankPart2
@@ -3009,10 +3231,9 @@ timeLeft=300;
 
 currentSubject=subject;
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : subject==='Pakistan Affairs' ? pakistanAffairsBank : subject==='English Grammar & Composition' ? englishGrammarCompositionBank : bank;
+currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : subject==='Pakistan Affairs' ? pakistanAffairsBank : subject==='English Grammar & Composition' ? englishGrammarCompositionBank : subject==='English Vocabulary & Synonyms/Antonyms' ? englishVocabularyCompositionBank : bank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
-renderQuestions();
 updateTimer();
 
 timerInterval=setInterval(()=>{
