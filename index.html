@@ -262,6 +262,15 @@ Start Mock Test
 </button>
 </div>
 
+
+<div class="card">
+<h3>Pedagogy & Educational Psychology – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Pedagogy & Educational Psychology')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -464,7 +473,8 @@ const readySubjects=[
   'English Grammar & Composition',
   'English Vocabulary & Synonyms/Antonyms',
   'Mathematics & Quantitative Aptitude',
-  'Analytical & Logical Reasoning'
+  'Analytical & Logical Reasoning',
+  'Pedagogy & Educational Psychology'
 ];
 
 subjects.forEach((s,i)=>{
@@ -3574,6 +3584,213 @@ const pakistanAffairsBankPart2 = [
 ];    
   
   
+const pedagogyBank = [
+
+{q:"What is the primary objective of education?",o:["To memorize facts","To develop the overall personality","To pass examinations","To obtain certificates"],a:1,e:"Education aims at the holistic development of an individual's personality."},
+
+{q:"Who is known as the Father of Educational Psychology?",o:["John Dewey","Edward Thorndike","Jean Piaget","B.F. Skinner"],a:1,e:"Edward Thorndike is widely recognized as the Father of Educational Psychology."},
+
+{q:"Who proposed the theory of Cognitive Development?",o:["B.F. Skinner","Jean Piaget","Ivan Pavlov","John Watson"],a:1,e:"Jean Piaget developed the theory of cognitive development in children."},
+
+{q:"Which stage of Piaget's theory covers ages 2 to 7 years?",o:["Sensorimotor","Preoperational","Concrete operational","Formal operational"],a:1,e:"The preoperational stage generally occurs between 2 and 7 years."},
+
+{q:"Who introduced the concept of the Zone of Proximal Development (ZPD)?",o:["Jean Piaget","Lev Vygotsky","John Dewey","Abraham Maslow"],a:1,e:"Lev Vygotsky introduced the Zone of Proximal Development."},
+
+{q:"Which psychologist is associated with Classical Conditioning?",o:["B.F. Skinner","Ivan Pavlov","Edward Thorndike","Albert Bandura"],a:1,e:"Ivan Pavlov demonstrated classical conditioning through his experiments with dogs."},
+
+{q:"Operant Conditioning was developed by:",o:["Jean Piaget","B.F. Skinner","Ivan Pavlov","Kohler"],a:1,e:"B.F. Skinner developed the theory of operant conditioning."},
+
+{q:"Who proposed the Trial and Error theory of learning?",o:["Edward Thorndike","John Dewey","Lev Vygotsky","Carl Rogers"],a:0,e:"Thorndike explained learning through trial and error."},
+
+{q:"The Law of Effect is associated with:",o:["Thorndike","Pavlov","Piaget","Maslow"],a:0,e:"Thorndike's Law of Effect states that satisfying consequences strengthen responses."},
+
+{q:"Which of the following is an example of intrinsic motivation?",o:["Studying for a prize","Studying to avoid punishment","Studying because of personal interest","Studying for a certificate"],a:2,e:"Intrinsic motivation comes from internal interest and satisfaction."},
+
+{q:"Which of the following is an example of extrinsic motivation?",o:["Learning out of curiosity","Reading for pleasure","Studying to earn a reward","Solving puzzles for enjoyment"],a:2,e:"Extrinsic motivation is driven by external rewards or consequences."},
+
+{q:"Who proposed the Hierarchy of Needs theory?",o:["Carl Rogers","Abraham Maslow","Jean Piaget","John Watson"],a:1,e:"Abraham Maslow proposed the Hierarchy of Needs."},
+
+{q:"According to Maslow, which need is at the lowest level of the hierarchy?",o:["Esteem","Self-actualization","Physiological","Social"],a:2,e:"Physiological needs, such as food and water, form the foundation of Maslow's hierarchy."},
+
+{q:"The highest level in Maslow's Hierarchy of Needs is:",o:["Safety","Belongingness","Esteem","Self-actualization"],a:3,e:"Self-actualization represents the realization of one's potential."},
+
+{q:"Which teaching method emphasizes learning by doing?",o:["Lecture method","Activity-based method","Dictation method","Memorization method"],a:1,e:"Activity-based learning engages students through practical participation."},
+
+{q:"Who is associated with the philosophy of learning by doing?",o:["John Dewey","Plato","Aristotle","Socrates"],a:0,e:"John Dewey emphasized experiential learning and learning by doing."},
+
+{q:"Which method is most suitable for developing critical thinking?",o:["Rote memorization","Problem-solving method","Dictation","Repetition"],a:1,e:"Problem-solving encourages analysis, reasoning and independent thinking."},
+
+{q:"The main purpose of formative assessment is to:",o:["Award final grades","Monitor learning during instruction","Select students for admission","Rank schools"],a:1,e:"Formative assessment provides ongoing feedback to improve teaching and learning."},
+
+{q:"Summative assessment is generally conducted:",o:["Before teaching begins","During every classroom activity","At the end of an instructional period","Only during group work"],a:2,e:"Summative assessment evaluates learning at the end of a unit, course or term."},
+
+{q:"Which assessment is used to identify students' learning difficulties?",o:["Diagnostic assessment","Summative assessment","Placement assessment","Norm-referenced assessment"],a:0,e:"Diagnostic assessment identifies specific strengths, weaknesses and learning difficulties."},
+
+{q:"A test that measures achievement against predetermined learning standards is called:",o:["Norm-referenced test","Criterion-referenced test","Personality test","Aptitude test"],a:1,e:"Criterion-referenced tests measure performance against defined criteria or standards."},
+
+{q:"Which type of assessment compares a student's performance with that of other students?",o:["Diagnostic assessment","Norm-referenced assessment","Formative assessment","Self-assessment"],a:1,e:"Norm-referenced assessment compares an individual's performance with a reference group."},
+
+{q:"The term curriculum refers to:",o:["Only textbooks","Only classroom lectures","The total planned learning experiences","Only examination papers"],a:2,e:"Curriculum includes planned learning experiences, content and educational activities."},
+
+{q:"A lesson plan is primarily prepared to:",o:["Increase homework","Organize teaching and learning activities","Replace the curriculum","Eliminate assessment"],a:1,e:"A lesson plan provides structure and direction for classroom instruction."},
+
+{q:"Which of the following is a student-centered teaching approach?",o:["Lecture method only","Teacher dictation","Project-based learning","One-way instruction"],a:2,e:"Project-based learning actively involves students in investigating and solving problems."},
+
+{q:"In a learner-centered classroom, the teacher mainly acts as a:",o:["Dictator","Facilitator","Examiner only","Passive observer"],a:1,e:"The teacher facilitates learning and supports students' active participation."},
+
+{q:"Which classroom arrangement is most suitable for cooperative learning?",o:["Students working in isolated rows only","Students working in small groups","Teacher working alone","Students prohibited from discussion"],a:1,e:"Small groups encourage collaboration, discussion and shared responsibility."},
+
+{q:"What is classroom management?",o:["Punishing students regularly","Organizing the classroom to support effective learning","Giving homework every day","Maintaining silence at all times"],a:1,e:"Classroom management creates an organized, safe and productive learning environment."},
+
+{q:"Which of the following is an example of positive reinforcement?",o:["Scolding a student","Removing a privilege","Praising a student for good work","Ignoring good performance"],a:2,e:"Positive reinforcement strengthens behavior by providing a desirable consequence."},
+
+{q:"The ability to understand and share another person's feelings is called:",o:["Intelligence","Empathy","Memory","Perception"],a:1,e:"Empathy means understanding and sharing the feelings of others."},
+
+{q:"Individual differences among learners refer to differences in:",o:["Only physical appearance","Abilities, interests and learning needs","Only age","Only academic grades"],a:1,e:"Learners differ in abilities, interests, backgrounds and learning styles."},
+
+{q:"Which approach best addresses individual differences?",o:["Same instruction without flexibility","Differentiated instruction","Punishing slow learners","Teaching only high achievers"],a:1,e:"Differentiated instruction adapts teaching to students' varied learning needs."},
+
+{q:"What is the main purpose of educational psychology?",o:["To study political systems","To understand teaching and learning processes","To study economic markets","To replace educational institutions"],a:1,e:"Educational psychology applies psychological principles to improve teaching and learning."},
+
+{q:"Which psychologist is associated with Social Learning Theory?",o:["Albert Bandura","Ivan Pavlov","Edward Thorndike","Sigmund Freud"],a:0,e:"Albert Bandura emphasized learning through observation and modeling."},
+
+{q:"Learning by observing and imitating others is called:",o:["Classical conditioning","Observational learning","Trial and error","Insight learning"],a:1,e:"Observational learning occurs when individuals learn by watching others."},
+
+{q:"Who is associated with the theory of Multiple Intelligences?",o:["Howard Gardner","Abraham Maslow","B.F. Skinner","John Watson"],a:0,e:"Howard Gardner proposed the theory of Multiple Intelligences."},
+
+{q:"According to Howard Gardner, how many intelligences were included in his original theory?",o:["Five","Seven","Eight","Ten"],a:1,e:"Gardner originally proposed seven intelligences in 1983; he later expanded the framework."},
+
+{q:"Which intelligence involves understanding and using language effectively?",o:["Logical-mathematical","Linguistic","Spatial","Musical"],a:1,e:"Linguistic intelligence involves sensitivity to spoken and written language."},
+
+{q:"Which intelligence involves reasoning with numbers and logical patterns?",o:["Musical","Interpersonal","Logical-mathematical","Naturalistic"],a:2,e:"Logical-mathematical intelligence involves numerical reasoning and logical problem-solving."},
+
+{q:"The ability to understand oneself is known as:",o:["Interpersonal intelligence","Intrapersonal intelligence","Spatial intelligence","Musical intelligence"],a:1,e:"Intrapersonal intelligence involves understanding one's own emotions and thoughts."},
+
+{q:"The ability to understand and interact effectively with other people is:",o:["Intrapersonal intelligence","Interpersonal intelligence","Naturalistic intelligence","Spatial intelligence"],a:1,e:"Interpersonal intelligence involves understanding other people's feelings and intentions."},
+
+{q:"Which of the following is a characteristic of effective teaching?",o:["Ignoring student feedback","Clear learning objectives","Using punishment as the only method","Discouraging questions"],a:1,e:"Clear objectives help teachers and learners understand the expected outcomes."},
+
+{q:"Bloom's Taxonomy is primarily concerned with:",o:["Classroom furniture","Educational learning objectives","School finance","Teacher salaries"],a:1,e:"Bloom's Taxonomy classifies educational objectives into learning domains and levels."},
+
+{q:"In the revised Bloom's Taxonomy, which is the highest cognitive level?",o:["Remember","Understand","Evaluate","Create"],a:3,e:"Create is the highest level in the revised cognitive taxonomy."},
+
+{q:"Which of the following is the lowest level in the revised Bloom's cognitive taxonomy?",o:["Apply","Remember","Analyze","Evaluate"],a:1,e:"Remember is the foundational level of the revised cognitive taxonomy."},
+
+{q:"The affective domain of learning is related to:",o:["Physical skills","Attitudes, values and emotions","Numerical calculations","Memory alone"],a:1,e:"The affective domain concerns feelings, attitudes, interests and values."},
+
+{q:"The psychomotor domain focuses on:",o:["Physical and motor skills","Attitudes only","Abstract reasoning only","Emotional development only"],a:0,e:"The psychomotor domain involves physical movement and coordination skills."},
+
+{q:"Which educational philosophy emphasizes practical experience and problem-solving?",o:["Pragmatism","Idealism","Realism","Perennialism"],a:0,e:"Pragmatism emphasizes experience, practical activity and problem-solving."},
+
+{q:"Who is widely regarded as the founder of Kindergarten?",o:["John Dewey","Friedrich Froebel","Maria Montessori","Jean Piaget"],a:1,e:"Friedrich Froebel founded the Kindergarten movement."},
+
+{q:"The Montessori method was developed by:",o:["Maria Montessori","Helen Parkhurst","Rudolf Steiner","Friedrich Froebel"],a:0,e:"Maria Montessori developed an educational approach emphasizing independence and self-directed activity."},
+
+{q:"Which principle emphasizes that students learn at different rates?",o:["Uniformity","Individual differences","Strict discipline","Rote learning"],a:1,e:"The principle of individual differences recognizes that learners have different needs and abilities."},
+
+
+{q:"Who is known as the Father of Modern Education?",o:["John Dewey","Jean Piaget","Friedrich Froebel","Aristotle"],a:0,e:"John Dewey is widely associated with modern progressive education."},
+
+{q:"Which principle of teaching proceeds from known to unknown?",o:["Principle of activity","Principle of previous knowledge","Principle of repetition","Principle of punishment"],a:1,e:"Teachers connect new information with learners' existing knowledge."},
+
+{q:"The principle of teaching from simple to complex means:",o:["Teaching difficult concepts first","Starting with easy concepts and gradually introducing difficult ones","Avoiding difficult topics","Teaching unrelated concepts"],a:1,e:"Learning progresses from simpler ideas to more complex concepts."},
+
+{q:"Which method encourages students to discover knowledge independently?",o:["Lecture method","Discovery learning","Dictation method","Drill method"],a:1,e:"Discovery learning encourages learners to explore and construct knowledge."},
+
+{q:"Who is associated with discovery learning?",o:["Jerome Bruner","B.F. Skinner","Ivan Pavlov","Edward Thorndike"],a:0,e:"Jerome Bruner emphasized discovery learning and active knowledge construction."},
+
+{q:"Which theory emphasizes that learners construct knowledge through experience?",o:["Behaviorism","Constructivism","Psychoanalysis","Classical conditioning"],a:1,e:"Constructivism views learners as active participants in constructing knowledge."},
+
+{q:"Which psychologist is strongly associated with constructivist learning theory?",o:["Jean Piaget","Ivan Pavlov","John Watson","Edward Thorndike"],a:0,e:"Piaget's work strongly influenced constructivist approaches to learning."},
+
+{q:"Scaffolding in education means:",o:["Giving students permanent assistance","Providing temporary support until learners become independent","Making learning more difficult","Avoiding teacher guidance"],a:1,e:"Scaffolding provides temporary guidance that is gradually withdrawn as competence develops."},
+
+{q:"Scaffolding is closely associated with the work of:",o:["Lev Vygotsky","Abraham Maslow","Ivan Pavlov","Sigmund Freud"],a:0,e:"Scaffolding is closely linked to Vygotsky's sociocultural theory and ZPD."},
+
+{q:"Which of the following best describes inclusive education?",o:["Educating only high achievers","Educating learners together regardless of their diverse needs","Separating all students by ability","Excluding learners with disabilities"],a:1,e:"Inclusive education aims to provide equitable learning opportunities for all learners."},
+
+{q:"The main purpose of special education is to:",o:["Exclude students from regular education","Address the specific educational needs of learners","Teach only gifted students","Replace all mainstream schools"],a:1,e:"Special education provides appropriate support and instruction for learners with additional needs."},
+
+{q:"A student who learns best through pictures and diagrams may prefer:",o:["Visual learning resources","Auditory learning resources","Only physical activities","Only verbal instructions"],a:0,e:"Visual resources include diagrams, pictures, charts and other visual representations."},
+
+{q:"Which of the following is an example of cooperative learning?",o:["Students competing individually","Students working together toward a shared goal","Teacher lecturing throughout the lesson","Students memorizing silently"],a:1,e:"Cooperative learning involves students working together to achieve common learning goals."},
+
+{q:"Peer tutoring refers to:",o:["Learning only from the principal","Students helping other students learn","Parents conducting examinations","Teachers avoiding classroom interaction"],a:1,e:"Peer tutoring involves students supporting one another's learning."},
+
+{q:"What is microteaching?",o:["Teaching a complete school for a day","A scaled-down teaching practice focusing on specific skills","Teaching without lesson planning","Teaching only through online videos"],a:1,e:"Microteaching allows teachers to practice specific teaching skills in a simplified setting."},
+
+{q:"Which of the following is a key component of microteaching?",o:["Feedback","School inspection","Annual budgeting","Admission testing"],a:0,e:"Feedback helps trainee teachers improve their teaching performance."},
+
+{q:"The main purpose of a teaching aid is to:",o:["Replace the teacher completely","Make learning clearer and more effective","Increase classroom noise","Reduce student participation"],a:1,e:"Teaching aids support understanding and make abstract concepts easier to learn."},
+
+{q:"Which of the following is an audio-visual teaching aid?",o:["Textbook","Blackboard","Educational video","Printed worksheet"],a:2,e:"An educational video combines sound and visual information."},
+
+{q:"What is the main purpose of questioning during teaching?",o:["To embarrass students","To check understanding and stimulate thinking","To waste classroom time","To discourage participation"],a:1,e:"Questions assess understanding and encourage active thinking."},
+
+{q:"Open-ended questions generally:",o:["Have only one-word answers","Encourage explanation and extended responses","Require only yes or no","Discourage creativity"],a:1,e:"Open-ended questions allow students to explain, analyze and express ideas."},
+
+{q:"Which type of question mainly tests factual recall?",o:["Higher-order question","Lower-order question","Evaluative question","Creative question"],a:1,e:"Recall questions generally assess basic knowledge and memory."},
+
+{q:"Remedial teaching is designed for students who:",o:["Need additional help to overcome learning difficulties","Always achieve the highest marks","Do not need instruction","Have completed all learning objectives"],a:0,e:"Remedial teaching provides targeted support to address learning gaps."},
+
+{q:"Enrichment activities are mainly intended for:",o:["Students needing only basic instruction","Extending and deepening students' learning","Punishing weak students","Replacing classroom teaching"],a:1,e:"Enrichment provides additional challenges and opportunities for deeper learning."},
+
+{q:"What does continuous assessment mean?",o:["Assessment only at the end of the year","Regular assessment throughout the learning process","Assessment only through annual examinations","Assessment without feedback"],a:1,e:"Continuous assessment monitors student progress regularly."},
+
+{q:"Reliability of a test refers to its:",o:["Difficulty level","Consistency of results","Length","Appearance"],a:1,e:"A reliable test produces consistent results under comparable conditions."},
+
+{q:"Validity of a test means that it:",o:["Measures what it is intended to measure","Contains many questions","Is always difficult","Produces identical scores for everyone"],a:0,e:"Validity concerns whether a test measures the intended knowledge or ability."},
+
+{q:"Objectivity in assessment means:",o:["Marks depend on personal feelings","Scoring is free from examiner bias","Every student receives full marks","Questions have no correct answers"],a:1,e:"Objectivity means assessment results are not influenced by personal bias."},
+
+{q:"A rubric is used to:",o:["Punish students","Provide criteria for evaluating performance","Record attendance only","Prepare school timetables"],a:1,e:"A rubric describes assessment criteria and levels of performance."},
+
+{q:"A portfolio assessment is based on:",o:["A single final examination","A collection of a learner's work over time","Attendance records only","Oral questioning only"],a:1,e:"A portfolio demonstrates progress and achievement through collected work."},
+
+{q:"Which psychologist is associated with the theory of moral development?",o:["Lawrence Kohlberg","B.F. Skinner","Ivan Pavlov","Howard Gardner"],a:0,e:"Lawrence Kohlberg proposed stages of moral development."},
+
+{q:"According to Kohlberg, the conventional level of moral development emphasizes:",o:["Avoiding punishment only","Social approval and maintaining social order","Universal ethical principles only","Personal pleasure alone"],a:1,e:"Conventional morality focuses on social expectations, approval and law and order."},
+
+{q:"Who developed the theory of psychosocial development?",o:["Erik Erikson","Jean Piaget","Edward Thorndike","John Watson"],a:0,e:"Erik Erikson proposed eight stages of psychosocial development."},
+
+{q:"According to Erikson, the main developmental conflict during adolescence is:",o:["Trust vs. Mistrust","Autonomy vs. Shame","Identity vs. Role Confusion","Integrity vs. Despair"],a:2,e:"Adolescents explore identity and develop a sense of personal direction."},
+
+{q:"Which of the following is a characteristic of adolescence?",o:["Complete absence of emotional changes","Rapid physical and psychological development","No social development","End of cognitive development"],a:1,e:"Adolescence involves significant physical, emotional, social and cognitive changes."},
+
+{q:"The process of acquiring knowledge, skills and attitudes is called:",o:["Learning","Punishment","Maturation only","Forgetting"],a:0,e:"Learning involves relatively lasting changes in knowledge, skills or behavior through experience."},
+
+{q:"Forgetting due to the passage of time is explained by which theory?",o:["Decay theory","Trial and error theory","Insight theory","Social learning theory"],a:0,e:"Decay theory suggests that memory traces may weaken over time when not used."},
+
+{q:"Which memory system temporarily holds and processes information?",o:["Sensory memory","Working memory","Long-term memory","Permanent memory"],a:1,e:"Working memory temporarily stores and manipulates information during cognitive tasks."},
+
+{q:"The ability to retain and recall information is called:",o:["Motivation","Memory","Perception","Attention"],a:1,e:"Memory involves encoding, storing and retrieving information."},
+
+{q:"Which factor can improve students' attention in the classroom?",o:["Monotonous instruction","Relevant and engaging activities","Unnecessary distractions","Excessive noise"],a:1,e:"Engaging activities help maintain students' interest and attention."},
+
+{q:"The process of interpreting sensory information is called:",o:["Perception","Motivation","Reinforcement","Conditioning"],a:0,e:"Perception involves organizing and interpreting sensory information."},
+
+{q:"Which of the following is an example of positive discipline?",o:["Humiliating students","Establishing clear rules and encouraging responsibility","Using physical punishment","Ignoring inappropriate behavior"],a:1,e:"Positive discipline promotes respectful behavior through guidance and clear expectations."},
+
+{q:"A democratic classroom environment encourages:",o:["Fear and strict control only","Student participation and mutual respect","Teacher domination","Silence without discussion"],a:1,e:"Democratic classrooms encourage participation, cooperation and respect."},
+
+{q:"What is action research in education?",o:["Research conducted only by government officials","Systematic inquiry by educators to improve their practice","Research unrelated to teaching","A method of student punishment"],a:1,e:"Action research helps educators identify and solve problems in their own educational settings."},
+
+{q:"Which of the following is a primary source of data in classroom action research?",o:["Direct classroom observation","An unrelated textbook","A fictional story","An old advertisement"],a:0,e:"Classroom observation provides direct evidence about teaching and learning."},
+
+{q:"The main purpose of educational objectives is to:",o:["Make lessons longer","Specify expected learning outcomes","Eliminate student assessment","Replace classroom activities"],a:1,e:"Educational objectives clarify what learners should know or be able to do."},
+
+{q:"Which educational philosophy emphasizes the transmission of enduring ideas and universal truths?",o:["Progressivism","Perennialism","Existentialism","Pragmatism"],a:1,e:"Perennialism emphasizes enduring knowledge, universal truths and classical ideas."},
+
+{q:"Which philosophy emphasizes the freedom and individual responsibility of learners?",o:["Essentialism","Existentialism","Perennialism","Behaviorism"],a:1,e:"Existentialism emphasizes individual choice, freedom and personal responsibility."},
+
+{q:"The hidden curriculum refers to:",o:["A curriculum kept secret from teachers","Unwritten values, attitudes and behaviors learned at school","Only the official textbook content","A curriculum used in examinations"],a:1,e:"The hidden curriculum includes informal lessons and social expectations communicated through school culture."},
+
+{q:"Which of the following best describes lifelong learning?",o:["Learning only during childhood","Learning throughout an individual's life","Learning only in universities","Learning only for examinations"],a:1,e:"Lifelong learning is the continuous development of knowledge and skills throughout life."}
+
+  
+];
+  
+
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
 ...englishVocabularyBankPart2
@@ -3671,7 +3888,9 @@ subject==='English Grammar & Composition' ? englishGrammarCompositionBank :
 subject==='English Vocabulary & Synonyms/Antonyms' ? englishVocabularyBank :
 subject==='Mathematics & Quantitative Aptitude' ? mathematicsBankPart1 :
 subject==='Analytical & Logical Reasoning' ? analyticalReasoningBank :
+subject==='Pedagogy & Educational Psychology' ? pedagogyBank :
 bank;
+
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
