@@ -3226,14 +3226,30 @@ showSection('test');
 document.querySelector('#test h2').textContent=subject+' Test';
 document.getElementById('result').style.display='none';
 document.getElementById('timer').classList.remove('danger');
-  submitted=false;
+
+submitted=false;
 timeLeft=300;
 
 currentSubject=subject;
 
-currentBank = subject==='Pakistan Studies' ? pakistanBank : subject==='General Knowledge' ? generalKnowledgeBank : subject==='General Science' ? generalScienceBank : subject==='Biology' ? biologyBank : subject==='Physics' ? physicsBank : subject==='Computer Science' ? computerScienceBank : subject==='World Geography' ? worldGeographyBank : subject==='World History' ? worldHistoryBank : subject==='Constitution and Law' ? constitutionLawBank : subject==='International Organizations' ? internationalOrganizationsBank : subject==='Pakistan Affairs' ? pakistanAffairsBank : subject==='English Grammar & Composition' ? englishGrammarCompositionBank : subject==='English Vocabulary & Synonyms/Antonyms' ? englishVocabularyCompositionBank : bank;
+currentBank = subject==='Pakistan Studies' ? pakistanBank :
+subject==='General Knowledge' ? generalKnowledgeBank :
+subject==='General Science' ? generalScienceBank :
+subject==='Biology' ? biologyBank :
+subject==='Physics' ? physicsBank :
+subject==='Computer Science' ? computerScienceBank :
+subject==='World Geography' ? worldGeographyBank :
+subject==='World History' ? worldHistoryBank :
+subject==='Constitution and Law' ? constitutionLawBank :
+subject==='International Organizations' ? internationalOrganizationsBank :
+subject==='Pakistan Affairs' ? pakistanAffairsBank :
+subject==='English Grammar & Composition' ? englishGrammarCompositionBank :
+subject==='English Vocabulary & Synonyms/Antonyms' ? englishVocabularyBank :
+bank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
+
+renderQuestions();
 updateTimer();
 
 timerInterval=setInterval(()=>{
@@ -3242,7 +3258,6 @@ updateTimer();
 if(timeLeft<=0)submitTest();
 },1000);
 }
-
 
 function renderQuestions(){
 const area=document.getElementById('questions');
