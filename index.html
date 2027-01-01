@@ -280,6 +280,14 @@ Start Mock Test
 </button>
 </div>
 
+<div class="card">
+<h3>Current Affairs – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Current Affairs')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -484,7 +492,8 @@ const readySubjects=[
   'Mathematics & Quantitative Aptitude',
   'Analytical & Logical Reasoning',
   'Pedagogy & Educational Psychology',
-  'Chemistry'
+  'Chemistry',
+  'Current Affairs',
 ];
 
 subjects.forEach((s,i)=>{
@@ -4004,6 +4013,210 @@ const chemistryBank = [
 ];
   
 
+const currentAffairsBank = [
+
+{q:"Who was inaugurated as the 47th President of the United States on January 20, 2025?",o:["Joe Biden","Donald Trump","Barack Obama","Kamala Harris"],a:1,e:"Donald Trump began his second, non-consecutive term as US President on January 20, 2025."},
+
+{q:"Who became the Pope of the Catholic Church in May 2025?",o:["Pope Francis","Pope Benedict XVI","Pope Leo XIV","Pope John Paul III"],a:2,e:"Cardinal Robert Francis Prevost was elected Pope Leo XIV on May 8, 2025."},
+
+{q:"Who became Prime Minister of Canada in March 2025?",o:["Justin Trudeau","Pierre Poilievre","Mark Carney","Stephen Harper"],a:2,e:"Mark Carney became Canada's Prime Minister in March 2025."},
+
+{q:"Who became Chancellor of Germany in May 2025?",o:["Olaf Scholz","Friedrich Merz","Frank-Walter Steinmeier","Robert Habeck"],a:1,e:"Friedrich Merz became German Chancellor in May 2025."},
+
+{q:"Who became President of South Korea in June 2025?",o:["Yoon Suk Yeol","Moon Jae-in","Lee Jae-myung","Han Duck-soo"],a:2,e:"Lee Jae-myung won the 2025 South Korean presidential election."},
+
+{q:"Who became Japan's first female Prime Minister in 2025?",o:["Yuriko Koike","Sanae Takaichi","Seiko Noda","Yoko Kamikawa"],a:1,e:"Sanae Takaichi became Japan's first female Prime Minister in October 2025."},
+
+{q:"Which country held the G20 presidency in 2025?",o:["Brazil","India","South Africa","Indonesia"],a:2,e:"South Africa held the G20 presidency in 2025."},
+
+{q:"Where was the 2025 G20 Leaders' Summit held?",o:["Cape Town","Johannesburg","Durban","Pretoria"],a:1,e:"The 2025 G20 Leaders' Summit was held in Johannesburg, South Africa."},
+
+{q:"Which country hosted the 2025 BRICS Summit?",o:["India","China","Brazil","Russia"],a:2,e:"Brazil hosted the 17th BRICS Summit in Rio de Janeiro in July 2025."},
+
+{q:"Which country became a full member of BRICS in January 2025?",o:["Malaysia","Indonesia","Thailand","Vietnam"],a:1,e:"Indonesia became a full member of BRICS in January 2025."},
+
+{q:"Where was the COP30 climate conference held in 2025?",o:["Dubai, UAE","Baku, Azerbaijan","Belém, Brazil","Paris, France"],a:2,e:"COP30 was held in Belém, Brazil, in November 2025."},
+
+{q:"Which country hosted the 2025 G7 Summit?",o:["Canada","France","Italy","Germany"],a:0,e:"Canada hosted the 2025 G7 Summit in Kananaskis, Alberta."},
+
+{q:"Which city hosted Expo 2025?",o:["Tokyo","Osaka","Kyoto","Nagoya"],a:1,e:"Expo 2025 was held in Osaka, Japan."},
+
+{q:"Which country became ASEAN's 11th member in 2025?",o:["Bangladesh","Timor-Leste","Papua New Guinea","Sri Lanka"],a:1,e:"Timor-Leste became ASEAN's 11th member in October 2025."},
+
+{q:"In 2025, the United Nations celebrated how many years since its establishment?",o:["50 years","60 years","75 years","80 years"],a:3,e:"The United Nations was established in 1945 and celebrated its 80th anniversary in 2025."},
+
+{q:"Which international organisation adopted the Pandemic Agreement in May 2025?",o:["UNESCO","World Health Organization","World Bank","WTO"],a:1,e:"The World Health Assembly adopted the WHO Pandemic Agreement in May 2025."},
+
+{q:"Which country hosted the 2025 ICC Champions Trophy?",o:["India","Australia","Pakistan","South Africa"],a:2,e:"Pakistan hosted the 2025 ICC Champions Trophy, with India's matches played in the UAE."},
+
+{q:"Who won the ICC Champions Trophy 2025?",o:["Pakistan","New Zealand","Australia","India"],a:3,e:"India defeated New Zealand in the final to win the 2025 Champions Trophy."},
+
+{q:"Which team was the runner-up in the ICC Champions Trophy 2025?",o:["Australia","New Zealand","South Africa","Pakistan"],a:1,e:"New Zealand finished as runner-up after losing the final to India."},
+
+{q:"Where was the final of the ICC Champions Trophy 2025 played?",o:["Lahore","Karachi","Dubai","Mumbai"],a:2,e:"The final was played in Dubai, United Arab Emirates."},
+
+{q:"Who won the ICC World Test Championship Final in 2025?",o:["Australia","India","England","South Africa"],a:3,e:"South Africa defeated Australia at Lord's to win the 2025 World Test Championship."},
+
+{q:"Which country won the 2025 ICC Women's Cricket World Cup?",o:["Australia","India","England","South Africa"],a:1,e:"India defeated South Africa in the final to win its first Women's Cricket World Cup title."},
+
+{q:"Who won the 2025 Asia Cup cricket tournament?",o:["Pakistan","Sri Lanka","India","Bangladesh"],a:2,e:"India defeated Pakistan in the 2025 Asia Cup final."},
+
+{q:"Who was the Prime Minister of Pakistan in 2025?",o:["Imran Khan","Shehbaz Sharif","Anwaar-ul-Haq Kakar","Nawaz Sharif"],a:1,e:"Shehbaz Sharif served as Prime Minister of Pakistan in 2025."},
+
+{q:"Who was the President of Pakistan in 2025?",o:["Arif Alvi","Mamnoon Hussain","Asif Ali Zardari","Yousaf Raza Gillani"],a:2,e:"Asif Ali Zardari served as President of Pakistan in 2025."},
+
+{q:"Who was the Chief of Army Staff of Pakistan in 2025?",o:["General Qamar Javed Bajwa","General Raheel Sharif","General Asim Munir","General Sahir Shamshad Mirza"],a:2,e:"General Asim Munir was Pakistan's Chief of Army Staff in 2025."},
+
+{q:"What is the name commonly associated with Pakistan's military response in May 2025?",o:["Operation Zarb-e-Azb","Operation Bunyan-un-Marsoos","Operation Rah-e-Nijat","Operation Radd-ul-Fasaad"],a:1,e:"Pakistan named its May 2025 military response Operation Bunyan-un-Marsoos."},
+
+{q:"Which treaty became a major issue in Pakistan-India relations in April 2025?",o:["Tashkent Agreement","Simla Agreement","Indus Waters Treaty","Lahore Declaration"],a:2,e:"India announced that it was holding the Indus Waters Treaty in abeyance in April 2025."},
+
+{q:"The Indus Waters Treaty was signed in which year?",o:["1947","1956","1960","1972"],a:2,e:"The Indus Waters Treaty was signed in 1960 with the World Bank playing a facilitating role."},
+
+{q:"Which city hosted the 2025 Pakistan-hosted International Defence Exhibition IDEAS? ",o:["Islamabad","Karachi","Lahore","Quetta"],a:1,e:"IDEAS, Pakistan's defence exhibition, is traditionally held in Karachi."},
+
+{q:"Which country is the headquarters of the International Monetary Fund located in?",o:["United Kingdom","Switzerland","United States","France"],a:2,e:"The IMF headquarters is located in Washington, D.C., United States."},
+
+{q:"Who was the Managing Director of the International Monetary Fund in 2025?",o:["Ngozi Okonjo-Iweala","Kristalina Georgieva","Ajay Banga","António Guterres"],a:1,e:"Kristalina Georgieva served as Managing Director of the IMF in 2025."},
+
+{q:"Who was the President of the World Bank Group in 2025?",o:["Jim Yong Kim","David Malpass","Ajay Banga","Robert Zoellick"],a:2,e:"Ajay Banga served as President of the World Bank Group in 2025."},
+
+{q:"Who served as Secretary-General of the United Nations in 2025?",o:["Ban Ki-moon","Kofi Annan","António Guterres","Jens Stoltenberg"],a:2,e:"António Guterres served as UN Secretary-General in 2025."},
+
+{q:"Who was the Director-General of the World Health Organization in 2025?",o:["Tedros Adhanom Ghebreyesus","Margaret Chan","Gro Harlem Brundtland","Soumya Swaminathan"],a:0,e:"Dr Tedros Adhanom Ghebreyesus served as WHO Director-General in 2025."},
+
+{q:"Which country hosted the 2025 World Expo?",o:["China","Japan","South Korea","Singapore"],a:1,e:"Japan hosted Expo 2025 in Osaka."},
+
+{q:"Which country hosted the 2025 United Nations Ocean Conference?",o:["France","Brazil","Norway","Australia"],a:0,e:"France hosted the 2025 UN Ocean Conference in Nice."},
+
+{q:"Which two countries co-hosted the 2025 FIFA Club World Cup?",o:["Canada and Mexico","Spain and Portugal","United States alone","Brazil and Argentina"],a:2,e:"The 2025 FIFA Club World Cup was hosted by the United States."},
+
+{q:"Which country hosted the 2025 Asian Winter Games?",o:["China","Japan","Kazakhstan","South Korea"],a:0,e:"The 2025 Asian Winter Games were held in Harbin, China."},
+
+{q:"Which country hosted the 2025 World Athletics Championships?",o:["China","Japan","India","Qatar"],a:1,e:"The 2025 World Athletics Championships were held in Tokyo, Japan."},
+
+{q:"Which country hosted the 2025 Rugby Women's World Cup?",o:["Australia","New Zealand","England","France"],a:2,e:"England hosted the 2025 Women's Rugby World Cup."},
+
+{q:"Which country won the 2025 ICC Under-19 Women's T20 World Cup?",o:["India","Australia","South Africa","England"],a:0,e:"India won the 2025 ICC Under-19 Women's T20 World Cup."},
+
+{q:"Which country launched the 2025 BRICS Summit under the theme of Global South cooperation?",o:["Russia","Brazil","India","China"],a:1,e:"Brazil hosted the 2025 BRICS Summit in Rio de Janeiro."},
+
+{q:"What does COP stand for in international climate conferences?",o:["Conference of the Parties","Council of Presidents","Committee on Pollution","Convention of Parliament"],a:0,e:"COP stands for Conference of the Parties, the decision-making body of the UN climate convention."},
+
+{q:"Which city hosted the 2025 NATO Summit?",o:["Brussels","Washington, D.C.","The Hague","Berlin"],a:2,e:"The 2025 NATO Summit was held in The Hague, Netherlands."},
+
+{q:"Which country held the rotating presidency of the Council of the European Union in the first half of 2025?",o:["Poland","Denmark","Hungary","Cyprus"],a:0,e:"Poland held the Council of the European Union presidency from January to June 2025."},
+
+{q:"Which country held the rotating presidency of the Council of the European Union in the second half of 2025?",o:["Sweden","Denmark","Spain","Belgium"],a:1,e:"Denmark held the Council of the European Union presidency from July to December 2025."},
+
+{q:"Which country became a full member of the BRICS group in January 2025?",o:["Malaysia","Indonesia","Nigeria","Turkey"],a:1,e:"Indonesia joined BRICS as a full member in January 2025."},
+
+{q:"Which city hosted the 2025 World Economic Forum Annual Meeting?",o:["Geneva","Zurich","Davos","Bern"],a:2,e:"The World Economic Forum Annual Meeting was held in Davos, Switzerland."},
+
+{q:"Which organisation is responsible for awarding the Nobel Peace Prize?",o:["Swedish Academy","Norwegian Nobel Committee","United Nations","European Parliament"],a:1,e:"The Norwegian Nobel Committee awards the Nobel Peace Prize."},
+
+{q:"Which constitutional amendment established the Federal Constitutional Court in Pakistan?",o:["25th Amendment","26th Amendment","27th Amendment","28th Amendment"],a:2,e:"Pakistan's 27th Constitutional Amendment, passed in November 2025, established the Federal Constitutional Court."},
+
+{q:"In which year was Pakistan's 27th Constitutional Amendment passed?",o:["2023","2024","2025","2026"],a:2,e:"The 27th Constitutional Amendment was passed in November 2025."},
+
+{q:"Who was serving as Field Marshal of Pakistan in 2026?",o:["Raheel Sharif","Qamar Javed Bajwa","Asim Munir","Sahir Shamshad Mirza"],a:2,e:"Asim Munir was promoted to the rank of Field Marshal in May 2025."},
+
+{q:"Which organisation's rotating chairmanship did Pakistan assume in September 2026?",o:["SAARC","Shanghai Cooperation Organisation","ASEAN","G20"],a:1,e:"Pakistan assumed the rotating chairmanship of the Shanghai Cooperation Organisation in September 2026."},
+
+{q:"Which country was involved in diplomatic mediation by Pakistan during the 2026 regional crisis?",o:["Japan","Iran","Brazil","Canada"],a:1,e:"Pakistan played a diplomatic role in facilitating talks involving Iran and the United States in 2026."},
+
+{q:"Which two countries were involved in the 2026 conflict in the Middle East that Pakistan helped mediate?",o:["Iran and the United States","China and Japan","India and Nepal","Turkey and Greece"],a:0,e:"Pakistan played a mediating role during the 2026 conflict involving Iran and the United States."},
+
+{q:"Which Pakistani province was placed under governor's rule in October 2026, according to reports?",o:["Sindh","Punjab","Khyber Pakhtunkhwa","Balochistan"],a:2,e:"The federal government imposed governor's rule in Khyber Pakhtunkhwa in October 2026."},
+
+{q:"Which agreement was associated with a new regional defence arrangement involving Pakistan, Saudi Arabia and Turkey in 2026?",o:["Tashkent Agreement","Mecca Defence Agreement","Lahore Declaration","Simla Agreement"],a:1,e:"The Mecca Defence Agreement was reported as a regional security arrangement involving Pakistan, Saudi Arabia and Turkey."},
+
+{q:"Which country hosted the 2026 G20 Leaders' Summit?",o:["India","United States","Brazil","South Africa"],a:1,e:"The United States hosted the 2026 G20 Leaders' Summit."},
+
+{q:"Which country hosted the 18th BRICS Summit in 2026?",o:["India","Brazil","Russia","South Africa"],a:0,e:"India hosted the 18th BRICS Summit in 2026."},
+
+{q:"In which city was the 14th WTO Ministerial Conference held in 2026?",o:["Geneva","Yaoundé","Nairobi","Doha"],a:1,e:"The WTO's 14th Ministerial Conference was held in Yaoundé, Cameroon, in March 2026."},
+
+{q:"Which African country hosted the 14th WTO Ministerial Conference in 2026?",o:["Nigeria","Kenya","Cameroon","Egypt"],a:2,e:"Cameroon hosted the WTO Ministerial Conference in 2026."},
+
+{q:"What is the abbreviation MC14 associated with?",o:["14th UN Climate Conference","14th WTO Ministerial Conference","14th G20 Summit","14th BRICS Summit"],a:1,e:"MC14 refers to the 14th Ministerial Conference of the World Trade Organization."},
+
+{q:"Which country notified the World Health Organization of its withdrawal in January 2026?",o:["United Kingdom","United States","Germany","Japan"],a:1,e:"The United States notified the WHO of its withdrawal in January 2026."},
+
+{q:"Which organisation is responsible for international public health coordination?",o:["WTO","WHO","IMF","ILO"],a:1,e:"The World Health Organization coordinates international public health work."},
+
+{q:"Which NASA mission carried astronauts on a crewed journey around the Moon in April 2026?",o:["Apollo 18","Artemis II","Voyager II","Gemini 12"],a:1,e:"Artemis II completed a crewed lunar flyby in April 2026."},
+
+{q:"Which spacecraft carried the Artemis II astronauts?",o:["Dragon","Soyuz","Orion","Starliner"],a:2,e:"The Orion spacecraft carried the Artemis II crew around the Moon."},
+
+{q:"Which rocket launched NASA's Artemis II mission?",o:["Falcon Heavy","Space Launch System","Saturn V","New Glenn"],a:1,e:"NASA's Space Launch System rocket launched the Artemis II mission."},
+
+{q:"How many astronauts travelled on the Artemis II mission?",o:["Two","Three","Four","Five"],a:2,e:"Artemis II carried four astronauts: three from NASA and one from the Canadian Space Agency."},
+
+{q:"Who commanded NASA's Artemis II mission?",o:["Victor Glover","Reid Wiseman","Jeremy Hansen","Christina Koch"],a:1,e:"NASA astronaut Reid Wiseman served as commander of Artemis II."},
+
+{q:"Which country did astronaut Jeremy Hansen represent on Artemis II?",o:["Australia","United Kingdom","Canada","France"],a:2,e:"Jeremy Hansen represented the Canadian Space Agency on the Artemis II mission."},
+
+{q:"Which historic achievement was associated with Artemis II?",o:["First human landing on Mars","First crewed lunar flyby in more than 50 years","First space station in orbit","First satellite launch"],a:1,e:"Artemis II marked the first crewed journey around the Moon since the Apollo era."},
+
+{q:"What was the primary purpose of the Artemis II mission?",o:["To establish a permanent lunar colony","To test crewed lunar-flight systems and perform a lunar flyby","To land on Mars","To repair the Hubble telescope"],a:1,e:"Artemis II tested systems for future human lunar exploration and completed a crewed lunar flyby."},
+
+{q:"Which organisation operates the Artemis lunar exploration programme?",o:["ESA","NASA","CNSA","ISRO"],a:1,e:"NASA leads the Artemis programme in cooperation with international and commercial partners."},
+
+{q:"Which country hosted the 2026 FIFA World Cup along with Canada and Mexico?",o:["Brazil","United States","Spain","Argentina"],a:1,e:"The 2026 FIFA World Cup was jointly hosted by the United States, Canada and Mexico."},
+
+{q:"How many countries jointly hosted the 2026 FIFA World Cup?",o:["Two","Three","Four","Five"],a:1,e:"The 2026 FIFA World Cup was jointly hosted by three countries."},
+
+{q:"How many teams participated in the expanded 2026 FIFA World Cup?",o:["32","36","40","48"],a:3,e:"The 2026 FIFA World Cup expanded to 48 participating teams."},
+
+{q:"Which country hosted the 2026 Winter Olympic Games?",o:["France","Italy","Switzerland","Austria"],a:1,e:"The 2026 Winter Olympics were hosted by Italy in Milan and Cortina d'Ampezzo."},
+
+{q:"What was the official name of the 2026 Winter Olympic Games?",o:["Paris 2026","Milano Cortina 2026","Rome 2026","Turin 2026"],a:1,e:"The 2026 Winter Olympics were officially known as Milano Cortina 2026."},
+
+{q:"Which city hosted the 2026 Commonwealth Games?",o:["Glasgow","London","Melbourne","Birmingham"],a:0,e:"Glasgow, Scotland, hosted the 2026 Commonwealth Games."},
+
+{q:"Which country hosted the 2026 Asian Games?",o:["China","Japan","South Korea","Thailand"],a:1,e:"Japan hosted the 2026 Asian Games in Aichi and Nagoya."},
+
+{q:"Which country hosted the 2026 ICC Men's T20 World Cup?",o:["Pakistan and Bangladesh","India and Sri Lanka","Australia and New Zealand","England and Ireland"],a:1,e:"India and Sri Lanka jointly hosted the 2026 ICC Men's T20 World Cup."},
+
+{q:"Which organisation governs international cricket?",o:["FIFA","ICC","IOC","AFC"],a:1,e:"The International Cricket Council is the global governing body of cricket."},
+
+{q:"Which country hosted the 2026 NATO Summit in Ankara?",o:["Türkiye","Germany","Poland","Belgium"],a:0,e:"Türkiye hosted the 2026 NATO Summit in Ankara."},
+
+{q:"What does NATO stand for?",o:["North Atlantic Treaty Organization","National Association of Trade Organizations","Northern Asian Treaty Organization","North American Trade Office"],a:0,e:"NATO stands for North Atlantic Treaty Organization."},
+
+{q:"Which city hosted the 2026 United Nations climate conference COP31?",o:["Baku","Antalya","Dubai","Glasgow"],a:1,e:"COP31 was held in Antalya, Türkiye, in November 2026."},
+
+{q:"Which country hosted the 2026 COP31 climate conference?",o:["Brazil","Türkiye","Egypt","Australia"],a:1,e:"Türkiye hosted COP31 in 2026."},
+
+{q:"What does the abbreviation COP mean in climate diplomacy?",o:["Conference of the Parties","Council of Presidents","Committee on Population","Conference of Parliamentarians"],a:0,e:"COP means Conference of the Parties under the United Nations climate convention."},
+
+{q:"Which country hosted the 2026 United Nations Water Conference?",o:["United Arab Emirates","Senegal","United States","Germany"],a:1,e:"Senegal and the United Arab Emirates were designated co-hosts of the 2026 UN Water Conference."},
+
+{q:"Which international body is responsible for regulating global trade rules?",o:["IMF","WTO","WHO","UNHCR"],a:1,e:"The World Trade Organization provides the framework for international trade rules."},
+
+{q:"What is the full form of IMF?",o:["International Monetary Fund","International Market Federation","International Monetary Forum","Institute of Monetary Finance"],a:0,e:"IMF stands for International Monetary Fund."},
+
+{q:"Where is the headquarters of the World Trade Organization?",o:["New York","Geneva","Paris","Washington, D.C."],a:1,e:"The WTO headquarters is located in Geneva, Switzerland."},
+
+{q:"Where is the headquarters of the International Labour Organization?",o:["Geneva","Rome","London","Vienna"],a:0,e:"The International Labour Organization is headquartered in Geneva, Switzerland."},
+
+{q:"Which organisation publishes the Human Development Report?",o:["UNDP","UNESCO","WHO","WTO"],a:0,e:"The United Nations Development Programme publishes the Human Development Report."},
+
+{q:"Which organisation publishes the World Economic Outlook report?",o:["World Bank","IMF","WTO","UNICEF"],a:1,e:"The International Monetary Fund publishes the World Economic Outlook."},
+
+{q:"Which organisation is responsible for the Nobel Peace Prize selection?",o:["Swedish Parliament","Norwegian Nobel Committee","International Court of Justice","European Commission"],a:1,e:"The Norwegian Nobel Committee selects the Nobel Peace Prize laureate."},
+
+{q:"Which organisation administers the International Court of Justice?",o:["United Nations","World Trade Organization","European Union","International Monetary Fund"],a:0,e:"The International Court of Justice is the principal judicial organ of the United Nations."},
+
+{q:"Where is the International Court of Justice located?",o:["Geneva","New York","The Hague","Brussels"],a:2,e:"The International Court of Justice is based in The Hague, Netherlands."},
+
+{q:"Which organisation is responsible for protecting refugees worldwide?",o:["UNHCR","UNESCO","UNIDO","ILO"],a:0,e:"UNHCR is the United Nations Refugee Agency, responsible for refugee protection."},
+
+{q:"Which organisation works internationally for children's welfare and rights?",o:["UNICEF","IMF","WTO","NATO"],a:0,e:"UNICEF works to protect children's rights and improve their health, education and welfare."}
+
+];
+
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
 ...englishVocabularyBankPart2
@@ -4103,8 +4316,8 @@ subject==='English Vocabulary & Synonyms/Antonyms' ? englishVocabularyBank :
 subject==='Mathematics & Quantitative Aptitude' ? mathematicsBankPart1 :
 subject==='Analytical & Logical Reasoning' ? analyticalReasoningBank :
 subject==='Pedagogy & Educational Psychology' ? pedagogyBank :
+subject==='Current Affairs' ? currentAffairsBank :
 bank;
-
 
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
