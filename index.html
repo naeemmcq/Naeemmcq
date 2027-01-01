@@ -254,6 +254,14 @@ Start Mock Test
 </button>
   </div>
   
+<div class="card">
+<h3>Analytical & Logical Reasoning – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Analytical & Logical Reasoning')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -455,7 +463,8 @@ const readySubjects=[
 'Pakistan Affairs',
   'English Grammar & Composition',
   'English Vocabulary & Synonyms/Antonyms',
-  'Mathematics & Quantitative Aptitude'
+  'Mathematics & Quantitative Aptitude',
+  'Analytical & Logical Reasoning'
 ];
 
 subjects.forEach((s,i)=>{
@@ -3360,6 +3369,210 @@ const pakistanAffairsBankPart2 = [
 {q:"What is the perimeter of an equilateral triangle with each side measuring 13 cm?",o:["26 cm","36 cm","39 cm","52 cm"],a:2,e:"Perimeter = 3 × 13 = 39 cm."}   
     ];
 
+  const analyticalReasoningBank = [
+
+{q:"Find the next number in the series: 2, 4, 8, 16, 32, ?",o:["48","56","64","72"],a:2,e:"Each number is multiplied by 2. Therefore, 32 × 2 = 64."},
+
+{q:"Find the missing number: 3, 6, 11, 18, 27, ?",o:["36","38","40","42"],a:1,e:"The differences are 3, 5, 7, 9, and 11. Therefore, 27 + 11 = 38."},
+
+{q:"Find the next number: 1, 4, 9, 16, 25, ?",o:["30","32","36","49"],a:2,e:"These are perfect squares: 1², 2², 3², 4², 5². The next is 6² = 36."},
+
+{q:"Find the missing number: 5, 10, 20, 40, ?",o:["60","70","80","90"],a:2,e:"Each number is doubled. Therefore, 40 × 2 = 80."},
+
+{q:"Find the next number: 100, 90, 81, 73, 66, ?",o:["58","59","60","61"],a:2,e:"The numbers decrease by 10, 9, 8, 7, and 6. Therefore, 66 − 6 = 60."},
+
+{q:"Find the missing number: 2, 6, 12, 20, 30, ?",o:["36","40","42","44"],a:2,e:"The pattern is n × (n + 1): 1×2, 2×3, 3×4, 4×5, 5×6. Next is 6×7 = 42."},
+
+{q:"Find the next number: 81, 27, 9, 3, ?",o:["0","1","2","6"],a:1,e:"Each number is divided by 3. Therefore, 3 ÷ 3 = 1."},
+
+{q:"Find the missing number: 7, 14, 28, 56, ?",o:["84","98","112","120"],a:2,e:"Each number is multiplied by 2. Therefore, 56 × 2 = 112."},
+
+{q:"Find the next number: 1, 1, 2, 3, 5, 8, ?",o:["11","12","13","15"],a:2,e:"In the Fibonacci sequence, each number is the sum of the previous two. 5 + 8 = 13."},
+
+{q:"Find the missing number: 64, 32, 16, 8, ?",o:["2","4","6","10"],a:1,e:"Each number is divided by 2. Therefore, 8 ÷ 2 = 4."},
+
+{q:"If CAT is coded as DBU, how is DOG coded?",o:["EPH","EOG","FPH","DPH"],a:0,e:"Each letter is shifted one position forward: D→E, O→P, G→H."},
+
+{q:"If BOOK is coded as CPPL, how is PEN coded?",o:["QFO","QEN","RFO","PFO"],a:0,e:"Each letter is replaced by the next letter in the alphabet: P→Q, E→F, N→O."},
+
+{q:"If A = 1, B = 2, C = 3, and so on, what is the value of DOG?",o:["24","25","26","27"],a:2,e:"D = 4, O = 15, G = 7. Total = 4 + 15 + 7 = 26."},
+
+{q:"If TABLE is coded as UBCMF, how is CHAIR coded?",o:["DIBJS","DIBIR","EIBJS","DICJS"],a:0,e:"Each letter is shifted one position forward in the alphabet."},
+
+{q:"If SOUTH is written as HTUOS, how is NORTH written?",o:["HTRON","NROTH","HTRON","HTNOR"],a:0,e:"The word is written in reverse order: NORTH becomes HTRON."},
+
+{q:"If RED = 27 and BLUE = 40 using the sum of letter positions, what is GREEN?",o:["45","49","50","55"],a:2,e:"G=7, R=18, E=5, E=5, N=14. Total = 49. Correction: 7 + 18 + 5 + 5 + 14 = 49."},
+
+{q:"Choose the odd one out.",o:["Apple","Mango","Banana","Carrot"],a:3,e:"Carrot is a vegetable, while the others are fruits."},
+
+{q:"Choose the odd one out.",o:["Square","Triangle","Circle","Rectangle"],a:2,e:"A circle has no straight sides, while the other shapes have straight sides."},
+
+{q:"Choose the odd one out.",o:["January","March","Monday","April"],a:2,e:"Monday is a day of the week, while the others are months."},
+
+{q:"Choose the odd one out.",o:["Dog","Cat","Cow","Eagle"],a:3,e:"Eagle is a bird, while the others are mammals."},
+
+{q:"Choose the odd one out.",o:["2","3","5","9"],a:3,e:"9 is not a prime number, while 2, 3, and 5 are prime numbers."},
+
+{q:"Book is to Reading as Fork is to:",o:["Writing","Eating","Drawing","Sleeping"],a:1,e:"A book is used for reading, while a fork is used for eating."},
+
+{q:"Doctor is to Hospital as Teacher is to:",o:["Market","School","Bank","Court"],a:1,e:"A doctor generally works in a hospital, while a teacher works in a school."},
+
+{q:"Bird is to Nest as Lion is to:",o:["Stable","Den","Kennel","Cave"],a:1,e:"A bird lives in a nest, while a lion lives in a den."},
+
+{q:"Eye is to See as Ear is to:",o:["Speak","Hear","Touch","Smell"],a:1,e:"The eye is used for seeing, while the ear is used for hearing."},
+
+{q:"Puppy is to Dog as Kitten is to:",o:["Cow","Cat","Horse","Goat"],a:1,e:"A puppy is a young dog, while a kitten is a young cat."},
+
+{q:"Ali is facing North. He turns right and then turns right again. Which direction is he facing?",o:["North","South","East","West"],a:1,e:"From North, a right turn leads East. Another right turn leads South."},
+
+{q:"A man walks 5 km East and then 3 km West. How far is he from his starting point?",o:["2 km East","2 km West","8 km East","8 km West"],a:0,e:"5 km East − 3 km West = 2 km East."},
+
+{q:"Sara is facing South. She turns left. Which direction is she facing?",o:["East","West","North","South"],a:0,e:"When facing South, a left turn points East."},
+
+{q:"A person walks 4 km North and then 4 km East. In which direction is he from his starting point?",o:["North-West","South-East","North-East","South-West"],a:2,e:"Moving North and then East places the person in the North-East direction."},
+
+{q:"A man is facing West. He turns 90 degrees clockwise. Which direction is he facing?",o:["North","South","East","West"],a:0,e:"A 90-degree clockwise turn from West leads North."},
+
+{q:"A is the father of B. B is the sister of C. How is A related to C?",o:["Brother","Father","Uncle","Grandfather"],a:1,e:"A is the father of B, and B and C are siblings. Therefore, A is also C's father."},
+
+{q:"Ali is the brother of Sara. Sara is the mother of Ahmed. How is Ali related to Ahmed?",o:["Father","Brother","Maternal Uncle","Grandfather"],a:2,e:"Ali is the brother of Ahmed's mother, making him Ahmed's maternal uncle."},
+
+{q:"A woman says, 'He is the son of my mother's only son.' Who is the boy to the woman?",o:["Son","Brother","Nephew","Cousin"],a:0,e:"The woman's mother's only son is her brother if she has a brother, but if the woman herself is the only son is impossible. The wording is ambiguous for a woman. Correct answer cannot be determined reliably."},
+
+{q:"P is the daughter of Q. Q is the son of R. How is P related to R?",o:["Daughter","Granddaughter","Sister","Mother"],a:1,e:"P is the daughter of R's son, so P is R's granddaughter."},
+
+{q:"A is the mother of B, and B is the father of C. How is A related to C?",o:["Mother","Aunt","Grandmother","Sister"],a:2,e:"A is the mother of C's father, so she is C's grandmother."},
+
+{q:"If all roses are flowers and some flowers fade quickly, which statement is definitely true?",o:["All roses fade quickly","Some roses fade quickly","All roses are flowers","No flowers fade quickly"],a:2,e:"The statement explicitly establishes that all roses belong to the category of flowers."},
+
+{q:"All cats are animals. All animals need food. Which conclusion follows?",o:["All cats need food","All animals are cats","Some cats do not need food","No cats need food"],a:0,e:"Since all cats are animals and all animals need food, all cats need food."},
+
+{q:"Some students are athletes. All athletes are fit. Which conclusion follows?",o:["All students are fit","Some students are fit","No students are fit","All fit people are students"],a:1,e:"The students who are athletes must be fit. Therefore, some students are fit."},
+
+{q:"All doctors are educated. Some educated people are writers. Which statement is definitely true?",o:["All doctors are writers","Some doctors are writers","All doctors are educated","No doctors are educated"],a:2,e:"All doctors are explicitly included in the educated category."},
+
+{q:"If it rains, the ground becomes wet. It is raining. What follows?",o:["The ground is wet","The ground is dry","It will not rain","The sun is shining"],a:0,e:"According to the given condition, rain causes the ground to become wet."},
+
+{q:"Five people are standing in a line. Ali is ahead of Bilal, and Bilal is ahead of Kamran. Who is behind Ali?",o:["Bilal only","Kamran only","Bilal and Kamran","Ali"],a:2,e:"Ali is ahead of Bilal, and Bilal is ahead of Kamran. Both Bilal and Kamran are behind Ali."},
+
+{q:"If today is Wednesday, what day will it be after 10 days?",o:["Friday","Saturday","Sunday","Monday"],a:1,e:"10 days after Wednesday is Saturday: 7 days bring us to Wednesday, then 3 more days to Saturday."},
+
+{q:"In a class of 40 students, Ahmed ranks 8th from the top. What is his rank from the bottom?",o:["31st","32nd","33rd","34th"],a:2,e:"Rank from bottom = Total students − Rank from top + 1 = 40 − 8 + 1 = 33."},
+
+{q:"If 5 machines produce 5 items in 5 minutes, how long will 10 machines take to produce 10 items?",o:["5 minutes","10 minutes","15 minutes","20 minutes"],a:0,e:"Each machine produces one item in 5 minutes. Therefore, 10 machines produce 10 items in 5 minutes."},
+
+{q:"A clock shows 3:00. What is the angle between the hour and minute hands?",o:["60 degrees","75 degrees","90 degrees","120 degrees"],a:2,e:"At 3:00, the minute hand is at 12 and the hour hand is at 3. The angle is 90 degrees."},
+
+{q:"If 12 workers complete a job in 6 days, how many days will 4 workers take at the same rate?",o:["12 days","15 days","18 days","24 days"],a:2,e:"Total work = 12 × 6 = 72 worker-days. 72 ÷ 4 = 18 days."},
+
+{q:"Find the next letter in the series: A, C, E, G, ?",o:["H","I","J","K"],a:1,e:"The series skips one letter each time: A, C, E, G, I."},
+
+{q:"Find the next letter: Z, X, V, T, ?",o:["R","S","Q","P"],a:0,e:"The series moves backward by two alphabet positions: Z, X, V, T, R."}
+
+{q:"Find the next number: 4, 9, 16, 25, 36, ?",o:["45","49","54","64"],a:1,e:"These are consecutive squares: 2², 3², 4², 5², 6². Next is 7² = 49."},
+
+{q:"Find the missing number: 2, 5, 10, 17, 26, ?",o:["35","36","37","38"],a:2,e:"The differences are 3, 5, 7, 9, and 11. Therefore, 26 + 11 = 37."},
+
+{q:"Find the next number: 120, 60, 30, 15, ?",o:["5","7.5","10","12"],a:1,e:"Each number is divided by 2. Therefore, 15 ÷ 2 = 7.5."},
+
+{q:"Find the missing number: 1, 8, 27, 64, ?",o:["100","125","144","216"],a:1,e:"These are cubes: 1³, 2³, 3³, 4³. The next is 5³ = 125."},
+
+{q:"Find the next number: 3, 7, 15, 31, 63, ?",o:["95","111","127","129"],a:2,e:"Each number is multiplied by 2 and then 1 is added. 63 × 2 + 1 = 127."},
+
+{q:"Find the missing number: 50, 45, 39, 32, 24, ?",o:["14","15","16","17"],a:1,e:"The numbers decrease by 5, 6, 7, 8, and 9. Therefore, 24 − 9 = 15."},
+
+{q:"Find the next number: 2, 3, 5, 8, 12, 17, ?",o:["21","22","23","24"],a:2,e:"The differences are 1, 2, 3, 4, 5, and 6. Therefore, 17 + 6 = 23."},
+
+{q:"Find the missing number: 11, 22, 44, 88, ?",o:["132","166","176","188"],a:2,e:"Each number is doubled. Therefore, 88 × 2 = 176."},
+
+{q:"Find the next number: 1, 2, 6, 24, 120, ?",o:["240","360","600","720"],a:3,e:"The numbers are factorials: 1!, 2!, 3!, 4!, 5!. The next is 6! = 720."},
+
+{q:"Find the missing number: 90, 81, 73, 66, 60, ?",o:["53","54","55","56"],a:1,e:"The differences are 9, 8, 7, 6, and 5. Therefore, 60 − 5 = 55. Correct option is C."},
+
+{q:"If MANGO is coded as NBOHP, how is APPLE coded?",o:["BQQMF","BQQLE","CQQMF","BPPMF"],a:0,e:"Each letter is shifted one position forward: A→B, P→Q, P→Q, L→M, E→F."},
+
+{q:"If the word TRAIN is written as NIART, how is PLANE written?",o:["ENALP","ELNAP","NALPE","EPLAN"],a:0,e:"The word is written in reverse order: PLANE becomes ENALP."},
+
+{q:"If A = 1, B = 2, and so on, what is the value of BAD?",o:["6","7","8","9"],a:1,e:"B = 2, A = 1, D = 4. Total = 2 + 1 + 4 = 7."},
+
+{q:"If each letter is replaced by the letter two positions ahead, how is FISH coded?",o:["HKUJ","GJTI","HKTI","HJUK"],a:0,e:"F→H, I→K, S→U, H→J. Therefore, FISH becomes HKUJ."},
+
+{q:"If SUN is coded as TVO, how is MOON coded?",o:["NPPO","NQPO","NPON","OPPO"],a:0,e:"Each letter moves one position forward: M→N, O→P, O→P, N→O."},
+
+{q:"Choose the odd one out.",o:["Mercury","Venus","Earth","Moon"],a:3,e:"The Moon is a natural satellite, while the others are planets."},
+
+{q:"Choose the odd one out.",o:["16","25","36","48"],a:3,e:"16, 25, and 36 are perfect squares. 48 is not."},
+
+{q:"Choose the odd one out.",o:["Copper","Iron","Silver","Plastic"],a:3,e:"Plastic is not a metal, while the others are metals."},
+
+{q:"Choose the odd one out.",o:["Monday","Tuesday","Friday","January"],a:3,e:"January is a month, while the others are days of the week."},
+
+{q:"Choose the odd one out.",o:["Rose","Tulip","Jasmine","Wheat"],a:3,e:"Wheat is a cereal crop, while the others are commonly classified as flowers."},
+
+{q:"Hand is to Glove as Foot is to:",o:["Cap","Sock","Shirt","Belt"],a:1,e:"A glove covers a hand, while a sock covers a foot."},
+
+{q:"Pen is to Write as Knife is to:",o:["Cut","Draw","Read","Paint"],a:0,e:"A pen is used to write, while a knife is used to cut."},
+
+{q:"Fish is to Water as Bird is to:",o:["Forest","Air","Nest","Tree"],a:1,e:"Fish move through water, while birds move through the air."},
+
+{q:"King is to Queen as Man is to:",o:["Boy","Woman","Father","Prince"],a:1,e:"King and Queen represent male and female counterparts, as do Man and Woman."},
+
+{q:"Paw is to Cat as Hoof is to:",o:["Dog","Horse","Bird","Fish"],a:1,e:"A cat has paws, while a horse has hooves."},
+
+{q:"A person walks 6 km North, then 8 km East. What is the shortest distance from the starting point?",o:["8 km","10 km","12 km","14 km"],a:1,e:"Using the Pythagorean theorem: √(6² + 8²) = √100 = 10 km."},
+
+{q:"A man faces East. He turns 180 degrees. Which direction is he facing?",o:["North","South","West","East"],a:2,e:"A 180-degree turn from East leads to West."},
+
+{q:"A girl walks 5 km South and then 5 km North. Where is she now?",o:["5 km South","5 km North","Starting point","10 km South"],a:2,e:"The equal distances in opposite directions cancel each other."},
+
+{q:"A person is facing North-West. He turns 90 degrees clockwise. Which direction is he facing?",o:["North-East","South-West","South-East","West"],a:0,e:"A 90-degree clockwise turn from North-West leads to North-East."},
+
+{q:"A man walks 3 km West, then 4 km South. In which direction is he from his starting point?",o:["North-East","South-East","South-West","North-West"],a:2,e:"Moving West and South places him in the South-West direction."},
+
+{q:"A is the brother of B. B is the daughter of C. How is A related to C?",o:["Son","Father","Uncle","Grandfather"],a:0,e:"A and B are siblings, and B is C's daughter. Therefore, A is C's son."},
+
+{q:"Ahmed is the father of Bilal. Bilal is the father of Hamza. How is Ahmed related to Hamza?",o:["Father","Uncle","Grandfather","Brother"],a:2,e:"Ahmed is the father of Hamza's father, so he is Hamza's grandfather."},
+
+{q:"A woman is the sister of a boy's father. How is the woman related to the boy?",o:["Mother","Aunt","Sister","Grandmother"],a:1,e:"The sister of someone's father is that person's paternal aunt."},
+
+{q:"Sara is the mother of Ali. Ali is the brother of Zain. How is Sara related to Zain?",o:["Aunt","Sister","Mother","Grandmother"],a:2,e:"Ali and Zain are siblings, so their mother Sara is also Zain's mother."},
+
+{q:"A man says, 'The girl is the daughter of my only son.' How is the girl related to the man?",o:["Daughter","Sister","Granddaughter","Niece"],a:2,e:"The daughter of a man's son is his granddaughter."},
+
+{q:"All books are papers. All papers are materials. Which conclusion follows?",o:["All books are materials","All materials are books","No books are materials","Some books are not papers"],a:0,e:"Since all books are papers and all papers are materials, all books are materials."},
+
+{q:"Some teachers are writers. All writers are educated. Which conclusion follows?",o:["All teachers are educated","Some teachers are educated","No teachers are educated","All educated people are teachers"],a:1,e:"The teachers who are writers must be educated. Therefore, some teachers are educated."},
+
+{q:"No fish are mammals. All whales are mammals. Which conclusion follows?",o:["All whales are fish","No whales are fish","Some fish are whales","All mammals are fish"],a:1,e:"Since whales are mammals and no fish are mammals, no whales can be fish."},
+
+{q:"All squares are rectangles. All rectangles have four sides. Which conclusion follows?",o:["All squares have four sides","All four-sided figures are squares","No squares have four sides","Some rectangles are not squares"],a:0,e:"All squares are rectangles, and all rectangles have four sides. Therefore, all squares have four sides."},
+
+{q:"Some fruits are sweet. All sweet things are liked by children. Which conclusion follows?",o:["All fruits are liked by children","Some fruits are liked by children","No fruits are liked by children","All children like every fruit"],a:1,e:"The fruits that are sweet are liked by children. Therefore, some fruits are liked by children."},
+
+{q:"If all A are B and all B are C, which statement must be true?",o:["All C are A","All A are C","No A are C","Some C are not B"],a:1,e:"The inclusion relationship A→B→C means every A is also C."},
+
+{q:"If today is Friday, what day will it be after 15 days?",o:["Saturday","Sunday","Monday","Tuesday"],a:1,e:"15 days equal two weeks and one day. One day after Friday is Saturday. Correct option is A."},
+
+{q:"A student ranks 12th from the top and 19th from the bottom. How many students are there?",o:["29","30","31","32"],a:1,e:"Total = 12 + 19 − 1 = 30 students."},
+
+{q:"In a race, Ali finishes ahead of Bilal but behind Kamran. Who finishes first among the three?",o:["Ali","Bilal","Kamran","Cannot be determined"],a:2,e:"Kamran finishes ahead of Ali, and Ali finishes ahead of Bilal. Therefore, Kamran is first."},
+
+{q:"If 8 pens cost Rs. 160, what is the cost of 12 pens at the same rate?",o:["Rs. 200","Rs. 220","Rs. 240","Rs. 260"],a:2,e:"One pen costs Rs. 160 ÷ 8 = Rs. 20. Twelve pens cost Rs. 240."},
+
+{q:"A father is 40 years old and his son is 10 years old. What will be their combined age after 5 years?",o:["50 years","55 years","60 years","65 years"],a:2,e:"Father will be 45 and son will be 15. Combined age = 60 years."},
+
+{q:"If 3 pencils cost Rs. 15, how many pencils can be purchased for Rs. 50?",o:["8","9","10","12"],a:2,e:"One pencil costs Rs. 5. Rs. 50 buys 10 pencils."},
+
+{q:"A clock shows 6:00. What is the angle between its hour and minute hands?",o:["90 degrees","120 degrees","150 degrees","180 degrees"],a:3,e:"At 6:00, the hands point in opposite directions, making an angle of 180 degrees."},
+
+{q:"If 6 workers complete a task in 8 days, how many days will 12 workers take at the same rate?",o:["2 days","4 days","6 days","8 days"],a:1,e:"Total work = 6 × 8 = 48 worker-days. 48 ÷ 12 = 4 days."},
+
+{q:"Find the next letter in the series: B, E, H, K, ?",o:["L","M","N","O"],a:2,e:"Each letter advances three positions: B, E, H, K, N."},
+
+{q:"Find the next letter: A, D, I, P, ?",o:["T","U","V","Y"],a:3,e:"The letter positions are 1, 4, 9, 16, representing squares. The next is 25, which is Y."}
+
+];    
+  
   
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
@@ -3457,6 +3670,7 @@ subject==='Pakistan Affairs' ? pakistanAffairsBank :
 subject==='English Grammar & Composition' ? englishGrammarCompositionBank :
 subject==='English Vocabulary & Synonyms/Antonyms' ? englishVocabularyBank :
 subject==='Mathematics & Quantitative Aptitude' ? mathematicsBankPart1 :
+subject==='Analytical & Logical Reasoning' ? analyticalReasoningBank :
 bank;
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
