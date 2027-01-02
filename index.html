@@ -304,6 +304,14 @@ Start Mock Test
 </button>
   </div>
   
+<div class="card">
+<h3>Environmental Science – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Environmental Science')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -511,7 +519,8 @@ const readySubjects=[
   'Chemistry',
   'Current Affairs',
 'Urdu Grammar & Literature',
-  'Election Act, 2017 (Pakistan)'
+  'Election Act, 2017 (Pakistan)',
+  'Environmental Science'
 ];
 
 subjects.forEach((s,i)=>{
@@ -4547,7 +4556,209 @@ const urduGrammarBank = [
 {q:"Which section gives the Election Commission power to make rules?",o:["Section 237","Section 238","Section 239","Section 240"],a:2,e:"Section 239 deals with the power to make rules."}
 ];
 
+const environmentalScienceBank = [
+
+{q:"What is the main objective of environmental science?",o:["Studying outer space","Understanding the environment and solving environmental problems","Studying human anatomy","Studying ancient civilizations"],a:1,e:"Environmental science studies the environment and interactions between humans and nature to solve environmental problems."},
+
+{q:"Which of the following is a biotic component of the environment?",o:["Water","Air","Plants","Soil"],a:2,e:"Plants are living organisms and therefore constitute biotic components of the environment."},
+
+{q:"Which of the following is an abiotic component?",o:["Bacteria","Animals","Fungi","Sunlight"],a:3,e:"Sunlight is a non-living physical factor and is classified as an abiotic component."},
+
+{q:"What is an ecosystem?",o:["A group of animals only","A community of organisms interacting with their physical environment","A collection of plants only","A type of climate"],a:1,e:"An ecosystem consists of living organisms interacting with one another and with non-living environmental factors."},
+
+{q:"Who coined the term 'Ecology'?",o:["Charles Darwin","Ernst Haeckel","Gregor Mendel","Louis Pasteur"],a:1,e:"German biologist Ernst Haeckel introduced the term ecology in 1866."},
+
+{q:"What is the basic functional unit of ecology?",o:["Population","Community","Ecosystem","Biosphere"],a:2,e:"An ecosystem is considered the basic functional unit of ecology because it includes interactions between organisms and their environment."},
+
+{q:"Which gas is primarily responsible for the greenhouse effect?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:2,e:"Carbon dioxide is a major greenhouse gas that absorbs and re-emits infrared radiation."},
+
+{q:"Which of the following is a renewable source of energy?",o:["Coal","Petroleum","Natural gas","Solar energy"],a:3,e:"Solar energy is renewable because sunlight is continuously supplied by the Sun."},
+
+{q:"Which layer of the atmosphere contains the ozone layer?",o:["Troposphere","Stratosphere","Mesosphere","Thermosphere"],a:1,e:"The ozone layer is mainly located in the stratosphere and absorbs harmful ultraviolet radiation."},
+
+{q:"What is the major cause of ozone layer depletion?",o:["Carbon dioxide","Chlorofluorocarbons (CFCs)","Oxygen","Water vapour"],a:1,e:"CFCs release chlorine atoms in the stratosphere, which destroy ozone molecules."},
+
+{q:"Which international agreement aims to protect the ozone layer?",o:["Kyoto Protocol","Paris Agreement","Montreal Protocol","Ramsar Convention"],a:2,e:"The Montreal Protocol, adopted in 1987, aims to phase out ozone-depleting substances."},
+
+{q:"What is biodiversity?",o:["Variety of life forms on Earth","Only the number of forests","Only the variety of animals","Study of rocks"],a:0,e:"Biodiversity refers to the variety of genes, species and ecosystems in a particular area or across the planet."},
+
+{q:"Which of the following is the largest ecosystem on Earth?",o:["Desert","Forest","Ocean","Grassland"],a:2,e:"The oceans form the largest ecosystem on Earth and cover approximately 71% of its surface."},
+
+{q:"What is deforestation?",o:["Planting new trees","Removal of forests on a large scale","Protection of wildlife","Conservation of soil"],a:1,e:"Deforestation is the large-scale clearing or removal of forests, often for agriculture and development."},
+
+{q:"Which gas is released in large quantities during the burning of fossil fuels?",o:["Carbon dioxide","Helium","Neon","Argon"],a:0,e:"Burning fossil fuels releases carbon dioxide, a major contributor to climate change."},
+
+{q:"What is the main cause of acid rain?",o:["Oxygen and hydrogen","Sulphur dioxide and nitrogen oxides","Carbon monoxide and helium","Methane and oxygen"],a:1,e:"Sulphur dioxide and nitrogen oxides react with atmospheric moisture to form acids that fall as acid rain."},
+
+{q:"Which of the following is an example of biodegradable waste?",o:["Plastic bottle","Glass","Vegetable peels","Aluminium can"],a:2,e:"Vegetable peels can be decomposed naturally by microorganisms."},
+
+{q:"What is the process of converting organic waste into nutrient-rich material called?",o:["Incineration","Composting","Distillation","Filtration"],a:1,e:"Composting is the biological decomposition of organic waste into nutrient-rich compost."},
+
+{q:"Which environmental problem is mainly associated with excessive use of fertilizers in water bodies?",o:["Desertification","Eutrophication","Ozone depletion","Acidification of soil"],a:1,e:"Excessive nutrients from fertilizers cause algal blooms and oxygen depletion in water bodies, a process known as eutrophication."},
+
+{q:"What is the ultimate source of energy for most ecosystems?",o:["Moon","Sun","Wind","Geothermal energy"],a:1,e:"The Sun provides energy for photosynthesis and supports energy flow in most ecosystems."},
+ 
+{q:"Which gas is most abundant in Earth's atmosphere?",o:["Oxygen","Carbon dioxide","Nitrogen","Argon"],a:2,e:"Nitrogen makes up approximately 78% of Earth's atmosphere."},
+
+{q:"What is the approximate percentage of oxygen in Earth's atmosphere?",o:["10%","21%","35%","78%"],a:1,e:"Oxygen constitutes approximately 21% of Earth's atmosphere."},
+
+{q:"Which of the following is the primary cause of global warming?",o:["Greenhouse gas emissions","Earthquakes","Ocean tides","Volcanic rocks"],a:0,e:"Increasing greenhouse gas emissions from human activities enhance the greenhouse effect and cause global warming."},
+
+{q:"What is the main function of the ozone layer?",o:["Producing oxygen","Absorbing harmful ultraviolet radiation","Increasing rainfall","Reducing atmospheric pressure"],a:1,e:"The ozone layer absorbs most harmful UV-B and nearly all UV-C radiation from the Sun."},
+
+{q:"Which of the following is a non-renewable energy resource?",o:["Wind","Solar","Coal","Hydropower"],a:2,e:"Coal is a fossil fuel that takes millions of years to form and cannot be replenished quickly."},
+
+{q:"What is the process by which plants prepare their food using sunlight called?",o:["Respiration","Photosynthesis","Transpiration","Fermentation"],a:1,e:"Photosynthesis uses sunlight, carbon dioxide and water to produce glucose and oxygen."},
+
+{q:"Which organisms are known as primary producers in most ecosystems?",o:["Carnivores","Herbivores","Green plants","Decomposers"],a:2,e:"Green plants produce organic food through photosynthesis and form the base of most food chains."},
+
+{q:"What is a food chain?",o:["A sequence of energy transfer through organisms","A group of unrelated animals","A chain of mountains","A method of water purification"],a:0,e:"A food chain shows how energy and nutrients pass from one organism to another through feeding."},
+
+{q:"Which organisms are primarily responsible for decomposition?",o:["Birds and reptiles","Bacteria and fungi","Fish and insects","Trees and grasses"],a:1,e:"Bacteria and fungi break down dead organic matter and recycle nutrients into the ecosystem."},
+
+{q:"What is the term for the variety of species present in an ecosystem?",o:["Population density","Species diversity","Climate change","Soil fertility"],a:1,e:"Species diversity refers to the variety and relative abundance of different species in an area."},
+
+{q:"Which of the following is an example of an endangered animal?",o:["Domestic cat","Markhor","Domestic goat","House sparrow"],a:1,e:"The markhor is a wild mountain goat native to South and Central Asia and is protected due to conservation concerns."},
+
+{q:"Which international organization publishes the Red List of Threatened Species?",o:["WHO","UNESCO","IUCN","WTO"],a:2,e:"The International Union for Conservation of Nature (IUCN) publishes the Red List of Threatened Species."},
+
+{q:"What does the term 'sustainable development' mean?",o:["Using all natural resources quickly","Development that meets present needs without compromising future generations","Stopping all industrial activities","Increasing population growth"],a:1,e:"Sustainable development balances present economic and social needs with environmental protection for future generations."},
+
+{q:"Which activity contributes most directly to soil erosion?",o:["Afforestation","Deforestation","Crop rotation","Terracing"],a:1,e:"Deforestation removes vegetation that protects soil, making it more vulnerable to erosion by wind and water."},
+
+{q:"What is desertification?",o:["Conversion of desert into forest","Land degradation in dry areas","Formation of glaciers","Increase in ocean levels"],a:1,e:"Desertification is land degradation in arid, semi-arid and dry sub-humid regions caused by climatic variations and human activities."},
+
+{q:"Which of the following is a major source of water pollution?",o:["Industrial discharge","Rainwater harvesting","Afforestation","Solar energy"],a:0,e:"Industrial wastewater may contain toxic chemicals and heavy metals that contaminate water bodies."},
+
+{q:"What is the main purpose of wastewater treatment?",o:["Increasing water pollution","Removing contaminants from wastewater","Increasing salinity","Producing fossil fuels"],a:1,e:"Wastewater treatment removes physical, chemical and biological contaminants before water is discharged or reused."},
+
+{q:"Which disease can spread through contaminated drinking water?",o:["Malaria","Cholera","Influenza","Tuberculosis"],a:1,e:"Cholera is a waterborne bacterial disease commonly transmitted through water contaminated with Vibrio cholerae."},
+
+{q:"What is the main cause of noise pollution in urban areas?",o:["Birds singing","Traffic and industrial activities","Plant growth","Rainfall"],a:1,e:"Road traffic, construction and industrial machinery are major sources of urban noise pollution."},
+
+{q:"Which of the following is the best method of managing solid waste?",o:["Open dumping","Burning all waste","Reduce, Reuse and Recycle","Disposal into rivers"],a:2,e:"The 3Rs reduce waste generation, conserve natural resources and minimize environmental pollution."},
   
+{q:"Which of the following is the largest source of freshwater on Earth?",o:["Rivers","Lakes","Glaciers and ice caps","Groundwater"],a:2,e:"Glaciers and ice caps contain the largest share of Earth's freshwater."},
+
+{q:"What is the main cause of sea-level rise?",o:["Global warming and melting ice","Decrease in rainfall","Earthquakes","Reduction in sunlight"],a:0,e:"Global warming causes seawater to expand and land-based ice to melt, increasing sea levels."},
+
+{q:"Which gas is commonly produced by anaerobic decomposition of organic waste?",o:["Oxygen","Methane","Nitrogen","Hydrogen"],a:1,e:"Methane is produced when microorganisms decompose organic matter in oxygen-free conditions."},
+
+{q:"Which environmental phenomenon is associated with the thinning of the ozone layer over Antarctica?",o:["Greenhouse effect","Ozone hole","El Niño","Acid rain"],a:1,e:"The ozone hole refers to severe seasonal depletion of stratospheric ozone, especially over Antarctica."},
+
+{q:"Which of the following is a major source of indoor air pollution?",o:["Clean drinking water","Burning biomass fuels indoors","Planting trees","Rainwater harvesting"],a:1,e:"Burning wood, dung and crop residues indoors releases harmful smoke and particulate matter."},
+
+{q:"What is the primary purpose of national parks?",o:["Industrial development","Wildlife and ecosystem conservation","Mining activities","Urban expansion"],a:1,e:"National parks protect natural habitats, wildlife and biodiversity."},
+
+{q:"Which of the following is an example of ex-situ conservation?",o:["National park","Wildlife sanctuary","Botanical garden","Biosphere reserve"],a:2,e:"Ex-situ conservation protects species outside their natural habitats, such as in botanical gardens and zoos."},
+
+{q:"Which of the following is an example of in-situ conservation?",o:["Seed bank","Zoo","National park","Laboratory"],a:2,e:"In-situ conservation protects species within their natural habitats, such as national parks."},
+
+{q:"What is the main objective of the Ramsar Convention?",o:["Protection of wetlands","Control of nuclear weapons","Protection of the ozone layer","Prevention of desertification"],a:0,e:"The Ramsar Convention, adopted in 1971, promotes the conservation and wise use of wetlands."},
+
+{q:"In which year was the Ramsar Convention adopted?",o:["1965","1971","1987","1992"],a:1,e:"The Ramsar Convention was adopted in Ramsar, Iran, in 1971."},
+
+{q:"What is the main cause of eutrophication in lakes?",o:["Excessive nutrients","Lack of sunlight","Low temperature","Wind erosion"],a:0,e:"Excess nitrogen and phosphorus from fertilizers and sewage stimulate excessive algal growth in water bodies."},
+
+{q:"Which of the following is a greenhouse gas?",o:["Oxygen","Nitrogen","Methane","Argon"],a:2,e:"Methane is a powerful greenhouse gas that contributes to global warming."},
+
+{q:"What does the term 'carbon footprint' refer to?",o:["The amount of oxygen consumed","Total greenhouse gas emissions caused by an activity or entity","The area covered by forests","The amount of rainfall received"],a:1,e:"A carbon footprint measures direct and indirect greenhouse gas emissions associated with an activity, person, product or organization."},
+
+{q:"Which process removes carbon dioxide from the atmosphere naturally?",o:["Combustion","Photosynthesis","Deforestation","Industrialization"],a:1,e:"Plants absorb atmospheric carbon dioxide during photosynthesis and use it to produce organic compounds."},
+
+{q:"Which of the following is a major consequence of deforestation?",o:["Increased biodiversity","Reduced soil erosion","Loss of wildlife habitats","Improved rainfall patterns"],a:2,e:"Deforestation destroys natural habitats and threatens the survival of many plant and animal species."},
+
+{q:"What is biomagnification?",o:["Reduction of pollutants in soil","Increase in concentration of toxic substances along a food chain","Growth of plants in water","Breakdown of organic waste"],a:1,e:"Biomagnification occurs when persistent toxic substances become increasingly concentrated at higher trophic levels."},
+
+{q:"Which chemical was historically responsible for biomagnification in aquatic food chains and birds?",o:["Glucose","DDT","Sodium chloride","Calcium carbonate"],a:1,e:"DDT is a persistent pesticide that can accumulate in organisms and become more concentrated at higher trophic levels."},
+
+{q:"Which of the following is the main cause of thermal pollution in water bodies?",o:["Discharge of heated industrial water","Planting trees","Rainwater harvesting","Soil conservation"],a:0,e:"Industries and power plants may discharge heated water, raising water temperatures and reducing dissolved oxygen."},
+
+{q:"What is the main function of wetlands in the environment?",o:["Increasing desertification","Filtering pollutants and providing wildlife habitats","Increasing air pollution","Reducing groundwater recharge"],a:1,e:"Wetlands naturally filter pollutants, store floodwater, recharge groundwater and support biodiversity."},
+
+{q:"Which of the following is considered a major environmental challenge in Pakistan?",o:["Excessive snowfall everywhere","Water scarcity","Absence of sunlight","Lack of natural resources"],a:1,e:"Water scarcity is a major environmental challenge in Pakistan due to population growth, inefficient water use and climate pressures."},
+
+{q:"Which international agreement was adopted to combat climate change in 2015?",o:["Montreal Protocol","Paris Agreement","Ramsar Convention","Basel Convention"],a:1,e:"The Paris Agreement was adopted in 2015 to strengthen global efforts to address climate change."},
+
+{q:"What is the main objective of the Kyoto Protocol?",o:["Protecting wetlands","Reducing greenhouse gas emissions","Protecting endangered species","Controlling marine pollution"],a:1,e:"The Kyoto Protocol established legally binding greenhouse gas emission reduction targets for developed countries."},
+
+{q:"In which year was the Kyoto Protocol adopted?",o:["1987","1992","1997","2015"],a:2,e:"The Kyoto Protocol was adopted in December 1997 in Kyoto, Japan."},
+
+{q:"Which United Nations organization deals primarily with environmental issues?",o:["UNEP","WHO","IMF","WTO"],a:0,e:"The United Nations Environment Programme (UNEP) coordinates environmental activities within the United Nations system."},
+
+{q:"Where is the headquarters of the United Nations Environment Programme (UNEP)?",o:["Geneva","New York","Nairobi","Paris"],a:2,e:"UNEP is headquartered in Nairobi, Kenya."},
+
+{q:"What is the main objective of the Basel Convention?",o:["Protecting the ozone layer","Controlling transboundary movements of hazardous waste","Conserving wetlands","Reducing global population"],a:1,e:"The Basel Convention regulates the movement and disposal of hazardous waste across international borders."},
+
+{q:"Which environmental concept refers to the maximum population an ecosystem can sustainably support?",o:["Ecological succession","Carrying capacity","Biological magnification","Food web"],a:1,e:"Carrying capacity is the maximum population size an environment can sustain over time with available resources."},
+
+{q:"What is ecological succession?",o:["Sudden extinction of species","Gradual change in the composition of an ecological community","Movement of animals between countries","Formation of rainfall"],a:1,e:"Ecological succession is the gradual process through which the structure and species composition of a community change over time."},
+
+{q:"Which type of succession begins on bare rock without soil?",o:["Secondary succession","Primary succession","Artificial succession","Aquatic succession"],a:1,e:"Primary succession begins in areas without developed soil, such as newly exposed rock."},
+
+{q:"Which organisms are commonly the pioneer species in primary succession on bare rock?",o:["Large trees","Lichens","Mammals","Fish"],a:1,e:"Lichens can colonize bare rock and gradually contribute to soil formation."},
+
+{q:"What is the term for the variety of ecosystems in a region?",o:["Genetic diversity","Species diversity","Ecosystem diversity","Population density"],a:2,e:"Ecosystem diversity refers to the variety of habitats, biological communities and ecological processes in a region."},
+
+{q:"Which of the following is the most effective way to conserve soil?",o:["Deforestation","Overgrazing","Afforestation","Excessive mining"],a:2,e:"Afforestation establishes vegetation cover that helps hold soil together and reduces erosion."},
+
+{q:"What is the main purpose of rainwater harvesting?",o:["Increasing air pollution","Collecting and storing rainwater for future use","Increasing soil erosion","Producing fossil fuels"],a:1,e:"Rainwater harvesting collects and stores rainfall for domestic, agricultural or groundwater recharge purposes."},
+
+{q:"Which gas is mainly responsible for photochemical smog formation?",o:["Oxygen","Nitrogen","Nitrogen oxides","Helium"],a:2,e:"Nitrogen oxides react with volatile organic compounds in sunlight to produce photochemical smog."},
+
+{q:"Which of the following is a major component of photochemical smog?",o:["Ground-level ozone","Pure oxygen","Water vapour","Nitrogen gas"],a:0,e:"Ground-level ozone is a major component of photochemical smog and is harmful to human health."},
+
+{q:"What is the main purpose of an environmental impact assessment (EIA)?",o:["Increasing industrial production","Evaluating potential environmental effects of a proposed project","Measuring population growth","Studying historical events"],a:1,e:"An EIA identifies and evaluates potential environmental impacts before a project is approved or implemented."},
+
+{q:"Which of the following is an example of a persistent organic pollutant?",o:["Oxygen","DDT","Water","Glucose"],a:1,e:"DDT is a persistent organic pollutant that can remain in the environment and accumulate in living organisms."},
+
+{q:"What is the main cause of groundwater contamination?",o:["Afforestation","Leaching of pollutants into the soil","Solar radiation","Wind movement"],a:1,e:"Pollutants from pesticides, fertilizers, industrial waste and leaking sewage can seep through soil into groundwater."},
+
+{q:"Which of the following practices helps reduce the ecological footprint?",o:["Excessive consumption","Using renewable energy","Increasing plastic waste","Deforestation"],a:1,e:"Renewable energy reduces dependence on fossil fuels and can lower the ecological footprint."},
+
+{q:"What does the term 'ecological footprint' measure?",o:["Only the number of animals","Human demand on nature in terms of biologically productive land and water","Only atmospheric temperature","The depth of oceans"],a:1,e:"An ecological footprint measures the biologically productive area needed to provide resources and absorb the waste generated by human activities."},
+
+{q:"Which of the following is the primary source of energy for the water cycle?",o:["Moon","Sun","Earth's core","Wind"],a:1,e:"Solar energy drives evaporation and provides the energy needed for the water cycle."},
+
+{q:"What is the process by which water vapour changes into liquid water called?",o:["Evaporation","Condensation","Sublimation","Transpiration"],a:1,e:"Condensation occurs when water vapour cools and changes into liquid water droplets."},
+
+{q:"Which layer of the atmosphere is closest to Earth's surface?",o:["Stratosphere","Mesosphere","Troposphere","Thermosphere"],a:2,e:"The troposphere is the lowest atmospheric layer and contains most of the atmosphere's water vapour and weather systems."},
+
+{q:"In which atmospheric layer do most weather phenomena occur?",o:["Troposphere","Stratosphere","Mesosphere","Exosphere"],a:0,e:"Cloud formation, rainfall, storms and most other weather phenomena occur in the troposphere."},
+
+{q:"What is the approximate average pH of normal rainwater?",o:["3.0","5.6","7.0","9.0"],a:1,e:"Normal rainwater has a pH of approximately 5.6 because atmospheric carbon dioxide dissolves in it to form weak carbonic acid."},
+
+{q:"Which of the following is the main cause of marine plastic pollution?",o:["Natural evaporation","Improper disposal of plastic waste","Solar radiation","Volcanic activity"],a:1,e:"Improper disposal and management of plastic waste allow large quantities of plastic to enter rivers and oceans."},
+
+{q:"What is coral bleaching?",o:["Growth of new coral reefs","Loss of symbiotic algae from coral tissues","Increase in ocean salinity","Formation of underwater volcanoes"],a:1,e:"Coral bleaching occurs when corals expel their symbiotic algae, often due to elevated water temperatures."},
+
+{q:"Which phenomenon involves periodic warming of surface waters in the central and eastern tropical Pacific Ocean?",o:["La Niña","El Niño","Monsoon","Cyclone"],a:1,e:"El Niño is a climate phenomenon characterized by unusual warming of sea-surface temperatures in the central and eastern equatorial Pacific."},
+
+{q:"What is the opposite phase of El Niño?",o:["La Niña","Monsoon","Greenhouse effect","Global warming"],a:0,e:"La Niña is characterized by unusually cool sea-surface temperatures in the central and eastern equatorial Pacific."},
+
+{q:"Which of the following is a major consequence of ocean acidification?",o:["Improved coral growth","Difficulty in shell formation for marine organisms","Increased oxygen production","Reduced sea temperature"],a:1,e:"Ocean acidification reduces the availability of carbonate ions, making shell and skeleton formation difficult for many marine organisms."},
+
+{q:"Which international convention focuses on the conservation of biological diversity?",o:["Convention on Biological Diversity","Montreal Protocol","Basel Convention","Kyoto Protocol"],a:0,e:"The Convention on Biological Diversity (CBD) aims to conserve biodiversity, promote sustainable use and ensure fair sharing of genetic-resource benefits."},
+
+{q:"In which year was the Convention on Biological Diversity opened for signature?",o:["1972","1987","1992","2005"],a:2,e:"The Convention on Biological Diversity was opened for signature at the 1992 Earth Summit in Rio de Janeiro."},
+
+{q:"What is the main purpose of the CITES agreement?",o:["Controlling climate change","Regulating international trade in endangered wild animals and plants","Protecting the ozone layer","Preventing water pollution"],a:1,e:"CITES regulates international trade in specimens of wild animals and plants to ensure that trade does not threaten their survival."},
+
+{q:"Which Pakistani province contains the largest mangrove forest area in the country?",o:["Punjab","Khyber Pakhtunkhwa","Sindh","Balochistan"],a:2,e:"The Indus Delta in Sindh contains Pakistan's largest mangrove forest ecosystem."},
+
+{q:"Which river is the main source of water for Pakistan's Indus Basin Irrigation System?",o:["Ravi","Indus","Chenab","Sutlej"],a:1,e:"The Indus River is the principal river of Pakistan's Indus Basin irrigation system."},
+
+{q:"Which environmental problem is caused by excessive extraction of groundwater?",o:["Ozone depletion","Lowering of the water table","Increased biodiversity","Acid rain"],a:1,e:"Over-extraction of groundwater causes groundwater levels to decline and may lead to land subsidence and water shortages."},
+
+{q:"What is the primary purpose of afforestation?",o:["Removing forests","Establishing forests by planting trees","Increasing industrial pollution","Expanding deserts"],a:1,e:"Afforestation involves establishing forests in areas that were not previously forested, helping conserve biodiversity and absorb carbon dioxide."},
+
+{q:"Which of the following is a major source of renewable electricity in Pakistan?",o:["Coal-fired power plants","Hydropower","Diesel generators","Natural gas"],a:1,e:"Hydropower generates electricity from flowing water and is an important renewable energy source in Pakistan."},
+
+{q:"What is the main objective of the United Nations Sustainable Development Goals (SDGs)?",o:["Promoting only industrial growth","Achieving sustainable development through 17 global goals","Eliminating international trade","Increasing fossil fuel consumption"],a:1,e:"The 17 SDGs, adopted in 2015, address global challenges including poverty, health, education, climate change and environmental protection."},
+
+{q:"Which Sustainable Development Goal specifically focuses on climate action?",o:["SDG 6","SDG 12","SDG 13","SDG 15"],a:2,e:"SDG 13 is Climate Action and calls for urgent measures to combat climate change and its impacts."}
+
+];
 
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
@@ -4651,7 +4862,9 @@ subject==='Pedagogy & Educational Psychology' ? pedagogyBank :
 subject==='Current Affairs' ? currentAffairsBank :
 subject==='Urdu Grammar & Literature' ? urduGrammarBank :
 subject==='Election Act, 2017 (Pakistan)' ? electionActBank :
+subject==='Environmental Science' ? environmentalScienceBank :
 bank;
+
 
 
 
