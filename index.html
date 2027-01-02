@@ -343,6 +343,14 @@ Start Mock Test
 Start Mock Test
 </button>
 </div>
+
+<div class="card">
+<h3>Human Rights & International Law – Full Mock Test</h3>
+<p>100 questions | 25 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Computer Applications & IT Fundamentals')">
+Start Mock Test
+</button>
+</div>
   
 <!-- UPCOMING MOCK TESTS -->
 
@@ -451,7 +459,8 @@ const readySubjects=[
 'Everyday Science',
 "Pakistan's Economy & Banking",
  'Public Administration',
-'Computer Applications & IT Fundamentals' 
+'Computer Applications & IT Fundamentals',
+'Human Rights & International Law' 
 ];
 
 subjects.forEach((s,i)=>{
@@ -5497,6 +5506,220 @@ const publicAdministrationBank = [
 {q:"What does ICT stand for?",o:["Information and Communication Technology","Integrated Computer Training","International Computing Technique","Internet Control Technology"],a:0,e:"ICT stands for Information and Communication Technology, covering technologies used to handle and communicate information."}
 
 ];
+ const humanRightsInternationalLawBank = [
+
+{q:"In which year was the Universal Declaration of Human Rights (UDHR) adopted?",o:["1945","1946","1948","1950"],a:2,e:"The UN General Assembly adopted the UDHR on 10 December 1948."},
+
+{q:"How many articles are contained in the Universal Declaration of Human Rights?",o:["25","30","35","40"],a:1,e:"The UDHR consists of 30 articles."},
+
+{q:"Which organization adopted the Universal Declaration of Human Rights?",o:["International Court of Justice","United Nations General Assembly","Security Council","UNESCO"],a:1,e:"The UN General Assembly adopted the UDHR in 1948."},
+
+{q:"Where was the Universal Declaration of Human Rights adopted?",o:["Geneva","London","Paris","New York"],a:2,e:"The UDHR was adopted in Paris, France."},
+
+{q:"When is Human Rights Day observed internationally?",o:["1 December","10 December","24 October","5 June"],a:1,e:"Human Rights Day is observed on 10 December every year."},
+
+{q:"Who chaired the UN Commission on Human Rights during the drafting of the UDHR?",o:["Eleanor Roosevelt","Winston Churchill","Kofi Annan","Dag Hammarskjöld"],a:0,e:"Eleanor Roosevelt chaired the UN Commission on Human Rights."},
+
+{q:"What is the first article of the UDHR about?",o:["Right to education","Freedom of speech","Equality and dignity of all human beings","Right to nationality"],a:2,e:"Article 1 declares that all human beings are born free and equal in dignity and rights."},
+
+{q:"Which UDHR article prohibits slavery?",o:["Article 2","Article 4","Article 7","Article 10"],a:1,e:"Article 4 prohibits slavery and the slave trade in all forms."},
+
+{q:"Which article of the UDHR prohibits torture?",o:["Article 3","Article 5","Article 8","Article 12"],a:1,e:"Article 5 prohibits torture and cruel, inhuman or degrading treatment."},
+
+{q:"Which article of the UDHR recognizes the right to life, liberty and security of person?",o:["Article 1","Article 3","Article 6","Article 9"],a:1,e:"Article 3 protects the rights to life, liberty and security of person."},
+
+{q:"Which UDHR article guarantees freedom of thought, conscience and religion?",o:["Article 12","Article 16","Article 18","Article 21"],a:2,e:"Article 18 protects freedom of thought, conscience and religion."},
+
+{q:"Which article of the UDHR guarantees freedom of opinion and expression?",o:["Article 17","Article 19","Article 20","Article 25"],a:1,e:"Article 19 protects freedom of opinion and expression."},
+
+{q:"Which UDHR article recognizes the right to education?",o:["Article 21","Article 23","Article 26","Article 29"],a:2,e:"Article 26 recognizes the right to education."},
+
+{q:"Which article of the UDHR recognizes the right to work?",o:["Article 18","Article 20","Article 23","Article 27"],a:2,e:"Article 23 recognizes the right to work and just conditions of employment."},
+
+{q:"Which article of the UDHR recognizes the right to nationality?",o:["Article 13","Article 15","Article 17","Article 19"],a:1,e:"Article 15 establishes the right to a nationality."},
+
+{q:"Which article of the UDHR guarantees the right to seek asylum?",o:["Article 12","Article 14","Article 16","Article 22"],a:1,e:"Article 14 recognizes the right to seek and enjoy asylum from persecution."},
+
+{q:"Which article of the UDHR recognizes the right to participate in government?",o:["Article 18","Article 20","Article 21","Article 24"],a:2,e:"Article 21 recognizes the right to participate in government and free elections."},
+
+{q:"What is the nature of the Universal Declaration of Human Rights?",o:["A binding international treaty","A declaration, not itself a treaty","A national constitution","A military agreement"],a:1,e:"The UDHR is a declaration rather than a legally binding treaty, although it has strongly influenced international law."},
+
+{q:"How many fundamental international human rights instruments are commonly known as the International Bill of Human Rights?",o:["Two","Three","Four","Five"],a:1,e:"The International Bill of Human Rights comprises the UDHR, ICCPR and ICESCR."},
+
+{q:"In which year was the International Covenant on Civil and Political Rights (ICCPR) adopted?",o:["1948","1955","1966","1976"],a:2,e:"The UN General Assembly adopted the ICCPR in 1966."},
+
+{q:"When did the ICCPR enter into force?",o:["1966","1968","1976","1980"],a:2,e:"The ICCPR entered into force on 23 March 1976."},
+
+{q:"What does ICCPR stand for?",o:["International Covenant on Civil and Political Rights","International Council for Public and Political Rights","International Convention on Civil Protection and Rights","International Charter of Political Rights"],a:0,e:"ICCPR stands for International Covenant on Civil and Political Rights."},
+
+{q:"Which covenant primarily protects economic, social and cultural rights?",o:["ICCPR","ICESCR","CAT","CEDAW"],a:1,e:"The International Covenant on Economic, Social and Cultural Rights protects economic, social and cultural rights."},
+
+{q:"In which year was the ICESCR adopted?",o:["1948","1955","1966","1984"],a:2,e:"The ICESCR was adopted by the UN General Assembly in 1966."},
+
+{q:"When did the ICESCR enter into force?",o:["1966","1970","1976","1985"],a:2,e:"The ICESCR entered into force on 3 January 1976."},
+
+{q:"Which international treaty specifically addresses the elimination of racial discrimination?",o:["CEDAW","CERD","CAT","CRC"],a:1,e:"The International Convention on the Elimination of All Forms of Racial Discrimination is known as CERD."},
+
+{q:"In which year was the Convention on the Elimination of All Forms of Racial Discrimination adopted?",o:["1948","1965","1979","1989"],a:1,e:"CERD was adopted by the UN General Assembly in 1965."},
+
+{q:"What does CEDAW stand for?",o:["Convention on Economic Development and Women's Affairs","Convention on the Elimination of All Forms of Discrimination against Women","Council for Equal Development and Women's Rights","Convention on Education and Women's Welfare"],a:1,e:"CEDAW is the Convention on the Elimination of All Forms of Discrimination against Women."},
+
+{q:"In which year was CEDAW adopted?",o:["1965","1972","1979","1989"],a:2,e:"CEDAW was adopted by the UN General Assembly in 1979."},
+
+{q:"When did CEDAW enter into force?",o:["1979","1981","1985","1990"],a:1,e:"CEDAW entered into force on 3 September 1981."},
+
+{q:"Which international convention specifically protects the rights of children?",o:["CAT","CRC","CERD","ICCPR"],a:1,e:"The Convention on the Rights of the Child (CRC) protects children's rights."},
+
+{q:"In which year was the Convention on the Rights of the Child adopted?",o:["1979","1985","1989","1995"],a:2,e:"The UN General Assembly adopted the CRC in 1989."},
+
+{q:"When did the Convention on the Rights of the Child enter into force?",o:["1989","1990","1992","1995"],a:1,e:"The CRC entered into force on 2 September 1990."},
+
+{q:"Which international convention prohibits torture?",o:["CAT","CEDAW","CRC","CERD"],a:0,e:"CAT is the Convention against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment."},
+
+{q:"In which year was the Convention against Torture adopted?",o:["1966","1979","1984","1992"],a:2,e:"The UN General Assembly adopted the Convention against Torture in 1984."},
+
+{q:"When did the Convention against Torture enter into force?",o:["1984","1987","1990","1995"],a:1,e:"The Convention against Torture entered into force on 26 June 1987."},
+
+{q:"Which UN body is primarily responsible for promoting and protecting human rights globally?",o:["UN Human Rights Council","World Bank","International Monetary Fund","World Trade Organization"],a:0,e:"The UN Human Rights Council is the principal intergovernmental body responsible for promoting and protecting human rights."},
+
+{q:"Where is the United Nations Human Rights Council headquartered?",o:["New York","Paris","Geneva","Vienna"],a:2,e:"The Human Rights Council is based in Geneva, Switzerland."},
+
+{q:"In which year was the UN Human Rights Council established?",o:["1945","1966","2006","2010"],a:2,e:"The UN General Assembly established the Human Rights Council in 2006."},
+
+{q:"How many member states are there in the UN Human Rights Council?",o:["15","27","47","54"],a:2,e:"The Human Rights Council consists of 47 member states."},
+
+{q:"For how long is a state elected as a member of the UN Human Rights Council?",o:["One year","Two years","Three years","Five years"],a:2,e:"Members of the Human Rights Council serve three-year terms."},
+
+{q:"Which UN office leads international efforts to promote and protect human rights?",o:["OHCHR","UNICEF","UNESCO","UNDP"],a:0,e:"The Office of the United Nations High Commissioner for Human Rights (OHCHR) leads UN human rights efforts."},
+
+{q:"Where is the headquarters of the Office of the UN High Commissioner for Human Rights?",o:["London","Geneva","Rome","Washington, D.C."],a:1,e:"OHCHR is headquartered in Geneva, Switzerland."},
+
+{q:"Who appoints the United Nations High Commissioner for Human Rights?",o:["International Court of Justice","UN General Assembly","UN Secretary-General","Security Council alone"],a:2,e:"The UN Secretary-General appoints the High Commissioner with approval from the General Assembly."},
+
+{q:"Which international court is the principal judicial organ of the United Nations?",o:["International Criminal Court","International Court of Justice","European Court of Human Rights","Permanent Court of Arbitration"],a:1,e:"The International Court of Justice (ICJ) is the principal judicial organ of the United Nations."},
+
+{q:"Where is the International Court of Justice located?",o:["Geneva","New York","The Hague","Vienna"],a:2,e:"The ICJ is located at the Peace Palace in The Hague, Netherlands."},
+
+{q:"How many judges serve on the International Court of Justice?",o:["9","12","15","18"],a:2,e:"The ICJ consists of 15 judges."},
+
+{q:"What is the term of office of an ICJ judge?",o:["Three years","Five years","Nine years","Twelve years"],a:2,e:"ICJ judges are elected for nine-year terms."},
+
+{q:"Which court prosecutes individuals for genocide, crimes against humanity, war crimes and the crime of aggression?",o:["International Court of Justice","International Criminal Court","European Court of Justice","Permanent Court of Arbitration"],a:1,e:"The International Criminal Court prosecutes individuals for the crimes within its jurisdiction."},
+
+{q:"Where is the International Criminal Court headquartered?",o:["Geneva","The Hague","Paris","Brussels"],a:1,e:"The ICC is headquartered in The Hague, Netherlands."},
+
+{q:"In which year did the Rome Statute of the International Criminal Court enter into force?",o:["1998","2000","2002","2005"],a:2,e:"The Rome Statute entered into force on 1 July 2002."},
+
+{q:"Which principle means that human rights belong to all people without discrimination?",o:["Universality","Sovereignty","Immunity","Nationality"],a:0,e:"Universality means human rights belong to every person regardless of status or background."},
+   
+{q:"Which international legal principle prohibits returning a refugee to a country where they face persecution?",o:["Extradition","Non-refoulement","Universal jurisdiction","State immunity"],a:1,e:"Non-refoulement prohibits returning individuals to places where they face serious threats or persecution."},
+
+{q:"Which convention is the principal international treaty relating to refugee protection?",o:["Geneva Convention of 1949","Refugee Convention of 1951","Vienna Convention of 1969","Rome Statute of 1998"],a:1,e:"The 1951 Refugee Convention establishes the international framework for refugee protection."},
+
+{q:"Which protocol removed the geographical and time limitations of the 1951 Refugee Convention?",o:["1967 Protocol","1977 Protocol","1984 Protocol","1990 Protocol"],a:0,e:"The 1967 Protocol expanded the scope of the 1951 Refugee Convention."},
+
+{q:"What does the term refugee generally refer to under the 1951 Convention?",o:["Any person travelling abroad","A person outside their country with a well-founded fear of persecution","Any economic migrant","Any foreign student"],a:1,e:"The Convention defines a refugee by reference to persecution and inability or unwillingness to seek national protection."},
+
+{q:"Which international body is responsible for protecting refugees worldwide?",o:["UNHCR","UNESCO","WHO","ILO"],a:0,e:"The United Nations High Commissioner for Refugees (UNHCR) protects refugees and supports displaced populations."},
+
+{q:"What does UNHCR stand for?",o:["United Nations Humanitarian Council for Refugees","United Nations High Commissioner for Refugees","United Nations Human Rights Commission","United Nations Housing Council"],a:1,e:"UNHCR is the United Nations High Commissioner for Refugees."},
+
+{q:"Which international law governs the conduct of armed conflict?",o:["International environmental law","International humanitarian law","International trade law","International tax law"],a:1,e:"International humanitarian law regulates the conduct of armed conflict and protects persons affected by war."},
+
+{q:"Which conventions form the foundation of modern international humanitarian law?",o:["Vienna Conventions","Geneva Conventions","Hague Tax Conventions","Paris Climate Agreements"],a:1,e:"The four Geneva Conventions of 1949 are central to modern international humanitarian law."},
+
+{q:"In which year were the four Geneva Conventions adopted?",o:["1919","1929","1949","1955"],a:2,e:"The four Geneva Conventions were adopted on 12 August 1949."},
+
+{q:"How many Geneva Conventions were adopted in 1949?",o:["Two","Three","Four","Five"],a:2,e:"There are four Geneva Conventions of 1949."},
+
+{q:"Which Geneva Convention protects wounded and sick members of armed forces in the field?",o:["First Geneva Convention","Second Geneva Convention","Third Geneva Convention","Fourth Geneva Convention"],a:0,e:"The First Geneva Convention protects wounded and sick armed forces on land."},
+
+{q:"Which Geneva Convention protects wounded, sick and shipwrecked members of armed forces at sea?",o:["First","Second","Third","Fourth"],a:1,e:"The Second Geneva Convention protects wounded, sick and shipwrecked armed forces at sea."},
+
+{q:"Which Geneva Convention deals with the treatment of prisoners of war?",o:["First","Second","Third","Fourth"],a:2,e:"The Third Geneva Convention establishes protections for prisoners of war."},
+
+{q:"Which Geneva Convention protects civilians during wartime?",o:["First","Second","Third","Fourth"],a:3,e:"The Fourth Geneva Convention protects civilians in times of war."},
+
+{q:"What is the main purpose of the International Committee of the Red Cross (ICRC)?",o:["Promoting international trade","Protecting victims of armed conflict","Conducting national elections","Regulating international banking"],a:1,e:"The ICRC works to protect and assist victims of armed conflict and other situations of violence."},
+
+{q:"Where is the headquarters of the International Committee of the Red Cross?",o:["Paris","Geneva","New York","The Hague"],a:1,e:"The ICRC is headquartered in Geneva, Switzerland."},
+
+{q:"What does the principle of distinction mean in international humanitarian law?",o:["Distinguishing citizens from foreigners","Distinguishing combatants from civilians","Distinguishing rich from poor","Distinguishing states from organizations"],a:1,e:"The principle requires parties to distinguish between combatants and civilians."},
+
+{q:"What does the principle of proportionality prohibit in armed conflict?",o:["All military operations","Attacks expected to cause excessive civilian harm relative to anticipated military advantage","All defensive operations","The protection of civilians"],a:1,e:"Proportionality prohibits attacks where expected incidental civilian harm would be excessive compared with the anticipated concrete and direct military advantage."},
+
+{q:"What is genocide?",o:["Any international dispute","Acts committed with intent to destroy, in whole or in part, a protected group","Any civil disturbance","A violation of trade agreements"],a:1,e:"The Genocide Convention defines genocide through specified acts committed with intent to destroy a national, ethnic, racial or religious group."},
+
+{q:"In which year was the Genocide Convention adopted?",o:["1945","1948","1951","1966"],a:1,e:"The Convention on the Prevention and Punishment of the Crime of Genocide was adopted in 1948."},
+
+{q:"When did the Genocide Convention enter into force?",o:["1948","1951","1955","1966"],a:1,e:"The Genocide Convention entered into force on 12 January 1951."},
+
+{q:"Which international crime involves widespread or systematic attacks against civilians?",o:["Piracy","Crimes against humanity","Tax evasion","Espionage"],a:1,e:"Crimes against humanity involve specified acts committed as part of a widespread or systematic attack directed against a civilian population."},
+
+{q:"Which international crime involves serious violations of the laws and customs of armed conflict?",o:["War crimes","Civil negligence","Economic crimes","Electoral offences"],a:0,e:"War crimes are serious violations of international humanitarian law that incur individual criminal responsibility."},
+
+{q:"What is the principle of universal jurisdiction?",o:["Only local courts can prosecute crimes","Certain serious crimes may be prosecuted by a state regardless of where they occurred or the nationality of the accused","Only the UN can prosecute crimes","Every country has identical laws"],a:1,e:"Universal jurisdiction allows states to prosecute certain serious international crimes without the usual territorial or nationality connection, subject to applicable law."},
+
+{q:"Which principle states that individuals can be held criminally responsible under international law?",o:["Individual criminal responsibility","State immunity","Diplomatic privilege","Territorial sovereignty"],a:0,e:"International criminal law recognizes individual responsibility for international crimes."},
+
+{q:"Which international treaty regulates diplomatic relations between states?",o:["Vienna Convention on Diplomatic Relations","Geneva Convention","Rome Statute","Refugee Convention"],a:0,e:"The Vienna Convention on Diplomatic Relations was adopted in 1961."},
+
+{q:"In which year was the Vienna Convention on Diplomatic Relations adopted?",o:["1945","1949","1961","1982"],a:2,e:"The Vienna Convention on Diplomatic Relations was adopted in 1961."},
+
+{q:"Which convention regulates consular relations between states?",o:["Vienna Convention on Consular Relations","Convention on Genocide","Convention against Torture","Rome Statute"],a:0,e:"The Vienna Convention on Consular Relations was adopted in 1963."},
+
+{q:"Which international treaty governs the law of treaties?",o:["Vienna Convention on the Law of Treaties","Geneva Convention","Rome Statute","Paris Agreement"],a:0,e:"The Vienna Convention on the Law of Treaties was adopted in 1969."},
+
+{q:"What is a treaty under international law?",o:["An informal political speech","A written international agreement governed by international law","A domestic court judgment","A private business advertisement"],a:1,e:"A treaty is an international agreement between states in written form and governed by international law."},
+
+{q:"What does ratification of an international treaty mean?",o:["Rejecting an agreement","Formally confirming consent to be bound by a treaty","Suspending a constitution","Ending diplomatic relations"],a:1,e:"Ratification is an international act by which a state establishes its consent to be bound by a treaty."},
+
+{q:"Which UN organ has primary responsibility for maintaining international peace and security?",o:["General Assembly","Security Council","Economic and Social Council","International Court of Justice"],a:1,e:"The UN Security Council has primary responsibility for maintaining international peace and security."},
+
+{q:"How many permanent members are there in the UN Security Council?",o:["Three","Five","Seven","Ten"],a:1,e:"The five permanent members are China, France, Russia, the United Kingdom and the United States."},
+
+{q:"Which UN organ consists of all UN member states?",o:["Security Council","General Assembly","International Court of Justice","Secretariat"],a:1,e:"All 193 UN member states are represented in the General Assembly."},
+
+{q:"How many member states are currently part of the United Nations?",o:["190","191","193","195"],a:2,e:"The United Nations has 193 member states."},
+
+{q:"In which year was the United Nations established?",o:["1919","1945","1948","1950"],a:1,e:"The UN officially came into existence on 24 October 1945."},
+
+{q:"Where is the headquarters of the United Nations located?",o:["Geneva","Paris","New York","London"],a:2,e:"The UN headquarters is located in New York City, USA."},
+
+{q:"Which article of the UN Charter establishes the purposes of the United Nations?",o:["Article 1","Article 2","Article 10","Article 51"],a:0,e:"Article 1 of the UN Charter outlines the purposes of the United Nations."},
+
+{q:"Which article of the UN Charter recognizes the inherent right of individual or collective self-defence?",o:["Article 1","Article 24","Article 33","Article 51"],a:3,e:"Article 51 recognizes the inherent right of individual or collective self-defence if an armed attack occurs."},
+
+{q:"Which UN body is responsible for promoting international economic and social cooperation?",o:["Economic and Social Council","Security Council","International Court of Justice","Trusteeship Council"],a:0,e:"The Economic and Social Council (ECOSOC) coordinates economic and social work within the UN system."},
+
+{q:"How many members does the UN Economic and Social Council have?",o:["15","27","47","54"],a:3,e:"ECOSOC consists of 54 member states."},
+
+{q:"Which organization is responsible for international public health?",o:["ILO","WHO","WTO","UNESCO"],a:1,e:"The World Health Organization is the UN specialized agency responsible for international public health."},
+
+{q:"Where is the headquarters of the World Health Organization?",o:["Geneva","New York","Rome","Vienna"],a:0,e:"WHO is headquartered in Geneva, Switzerland."},
+
+{q:"Which organization promotes international labour standards and workers' rights?",o:["ILO","IMF","WTO","UNICEF"],a:0,e:"The International Labour Organization promotes decent work and international labour standards."},
+
+{q:"In which year was the International Labour Organization established?",o:["1919","1945","1948","1955"],a:0,e:"The ILO was established in 1919 following the First World War."},
+
+{q:"Which organization works primarily for children's welfare and rights worldwide?",o:["UNICEF","UNESCO","WTO","IMF"],a:0,e:"UNICEF works to protect children's rights and improve their health, education and welfare."},
+
+{q:"What does UNESCO primarily promote?",o:["Military cooperation","Education, science and culture","International banking","Global policing"],a:1,e:"UNESCO promotes international cooperation in education, science, culture and communication."},
+
+{q:"Which international organization was established to promote global peace through education, science and culture?",o:["UNESCO","NATO","IMF","WTO"],a:0,e:"UNESCO was established in 1945 to promote peace through international cooperation."},
+
+{q:"Which international principle states that all people should receive equal treatment before the law?",o:["Equality before the law","Diplomatic immunity","State sovereignty","Collective security"],a:0,e:"Equality before the law means everyone is entitled to equal legal protection without discrimination."},
+
+{q:"Which term refers to the right of individuals to participate in public affairs and elections?",o:["Civil rights","Political rights","Economic rights","Cultural rights"],a:1,e:"Political rights include participation in public affairs, voting and access to public service."},
+
+{q:"Which term refers to rights relating to work, health, education and an adequate standard of living?",o:["Civil rights","Economic, social and cultural rights","Diplomatic rights","Military rights"],a:1,e:"Economic, social and cultural rights include rights to work, education, health and social security."},
+
+{q:"Which Pakistani constitutional article guarantees the right to life and liberty?",o:["Article 8","Article 9","Article 19","Article 25"],a:1,e:"Article 9 of Pakistan's Constitution protects security of person."},
+
+{q:"Which article of Pakistan's Constitution guarantees equality of citizens?",o:["Article 9","Article 14","Article 19","Article 25"],a:3,e:"Article 25 provides equality of citizens and equal protection of law."}
+
+];
+  
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
 ...englishVocabularyBankPart2
@@ -5604,6 +5827,7 @@ subject==='Everyday Science' ? everydayScienceBank :
 subject==="Pakistan's Economy & Banking" ? pakEconomyBank :
 subject==='Public Administration' ? publicAdministrationBank :
 subject==='Computer Applications & IT Fundamentals' ? computerApplicationsITBank :
+subject==='Human Rights & International Law' ? humanRightsInternationalLawBank :
 bank;
 
 
