@@ -328,13 +328,14 @@ Start Mock Test
 </button>
 </div>
 
-
-<!-- UPCOMING MOCK TESTS -->
-
 <div class="card">
 <h3>Public Administration – Full Mock Test</h3>
-<p>Coming Soon</p>
+<p>100 questions | 25 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Public Administration')">
+Start Mock Test
+</button>
 </div>
+<!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
 <h3>Computer Applications & IT Fundamentals – Full Mock Test</h3>
@@ -444,7 +445,8 @@ const readySubjects=[
 'Election Act, 2017 (Pakistan)',
 'Environmental Science',
 'Everyday Science',
-"Pakistan's Economy & Banking"
+"Pakistan's Economy & Banking",
+ 'Public Administration'
 ];
 
 subjects.forEach((s,i)=>{
@@ -5067,6 +5069,217 @@ const pakEconomyBank = [
 {q:"What is the main purpose of OPEC?",o:["Regulating international banking","Coordinating petroleum policies among member countries","Promoting global education","Managing international taxation"],a:1,e:"OPEC coordinates petroleum policies among its member countries."}
 
 ];
+const publicAdministrationBank = [
+
+{q:"What is Public Administration?",o:["Management of private businesses","Implementation of public policies","Political campaigning","Personal financial management"],a:1,e:"Public Administration deals with implementing government policies and managing public affairs."},
+
+{q:"Who is considered the father of Public Administration?",o:["Max Weber","Woodrow Wilson","Henri Fayol","Frederick Taylor"],a:1,e:"Woodrow Wilson is regarded as the father of Public Administration."},
+
+{q:"In which year was Woodrow Wilson's essay 'The Study of Administration' published?",o:["1887","1901","1912","1920"],a:0,e:"Woodrow Wilson published his famous essay in 1887."},
+
+{q:"Public Administration is primarily concerned with:",o:["Private profit","Public welfare","Personal interests","Commercial competition"],a:1,e:"Its primary objective is to serve the public interest and promote public welfare."},
+
+{q:"Who introduced the concept of Scientific Management?",o:["Max Weber","Frederick Winslow Taylor","Woodrow Wilson","Herbert Simon"],a:1,e:"Frederick Winslow Taylor developed the principles of Scientific Management."},
+
+{q:"Who is known as the father of Scientific Management?",o:["Henri Fayol","Frederick W. Taylor","Luther Gulick","Chester Barnard"],a:1,e:"Frederick Winslow Taylor is widely known as the father of Scientific Management."},
+
+{q:"Who developed the 14 principles of management?",o:["Max Weber","Henri Fayol","Woodrow Wilson","Herbert Simon"],a:1,e:"Henri Fayol presented 14 general principles of management."},
+
+{q:"How many principles of management were introduced by Henri Fayol?",o:["10","12","14","16"],a:2,e:"Henri Fayol introduced 14 principles of management."},
+
+{q:"Who developed the theory of Bureaucracy?",o:["Max Weber","Frederick Taylor","Elton Mayo","Abraham Maslow"],a:0,e:"Max Weber developed the classical theory of bureaucracy."},
+
+{q:"Bureaucracy is primarily based on:",o:["Personal relationships","Rules and regulations","Political favoritism","Family connections"],a:1,e:"Weberian bureaucracy emphasizes formal rules, hierarchy and impersonal relationships."},
+
+{q:"Which principle emphasizes one employee receiving orders from only one superior?",o:["Unity of Direction","Unity of Command","Division of Work","Centralization"],a:1,e:"Unity of Command means each employee should receive orders from one superior."},
+
+{q:"What does the principle of Unity of Direction mean?",o:["One employee, one boss","One plan for activities with the same objective","Complete decentralization","Equal salaries for everyone"],a:1,e:"Unity of Direction requires activities with the same objective to follow one plan under one head."},
+
+{q:"Who introduced the POSDCORB concept?",o:["Max Weber","Luther Gulick","Henri Fayol","Herbert Simon"],a:1,e:"Luther Gulick introduced POSDCORB as a framework describing executive administrative functions."},
+
+{q:"What does the letter P in POSDCORB stand for?",o:["Planning","Policy","Performance","Personnel"],a:0,e:"P stands for Planning, which involves setting objectives and deciding actions."},
+
+{q:"What does the letter O in POSDCORB represent?",o:["Organization","Operation","Observation","Order"],a:0,e:"O stands for Organization, involving the establishment of formal structures and responsibilities."},
+
+{q:"What does the letter S in POSDCORB stand for?",o:["Supervision","Staffing","Strategy","Security"],a:1,e:"S stands for Staffing, which involves recruitment, selection and development of personnel."},
+
+{q:"What does the letter D in POSDCORB represent?",o:["Direction","Delegation","Development","Discipline"],a:0,e:"D stands for Directing, which involves guiding and supervising employees."},
+
+{q:"What does the letter CO in POSDCORB stand for?",o:["Control","Coordination","Communication","Cooperation"],a:1,e:"CO stands for Coordination, ensuring that different activities work together effectively."},
+
+{q:"What does the letter R in POSDCORB represent?",o:["Recruitment","Reporting","Regulation","Research"],a:1,e:"R stands for Reporting, which involves keeping superiors informed about organizational activities."},
+
+{q:"What does the letter B in POSDCORB stand for?",o:["Budgeting","Bureaucracy","Behavior","Benchmarking"],a:0,e:"B stands for Budgeting, involving financial planning and control."},
+
+{q:"Who is associated with the Human Relations Movement?",o:["Elton Mayo","Max Weber","Frederick Taylor","Woodrow Wilson"],a:0,e:"Elton Mayo is closely associated with the Human Relations Movement."},
+
+{q:"The Hawthorne Experiments were conducted at:",o:["Ford Motor Company","Western Electric Company","General Motors","IBM"],a:1,e:"The Hawthorne studies were conducted at Western Electric's Hawthorne Works in Chicago."},
+
+{q:"The Hawthorne Experiments mainly highlighted the importance of:",o:["Machines","Human and social factors","Financial resources only","Strict punishment"],a:1,e:"The studies highlighted how social relationships and employee attention influence workplace behavior."},
+
+{q:"Who introduced the concept of bounded rationality?",o:["Herbert Simon","Max Weber","Henri Fayol","Luther Gulick"],a:0,e:"Herbert Simon developed the concept of bounded rationality."},
+
+{q:"What does bounded rationality mean?",o:["Perfect decision-making","Decision-making under limited information and cognitive capacity","Decision-making without objectives","Decisions based only on emotions"],a:1,e:"Bounded rationality recognizes that decision-makers have limited information, time and mental capacity."},
+
+{q:"Herbert Simon described decision-making as the:",o:["Heart of administration","End of administration","Opposite of management","Only political function"],a:0,e:"Simon emphasized decision-making as a central activity of administration."},
+
+{q:"Which approach emphasizes the relationship between an organization and its external environment?",o:["Classical approach","Systems approach","Scientific approach","Traditional approach"],a:1,e:"The Systems Approach views organizations as interconnected systems interacting with their environment."},
+
+{q:"Who developed the hierarchy of needs theory?",o:["Douglas McGregor","Abraham Maslow","Frederick Herzberg","Elton Mayo"],a:1,e:"Abraham Maslow developed the Hierarchy of Needs Theory."},
+
+{q:"According to Maslow, which is the highest level of human needs?",o:["Safety needs","Social needs","Esteem needs","Self-actualization"],a:3,e:"Self-actualization represents the highest level in Maslow's original five-level hierarchy."},
+
+{q:"Which theory is associated with Douglas McGregor?",o:["Theory X and Theory Y","Two-Factor Theory","Bureaucratic Theory","Scientific Management"],a:0,e:"Douglas McGregor introduced Theory X and Theory Y concerning managerial assumptions about employees."},
+
+{q:"Theory X assumes that employees generally:",o:["Enjoy responsibility","Dislike work and require control","Always seek innovation","Prefer complete independence"],a:1,e:"Theory X assumes employees tend to avoid work and need direction and control."},
+
+{q:"Theory Y assumes that employees:",o:["Naturally avoid responsibility","Can exercise self-direction and accept responsibility","Must always be punished","Cannot make decisions"],a:1,e:"Theory Y views employees as capable of self-motivation and accepting responsibility."},
+
+{q:"Who introduced the Two-Factor Theory of motivation?",o:["Abraham Maslow","Frederick Herzberg","Elton Mayo","Douglas McGregor"],a:1,e:"Frederick Herzberg developed the Two-Factor or Motivation-Hygiene Theory."},
+
+{q:"According to Herzberg, which of the following is a hygiene factor?",o:["Achievement","Recognition","Salary","Personal growth"],a:2,e:"Salary is a hygiene factor that can prevent dissatisfaction but does not necessarily create lasting motivation."},
+
+{q:"Which of the following is a motivator according to Herzberg?",o:["Job security","Working conditions","Achievement","Company policy"],a:2,e:"Achievement is a motivator that can increase job satisfaction."},
+
+{q:"What is decentralization?",o:["Concentration of authority at the top","Distribution of authority to lower levels","Elimination of management","Complete absence of rules"],a:1,e:"Decentralization distributes decision-making authority across different organizational levels."},
+
+{q:"What is centralization?",o:["Distribution of authority","Concentration of decision-making authority at higher levels","Employee independence","Transfer of all powers to citizens"],a:1,e:"Centralization concentrates important decision-making powers at higher organizational levels."},
+
+{q:"Delegation of authority means:",o:["Transfer of responsibility without authority","Assignment of authority and responsibility to subordinates","Elimination of supervision","Removal of all organizational rules"],a:1,e:"Delegation involves assigning tasks and granting necessary authority to subordinates while the superior retains ultimate accountability."},
+
+{q:"Which term refers to the number of subordinates directly supervised by a manager?",o:["Unity of Command","Span of Control","Division of Work","Chain of Command"],a:1,e:"Span of Control refers to the number of employees directly supervised by one manager."},
+
+{q:"What is the chain of command?",o:["Informal communication","Formal line of authority from top to bottom","Employee reward system","Financial planning method"],a:1,e:"The chain of command establishes the formal hierarchy of authority in an organization."},
+
+{q:"Which administrative function involves setting organizational objectives?",o:["Planning","Reporting","Controlling","Staffing"],a:0,e:"Planning involves determining objectives and selecting appropriate actions to achieve them."},
+
+{q:"Which function ensures that actual performance matches planned performance?",o:["Organizing","Controlling","Staffing","Directing"],a:1,e:"Controlling involves measuring performance, comparing it with standards and taking corrective action."},
+
+{q:"What is public policy?",o:["A private business strategy","A course of government action to address public issues","A personal opinion","A political slogan"],a:1,e:"Public policy refers to government decisions and actions designed to address public problems."},
+
+{q:"Which stage generally comes first in the public policy process?",o:["Policy evaluation","Problem identification","Policy implementation","Policy termination"],a:1,e:"Problem identification or agenda setting helps recognize issues requiring government attention."},
+
+{q:"What is policy implementation?",o:["Identifying public problems","Putting approved policies into action","Conducting elections","Preparing political speeches"],a:1,e:"Policy implementation translates government decisions into practical programs and activities."},
+
+{q:"What is policy evaluation?",o:["Measuring policy outcomes and effectiveness","Appointing ministers","Conducting political campaigns","Preparing election results"],a:0,e:"Policy evaluation assesses whether a policy achieves its intended objectives."},
+
+{q:"What is accountability in Public Administration?",o:["Freedom from responsibility","Obligation to explain and justify actions","Avoiding public scrutiny","Exercising unlimited authority"],a:1,e:"Accountability requires public officials to explain their decisions and accept responsibility for their actions."},
+
+{q:"Transparency in administration means:",o:["Keeping all decisions secret","Openness and accessibility of government information","Avoiding public participation","Eliminating documentation"],a:1,e:"Transparency promotes openness in government decisions, processes and information."},
+
+{q:"Good governance emphasizes:",o:["Corruption and favoritism","Accountability, transparency and participation","Absolute secrecy","Unrestricted authority"],a:1,e:"Good governance emphasizes accountability, transparency, participation, rule of law and effectiveness."},
+
+{q:"What is the primary purpose of an organizational chart?",o:["Showing employee salaries","Displaying organizational structure and reporting relationships","Preparing financial statements","Measuring employee motivation"],a:1,e:"An organizational chart visually represents positions, departments and reporting relationships."},
+
+{q:"Which of the following is an example of an internal control mechanism?",o:["External political campaign","Internal audit","Public demonstration","International trade agreement"],a:1,e:"Internal audits help examine organizational operations, compliance and financial controls."},
+
+{q:"What is merit-based recruitment?",o:["Selection through political connections","Selection based on qualifications and competence","Selection through family relationships","Selection based on personal friendship"],a:1,e:"Merit-based recruitment selects candidates according to qualifications, skills and performance."},
+
+{q:"What is New Public Management (NPM)?",o:["A traditional bureaucratic approach","A management approach emphasizing efficiency and performance","A system of military administration","A method of political campaigning"],a:1,e:"New Public Management emphasizes efficiency, performance measurement, competition and results-oriented public services."},
+
+{q:"New Public Management became prominent during which period?",o:["1920s","1940s","1980s","1950s"],a:2,e:"NPM gained prominence during the 1980s, particularly in the United Kingdom, United States and other countries."},
+
+{q:"Who is closely associated with the concept of New Public Management?",o:["Christopher Hood","Max Weber","Woodrow Wilson","Henri Fayol"],a:0,e:"Christopher Hood is a leading scholar associated with the development of New Public Management."},
+
+{q:"What is New Public Service (NPS) primarily based on?",o:["Serving citizens rather than treating them merely as customers","Maximizing organizational profit","Military command structures","Centralized economic planning"],a:0,e:"New Public Service emphasizes democratic citizenship, public interest and serving citizens."},
+
+{q:"Who developed the New Public Service approach?",o:["David Osborne and Ted Gaebler","Robert Denhardt and Janet Denhardt","Frederick Taylor and Henri Fayol","Max Weber and Woodrow Wilson"],a:1,e:"Robert Denhardt and Janet Denhardt developed the New Public Service approach."},
+
+{q:"What does e-governance mean?",o:["Government without employees","Use of information and communication technology in governance","Privatization of all government departments","Elimination of public services"],a:1,e:"E-governance uses digital technologies to improve government services, communication and administration."},
+
+{q:"Which of the following is a major objective of e-governance?",o:["Increasing paperwork","Improving service delivery and transparency","Reducing public access","Eliminating accountability"],a:1,e:"E-governance improves accessibility, efficiency, transparency and public service delivery."},
+
+{q:"What is citizen participation?",o:["Excluding people from decisions","Involving citizens in public decision-making","Limiting government information","Replacing public institutions"],a:1,e:"Citizen participation involves people in decisions and processes affecting their communities."},
+
+{q:"What is the main purpose of public budgeting?",o:["Personal financial management","Allocation and management of public resources","Private business expansion","Political recruitment"],a:1,e:"Public budgeting allocates government revenues and expenditures to meet public objectives."},
+
+{q:"Which budget emphasizes the relationship between expenditure and results?",o:["Line-item budget","Performance budget","Traditional budget","Cash budget"],a:1,e:"Performance budgeting links financial allocations with measurable activities and results."},
+
+{q:"What is zero-based budgeting?",o:["Preparing a budget without financial records","Justifying all expenditures from a zero base","Increasing every department's budget","Maintaining the previous year's budget"],a:1,e:"Zero-based budgeting requires each expenditure to be justified for every new budget period."},
+
+{q:"Who developed the concept of Zero-Based Budgeting?",o:["Peter A. Pyhrr","Herbert Simon","Luther Gulick","Max Weber"],a:0,e:"Peter A. Pyhrr developed the Zero-Based Budgeting approach."},
+
+{q:"What is fiscal policy?",o:["Government policy concerning taxation and expenditure","Central bank policy concerning interest rates only","Foreign policy","Educational policy"],a:0,e:"Fiscal policy uses government taxation and spending to influence economic activity."},
+
+{q:"Which institution is primarily responsible for monetary policy in Pakistan?",o:["Federal Board of Revenue","State Bank of Pakistan","National Assembly","Planning Commission"],a:1,e:"The State Bank of Pakistan is responsible for formulating and implementing monetary policy."},
+
+{q:"What is an audit?",o:["Recruitment of government employees","Examination of financial records and activities","Preparation of political manifestos","Distribution of public property"],a:1,e:"An audit examines financial records and activities to assess accuracy, compliance and accountability."},
+
+{q:"Which institution is the supreme audit institution of Pakistan?",o:["State Bank of Pakistan","Auditor-General of Pakistan","Federal Public Service Commission","Election Commission of Pakistan"],a:1,e:"The Auditor-General of Pakistan audits public accounts under the Constitution."},
+
+{q:"What is the primary purpose of civil service?",o:["Promoting private businesses","Implementing government policies and delivering public services","Conducting political campaigns","Managing private corporations"],a:1,e:"Civil servants support government administration through policy implementation and public service delivery."},
+
+{q:"What is political neutrality in civil service?",o:["Supporting one political party","Performing official duties impartially","Avoiding all government responsibilities","Participating in political campaigns"],a:1,e:"Political neutrality requires civil servants to serve governments impartially and professionally."},
+
+{q:"What is the merit system in civil service?",o:["Recruitment through personal influence","Selection based on merit and qualifications","Appointment through family connections","Selection based on political loyalty"],a:1,e:"The merit system promotes fair recruitment based on competence, qualifications and ability."},
+
+{q:"What is administrative discretion?",o:["Freedom to ignore all laws","Authority to exercise judgment within legal limits","Complete absence of supervision","Unrestricted political authority"],a:1,e:"Administrative discretion allows officials to make decisions within the limits of law and delegated authority."},
+
+{q:"What is red tape in Public Administration?",o:["Efficient decision-making","Excessive rules and procedural delays","Digital government services","Financial accountability"],a:1,e:"Red tape refers to excessive bureaucracy, unnecessary procedures and administrative delays."},
+
+{q:"What is privatization?",o:["Transfer of ownership or control from public to private sector","Expansion of government ownership","Creation of new ministries","Increasing public employment"],a:0,e:"Privatization involves transferring government-owned enterprises or assets to private ownership or control."},
+
+{q:"What is public-private partnership (PPP)?",o:["A partnership between two political parties","Cooperation between government and private sector","An agreement between private employees","A system of military administration"],a:1,e:"PPP involves cooperation between public authorities and private entities to provide infrastructure or services."},
+
+{q:"What is decentralization of government?",o:["Concentration of all authority at the federal level","Transfer of powers to lower levels of government","Elimination of local institutions","Removal of public participation"],a:1,e:"Decentralization transfers responsibilities and authority from central government to lower levels."},
+
+{q:"What is deconcentration?",o:["Transfer of authority to independent private companies","Redistribution of administrative responsibilities within the same government hierarchy","Complete privatization","Abolition of local administration"],a:1,e:"Deconcentration distributes administrative responsibilities to field offices while maintaining central control."},
+
+{q:"What is devolution?",o:["Transfer of powers to autonomous lower-level governments","Concentration of power in one department","Elimination of local government","Transfer of authority to private companies only"],a:0,e:"Devolution transfers political, administrative and sometimes financial powers to autonomous lower-level governments."},
+
+{q:"What is local government?",o:["Administration exclusively by federal authorities","Government operating at the local level","Management of private companies","Administration by international organizations"],a:1,e:"Local government manages public affairs and services within a specific local area."},
+
+{q:"Which constitutional amendment in Pakistan strengthened provincial autonomy?",o:["Eighth Amendment","Thirteenth Amendment","Eighteenth Amendment","Twenty-first Amendment"],a:2,e:"The Eighteenth Amendment, passed in 2010, substantially strengthened provincial autonomy."},
+
+{q:"Which article of the Constitution of Pakistan provides for local government institutions?",o:["Article 140A","Article 25","Article 62","Article 90"],a:0,e:"Article 140A requires each province to establish a local government system and devolve political, administrative and financial responsibility and authority."},
+
+{q:"What is the main responsibility of the National Assembly of Pakistan?",o:["Judicial review","Legislation and parliamentary oversight","Conducting civil service examinations","Managing provincial police"],a:1,e:"The National Assembly performs legislative, financial and oversight functions at the federal level."},
+
+{q:"Which branch of government is responsible for implementing laws?",o:["Legislature","Executive","Judiciary","Election Commission"],a:1,e:"The executive branch implements and enforces laws and government policies."},
+
+{q:"Which branch interprets the Constitution and laws?",o:["Executive","Legislature","Judiciary","Civil Service"],a:2,e:"The judiciary interprets laws and the Constitution and adjudicates legal disputes."},
+
+{q:"What is the doctrine of separation of powers associated with?",o:["Montesquieu","Karl Marx","Adam Smith","John Locke only"],a:0,e:"Montesquieu is strongly associated with the modern doctrine of separation of powers."},
+
+{q:"What is the rule of law?",o:["Government officials are above the law","Everyone is subject to the law","Only citizens must obey laws","Laws apply only during emergencies"],a:1,e:"The rule of law means that individuals and public authorities are subject to the law."},
+
+{q:"What is administrative law?",o:["Law governing international trade only","Law regulating the powers and functions of administrative authorities","Law dealing exclusively with family matters","Law concerning private contracts only"],a:1,e:"Administrative law regulates government agencies, administrative powers and their relationship with individuals."},
+
+{q:"What is ombudsman?",o:["Head of the military","Independent official investigating complaints against maladministration","Chief executive of a private company","Member of the legislature"],a:1,e:"An ombudsman investigates complaints concerning maladministration and helps protect citizens' rights."},
+
+{q:"What is the primary function of the Federal Public Service Commission of Pakistan?",o:["Conducting elections","Recruitment for federal civil services","Managing monetary policy","Auditing government accounts"],a:1,e:"The FPSC conducts examinations and recruitment for various federal government posts."},
+
+{q:"Which institution conducts provincial civil service recruitment in Balochistan?",o:["FPSC","BPSC","SBP","NAB"],a:1,e:"The Balochistan Public Service Commission conducts recruitment examinations for provincial government posts."},
+
+{q:"What does KPI stand for in management?",o:["Key Performance Indicator","Knowledge Planning Institution","Key Policy Instruction","Knowledge Performance Integration"],a:0,e:"A Key Performance Indicator measures progress toward specific organizational objectives."},
+
+{q:"What is strategic planning?",o:["Planning daily office attendance","Setting long-term objectives and determining strategies to achieve them","Preparing only monthly salary records","Avoiding organizational goals"],a:1,e:"Strategic planning establishes long-term organizational goals and the strategies needed to achieve them."},
+
+{q:"What does SWOT analysis examine?",o:["Salary, Wages, Output and Tax","Strengths, Weaknesses, Opportunities and Threats","Systems, Work, Organization and Training","Strategy, Workforce, Operations and Technology"],a:1,e:"SWOT analysis evaluates internal strengths and weaknesses and external opportunities and threats."},
+
+{q:"What is organizational culture?",o:["The physical design of an office","Shared values, beliefs and norms within an organization","Government taxation policy","The number of employees"],a:1,e:"Organizational culture consists of shared values, beliefs and practices that influence workplace behavior."},
+
+{q:"What is leadership?",o:["The ability to influence and guide people toward goals","The ability to control financial accounts only","The process of avoiding responsibility","The enforcement of rules without communication"],a:0,e:"Leadership involves influencing and motivating individuals or groups to achieve common objectives."},
+
+{q:"Which leadership style encourages employees to participate in decision-making?",o:["Autocratic","Democratic","Laissez-faire","Bureaucratic"],a:1,e:"Democratic leadership encourages participation and consultation in organizational decisions."},
+
+{q:"What is autocratic leadership?",o:["Decision-making shared equally with employees","Decision-making concentrated in the leader","Complete absence of leadership","Leadership based on public voting"],a:1,e:"Autocratic leadership concentrates decision-making authority in the leader."},
+
+{q:"What is laissez-faire leadership?",o:["Strict centralized control","A leadership style allowing substantial employee independence","Leadership based entirely on punishment","Complete government supervision"],a:1,e:"Laissez-faire leadership provides employees considerable freedom in performing their responsibilities."},
+
+{q:"What is conflict management?",o:["Ignoring every disagreement","Handling disagreements constructively","Eliminating all communication","Increasing organizational disputes"],a:1,e:"Conflict management involves identifying and resolving disagreements constructively."},
+
+{q:"What is change management?",o:["Preventing every organizational change","Planning and managing transitions in an organization","Removing all organizational objectives","Maintaining outdated procedures permanently"],a:1,e:"Change management helps organizations implement changes effectively while addressing employee and operational challenges."},
+
+{q:"What is sustainable development in Public Administration?",o:["Focusing only on immediate economic growth","Meeting present needs without compromising future generations","Using all natural resources immediately","Ignoring environmental protection"],a:1,e:"Sustainable development balances economic, social and environmental objectives for present and future generations."},
+
+{q:"Which organization adopted the Sustainable Development Goals (SDGs) in 2015?",o:["World Bank","United Nations","World Trade Organization","International Monetary Fund"],a:1,e:"The United Nations adopted the 2030 Agenda containing 17 Sustainable Development Goals in September 2015."},
+
+{q:"How many Sustainable Development Goals are there?",o:["10","15","17","20"],a:2,e:"The United Nations Sustainable Development Agenda contains 17 Sustainable Development Goals."},
+
+{q:"Which SDG focuses on peace, justice and strong institutions?",o:["SDG 4","SDG 8","SDG 13","SDG 16"],a:3,e:"SDG 16 promotes peaceful and inclusive societies, access to justice and effective accountable institutions."}
+
+];
 
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
@@ -5173,6 +5386,7 @@ subject==='Election Act, 2017 (Pakistan)' ? electionActBank :
 subject==='Environmental Science' ? environmentalScienceBank :
 subject==='Everyday Science' ? everydayScienceBank :
 subject==="Pakistan's Economy & Banking" ? pakEconomyBank :
+subject==='Public Administration' ? publicAdministrationBank :
 bank;
 
 
