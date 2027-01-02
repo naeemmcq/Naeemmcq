@@ -319,13 +319,17 @@ Start Mock Test
 Start Mock Test
 </button>
 </div>
-
-<!-- UPCOMING MOCK TESTS -->
-
+  
 <div class="card">
 <h3>Pakistan's Economy & Banking – Full Mock Test</h3>
-<p>Coming Soon</p>
+<p>100 questions | 25 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Pakistan\'s Economy & Banking')">
+Start Mock Test
+</button>
 </div>
+
+
+<!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
 <h3>Public Administration – Full Mock Test</h3>
@@ -439,7 +443,8 @@ const readySubjects=[
 'Urdu Grammar & Literature',
   'Election Act, 2017 (Pakistan)',
   'Environmental Science',
-  'Everyday Science'
+  'Everyday Science',
+  'Pakistan's Economy & Banking'
 ];
 
 subjects.forEach((s,i)=>{
@@ -4838,6 +4843,211 @@ const everydayScienceBank = [
 
 ];
 
+const pakEconomyBank = [
+
+{q:"What is the central bank of Pakistan?",o:["National Bank of Pakistan","State Bank of Pakistan","Bank of Punjab","Habib Bank Limited"],a:1,e:"The State Bank of Pakistan (SBP) is the central bank of Pakistan."},
+
+{q:"In which year was the State Bank of Pakistan established?",o:["1947","1948","1950","1956"],a:1,e:"The State Bank of Pakistan commenced operations on 1 July 1948."},
+
+{q:"Who inaugurated the State Bank of Pakistan?",o:["Liaquat Ali Khan","Quaid-e-Azam Muhammad Ali Jinnah","Ayub Khan","Iskander Mirza"],a:1,e:"Quaid-e-Azam Muhammad Ali Jinnah inaugurated the State Bank of Pakistan."},
+
+{q:"What is the currency of Pakistan?",o:["Riyal","Taka","Pakistani Rupee","Dinar"],a:2,e:"The official currency of Pakistan is the Pakistani Rupee (PKR)."}, 
+
+{q:"Which institution issues currency notes in Pakistan?",o:["Ministry of Finance","State Bank of Pakistan","National Bank of Pakistan","Federal Board of Revenue"],a:1,e:"The State Bank of Pakistan has the authority to issue currency notes."},
+
+{q:"What is the main function of a central bank?",o:["Selling consumer goods","Controlling monetary policy","Collecting income tax","Providing insurance"],a:1,e:"A central bank regulates monetary policy and manages the money supply."},
+
+{q:"Which sector contributes significantly to Pakistan's GDP and employment?",o:["Agriculture","Space research","Shipbuilding","Diamond mining"],a:0,e:"Agriculture is a major sector of Pakistan's economy and supports rural livelihoods."},
+
+{q:"Which crop is known as the backbone of Pakistan's textile industry?",o:["Wheat","Rice","Cotton","Sugarcane"],a:2,e:"Cotton is the principal raw material for Pakistan's textile industry."},
+
+{q:"Which is the largest cash crop of Pakistan?",o:["Cotton","Sugarcane","Tobacco","Tea"],a:0,e:"Cotton is traditionally regarded as one of Pakistan's major cash crops."},
+
+{q:"Which crop is the staple food of Pakistan?",o:["Rice","Wheat","Cotton","Sugarcane"],a:1,e:"Wheat is the main staple food crop of Pakistan."},
+
+{q:"Which organization is responsible for collecting federal taxes in Pakistan?",o:["SBP","FBR","NAB","SECP"],a:1,e:"The Federal Board of Revenue collects federal taxes and administers tax laws."},
+
+{q:"What does FBR stand for?",o:["Federal Banking Regulation","Federal Board of Revenue","Financial Bureau of Revenue","Federal Budget Regulation"],a:1,e:"FBR stands for Federal Board of Revenue."},
+
+{q:"What is GDP?",o:["Gross Domestic Product","General Domestic Production","Gross Development Plan","Government Domestic Policy"],a:0,e:"GDP measures the total value of final goods and services produced within a country during a specific period."},
+
+{q:"What does GNP stand for?",o:["Gross National Product","General National Production","Government National Policy","Gross Net Production"],a:0,e:"GNP measures the value of final goods and services produced by a country's residents, including net factor income from abroad."},
+
+{q:"What is inflation?",o:["A decrease in population","A general rise in prices","An increase in exports","A decrease in money supply"],a:1,e:"Inflation is a sustained increase in the general price level of goods and services."},
+
+{q:"Which institution regulates monetary policy in Pakistan?",o:["FBR","SBP","SECP","Planning Commission"],a:1,e:"The State Bank of Pakistan formulates and implements monetary policy."},
+
+{q:"What is the full form of ATM?",o:["Automatic Transfer Machine","Automated Teller Machine","Advanced Transaction Method","Automatic Tax Machine"],a:1,e:"ATM stands for Automated Teller Machine."},
+
+{q:"Which bank is commonly known as Pakistan's largest commercial bank by branch network?",o:["HBL","National Bank of Pakistan","Bank Alfalah","Meezan Bank"],a:1,e:"National Bank of Pakistan has historically maintained one of the country's largest branch networks."},
+
+{q:"Which is Pakistan's first Islamic commercial bank?",o:["HBL","Meezan Bank","UBL","MCB"],a:1,e:"Meezan Bank began full-fledged Islamic commercial banking operations in 2002."},
+
+{q:"What does Islamic banking prohibit?",o:["Trade","Investment","Riba (interest)","Profit-sharing"],a:2,e:"Islamic banking prohibits Riba and operates through Shariah-compliant financial arrangements."},
+
+{q:"What is the meaning of Riba?",o:["Charity","Interest or usury","Tax","Profit-sharing"],a:1,e:"Riba refers to prohibited interest or usury in Islamic financial principles."},
+
+{q:"Which institution regulates the securities market in Pakistan?",o:["SBP","SECP","FBR","NADRA"],a:1,e:"The Securities and Exchange Commission of Pakistan regulates the corporate sector and capital markets."},
+
+{q:"Where is the headquarters of the State Bank of Pakistan located?",o:["Islamabad","Lahore","Karachi","Quetta"],a:2,e:"The headquarters of the State Bank of Pakistan is in Karachi."},
+
+{q:"What is the stock exchange of Pakistan called?",o:["Lahore Stock Exchange","Pakistan Stock Exchange","Karachi Financial Exchange","National Stock Market"],a:1,e:"Pakistan Stock Exchange (PSX) is the country's main stock exchange."},
+
+{q:"In which year was Pakistan Stock Exchange formed through the merger of three stock exchanges?",o:["2008","2010","2016","2018"],a:2,e:"Pakistan Stock Exchange was established in January 2016 through the integration of Karachi, Lahore and Islamabad stock exchanges."},
+
+{q:"What is a budget deficit?",o:["Revenue exceeds expenditure","Expenditure exceeds revenue","Exports exceed imports","Imports equal exports"],a:1,e:"A budget deficit occurs when government expenditure exceeds its revenue."},
+
+{q:"What is a trade deficit?",o:["Exports exceed imports","Imports exceed exports","Exports equal imports","Government revenue exceeds spending"],a:1,e:"A trade deficit occurs when the value of imports exceeds the value of exports."},
+
+{q:"What is the balance of payments?",o:["Government budget only","Record of economic transactions with the rest of the world","Domestic tax record","Annual agricultural report"],a:1,e:"The balance of payments records economic transactions between a country and the rest of the world."},
+
+{q:"Which organization provides financial assistance to countries facing balance of payments problems?",o:["WHO","IMF","UNESCO","ILO"],a:1,e:"The International Monetary Fund provides financial assistance to countries facing external payment difficulties."},
+
+{q:"What does IMF stand for?",o:["International Monetary Fund","International Market Federation","Internal Monetary Finance","International Management Forum"],a:0,e:"IMF stands for International Monetary Fund."},
+
+{q:"Where is the headquarters of the IMF located?",o:["London","New York","Washington, D.C.","Geneva"],a:2,e:"The IMF headquarters is located in Washington, D.C., USA."},
+
+{q:"Where is the headquarters of the World Bank located?",o:["Paris","Washington, D.C.","London","Rome"],a:1,e:"The World Bank Group is headquartered in Washington, D.C."},
+
+{q:"What is the primary objective of the World Bank?",o:["Military development","Poverty reduction and development","International policing","Currency printing"],a:1,e:"The World Bank supports development projects and poverty reduction."},
+
+{q:"Which organization provides agricultural credit and support to farmers in Pakistan?",o:["ZTBL","SECP","NADRA","PTA"],a:0,e:"Zarai Taraqiati Bank Limited (ZTBL) specializes in agricultural financing."},
+
+{q:"What does ZTBL stand for?",o:["Zonal Trade Banking Limited","Zarai Taraqiati Bank Limited","Zakat Tax Bank Limited","Zero Tariff Banking Limited"],a:1,e:"ZTBL stands for Zarai Taraqiati Bank Limited."},
+
+{q:"Which is Pakistan's major export industry?",o:["Textile industry","Automobile industry","Aircraft manufacturing","Computer chip manufacturing"],a:0,e:"Textiles and garments are among Pakistan's leading export industries."},
+
+{q:"Which port is the largest and busiest seaport in Pakistan?",o:["Gwadar Port","Port Qasim","Karachi Port","Ormara Port"],a:2,e:"Karachi Port is Pakistan's major and traditionally busiest seaport."},
+
+{q:"Which province is the largest producer of natural gas in Pakistan in recent years?",o:["Punjab","Sindh","Balochistan","Khyber Pakhtunkhwa"],a:1,e:"Sindh has been the largest natural gas producing province in Pakistan in recent years."},
+
+{q:"Which mineral is found in large quantities in the Thar region?",o:["Gold","Coal","Copper","Iron"],a:1,e:"The Thar region of Sindh contains enormous lignite coal reserves."},
+
+{q:"The Thar Coalfield is located in which district?",o:["Tharparkar","Umerkot","Badin","Sukkur"],a:0,e:"The Thar Coalfield is located in Tharparkar District, Sindh."},
+
+{q:"Which is Pakistan's largest dam by water storage capacity?",o:["Mangla Dam","Warsak Dam","Tarbela Dam","Hub Dam"],a:2,e:"Tarbela Dam on the Indus River is Pakistan's largest dam by storage capacity."},
+
+{q:"On which river is Mangla Dam constructed?",o:["Indus","Jhelum","Chenab","Ravi"],a:1,e:"Mangla Dam is constructed on the Jhelum River."},
+
+{q:"What is the main source of electricity generation in Pakistan in recent years?",o:["Nuclear","Hydropower","Thermal power","Solar power"],a:2,e:"Thermal generation has generally remained the largest broad source of electricity generation in Pakistan, although the energy mix changes over time."},
+
+{q:"Which sector is responsible for producing goods from raw materials?",o:["Manufacturing","Banking","Insurance","Tourism"],a:0,e:"Manufacturing converts raw materials into finished or semi-finished products."},
+
+{q:"What is privatization?",o:["Transfer of ownership to government","Transfer of ownership from public to private sector","Increase in taxes","Nationalization of industries"],a:1,e:"Privatization means transferring ownership or control of public enterprises to the private sector."},
+
+{q:"What is nationalization?",o:["Transfer to foreign investors","Transfer of private assets to government ownership","Reduction in imports","Increase in exports"],a:1,e:"Nationalization means transferring private businesses or assets into government ownership."},
+
+{q:"Which institution prepares Pakistan's national economic plans and coordinates development planning?",o:["Planning Commission","NADRA","Election Commission","State Bank"],a:0,e:"The Planning Commission plays a central role in national development planning."},
+
+{q:"What is microfinance?",o:["Large-scale industrial financing","Small financial services for low-income individuals","International currency exchange","Government borrowing"],a:1,e:"Microfinance provides small loans and other financial services to low-income individuals and small businesses."},
+
+{q:"Which tax is imposed directly on an individual's or company's income?",o:["Sales tax","Customs duty","Income tax","Excise duty"],a:2,e:"Income tax is a direct tax levied on taxable income."},
+
+{q:"Which of the following is an indirect tax?",o:["Income tax","Property tax","Sales tax","Corporate income tax"],a:2,e:"Sales tax is an indirect tax generally imposed on the sale of goods and certain services."},
+
+{q:"What is foreign direct investment (FDI)?",o:["Short-term tourist spending","Investment by foreign entities in businesses or productive assets","Domestic government borrowing","Personal remittances"],a:1,e:"FDI involves investment by a foreign investor in a lasting business interest in another country."},
+
+{q:"What does CPEC stand for?",o:["China-Pakistan Economic Corridor","China-Pakistan Energy Council","Central Pakistan Economic Cooperation","China-Punjab Economic Corridor"],a:0,e:"CPEC stands for China-Pakistan Economic Corridor, a major connectivity and development initiative."},
+
+{q:"CPEC is a major component of which initiative?",o:["SAARC","Belt and Road Initiative","ECO","ASEAN"],a:1,e:"CPEC is a flagship project of China's Belt and Road Initiative (BRI)."}, 
+
+{q:"Which country is Pakistan's major partner in CPEC?",o:["Iran","China","Turkey","Saudi Arabia"],a:1,e:"China is Pakistan's principal partner in the China-Pakistan Economic Corridor."},
+
+{q:"Gwadar Port is located in which province?",o:["Sindh","Punjab","Balochistan","Khyber Pakhtunkhwa"],a:2,e:"Gwadar Port is situated in Balochistan on the Arabian Sea."},
+
+{q:"Which institution is responsible for regulating insurance companies in Pakistan?",o:["SBP","SECP","FBR","PSX"],a:1,e:"The Securities and Exchange Commission of Pakistan regulates insurance companies."},
+
+{q:"What is the full form of KIBOR?",o:["Karachi Interbank Offered Rate","Karachi International Banking Official Rate","Key Interbank Banking Operation Rate","Karachi Investment Bond Official Rate"],a:0,e:"KIBOR stands for Karachi Interbank Offered Rate, a benchmark interest rate in Pakistan's interbank market."},
+
+{q:"What does SBP stand for?",o:["State Banking Programme","State Bank of Pakistan","Standard Bank of Punjab","Savings Bank of Pakistan"],a:1,e:"SBP stands for State Bank of Pakistan."},
+
+{q:"Which bank was established in 1949 as Pakistan's first national bank?",o:["HBL","National Bank of Pakistan","UBL","MCB"],a:1,e:"National Bank of Pakistan was established in 1949."},
+
+{q:"Which Pakistani bank was formerly known as Muslim Commercial Bank?",o:["MCB Bank","HBL","UBL","Bank Alfalah"],a:0,e:"MCB Bank was formerly known as Muslim Commercial Bank."},
+
+{q:"Which banking service allows customers to transfer money electronically?",o:["Cheque clearing only","Electronic funds transfer","Manual bookkeeping","Cash deposit only"],a:1,e:"Electronic funds transfer enables money to be transferred between accounts electronically."},
+
+{q:"What is a cheque?",o:["A government tax receipt","A written order directing a bank to pay money","A type of currency note","An insurance document"],a:1,e:"A cheque is a written instruction by an account holder directing a bank to pay a specified amount."},
+
+{q:"What is a fixed deposit?",o:["A loan without repayment","Money deposited for a specified period","A daily cash withdrawal","A type of tax"],a:1,e:"A fixed deposit is money placed with a bank for a predetermined period under agreed terms."},
+
+{q:"What is a current account mainly used for?",o:["Frequent financial transactions","Long-term retirement savings only","Buying government land","Paying income tax only"],a:0,e:"Current accounts are generally designed for frequent deposits, withdrawals and business transactions."},
+
+{q:"What is a savings account?",o:["An account primarily for saving money","An account used only for foreign trade","A government tax account","A loan account"],a:0,e:"A savings account allows individuals to save money and may provide returns according to its terms."},
+
+{q:"Which document is commonly required to open a bank account in Pakistan?",o:["Passport-size photograph only","CNIC","Driving licence only","Educational certificate"],a:1,e:"A valid Computerized National Identity Card (CNIC) is commonly required for account opening and identity verification."},
+
+{q:"What does CNIC stand for?",o:["Central National Identity Certificate","Computerized National Identity Card","Citizen National Information Code","Central Number Identification Card"],a:1,e:"CNIC stands for Computerized National Identity Card."},
+
+{q:"Which institution issues CNICs in Pakistan?",o:["FBR","NADRA","SBP","SECP"],a:1,e:"NADRA issues identity documents, including CNICs."},
+
+{q:"What does NADRA stand for?",o:["National Database and Registration Authority","National Development and Revenue Agency","National Deposit and Regulatory Authority","National Data Research Association"],a:0,e:"NADRA stands for National Database and Registration Authority."},
+
+{q:"What is a remittance?",o:["A domestic tax","Money transferred from one place or country to another","A bank loan","A government subsidy"],a:1,e:"Remittances are transfers of money, particularly funds sent by overseas workers to their home country."},
+
+{q:"Which of the following is an important source of foreign exchange for Pakistan?",o:["Overseas Pakistanis' remittances","Domestic electricity bills","Local property taxes","Government salaries"],a:0,e:"Remittances from overseas Pakistanis provide an important source of foreign exchange."},
+
+{q:"What is a foreign exchange reserve?",o:["Domestic agricultural production","Foreign currency and reserve assets held by monetary authorities","Government employee savings","Commercial bank loans"],a:1,e:"Foreign exchange reserves are external assets held by a country's monetary authorities to support external payments and financial stability."},
+
+{q:"Which institution manages Pakistan's official foreign exchange reserves?",o:["FBR","State Bank of Pakistan","NADRA","Pakistan Railways"],a:1,e:"The State Bank of Pakistan manages the country's official foreign exchange reserves."},
+
+{q:"What is depreciation of a currency?",o:["An increase in its value","A decrease in its value relative to other currencies","A rise in gold reserves","An increase in exports automatically"],a:1,e:"Currency depreciation means a fall in its value relative to another currency or currencies."},
+
+{q:"What is appreciation of a currency?",o:["A decrease in its value","An increase in its value relative to other currencies","An increase in national debt","A rise in unemployment"],a:1,e:"Currency appreciation means an increase in its value relative to other currencies."},
+
+{q:"Which organization publishes Pakistan's official national income and GDP statistics?",o:["Pakistan Bureau of Statistics","NADRA","SECP","Election Commission"],a:0,e:"The Pakistan Bureau of Statistics (PBS) compiles and publishes national accounts and economic statistics."},
+
+{q:"What does PBS stand for?",o:["Pakistan Banking System","Pakistan Bureau of Statistics","Public Budget Service","Pakistan Business Society"],a:1,e:"PBS stands for Pakistan Bureau of Statistics."},
+
+{q:"Which institution is responsible for conducting the Population and Housing Census in Pakistan?",o:["State Bank","Pakistan Bureau of Statistics","FBR","NADRA"],a:1,e:"The Pakistan Bureau of Statistics conducts the national Population and Housing Census."},
+
+{q:"What is per capita income?",o:["Total exports of a country","Average income per person","Total government expenditure","Annual industrial production"],a:1,e:"Per capita income is calculated by dividing national income by the population."},
+
+{q:"Which economic system is based primarily on private ownership and market forces?",o:["Socialism","Capitalism","Communism","Feudalism"],a:1,e:"Capitalism is based mainly on private ownership and market-based economic activity."},
+
+{q:"Which economic system emphasizes public or collective ownership of major means of production?",o:["Capitalism","Socialism","Feudalism","Mercantilism"],a:1,e:"Socialism emphasizes social or public ownership and control of major productive resources."},
+
+{q:"What is unemployment?",o:["Working fewer hours voluntarily","A situation in which people willing and able to work cannot find jobs","An increase in wages","A rise in exports"],a:1,e:"Unemployment occurs when people who are willing and able to work cannot find employment."},
+
+{q:"What is poverty?",o:["A high level of exports","A condition of insufficient resources to meet basic needs","An increase in foreign reserves","A rise in industrial production"],a:1,e:"Poverty refers to a lack of sufficient income or resources to meet basic needs."},
+
+{q:"Which sector includes banking, insurance, transport and telecommunications?",o:["Primary sector","Secondary sector","Tertiary sector","Agricultural sector"],a:2,e:"The tertiary sector consists of services such as banking, insurance, transport and telecommunications."},
+
+{q:"Which sector is directly concerned with extracting natural resources?",o:["Primary sector","Secondary sector","Tertiary sector","Quaternary sector"],a:0,e:"The primary sector includes agriculture, fishing, forestry and mining."},
+
+{q:"Which sector converts raw materials into finished products?",o:["Primary sector","Secondary sector","Tertiary sector","Service sector"],a:1,e:"The secondary sector includes manufacturing and industrial processing."},
+
+{q:"Which organization is responsible for Pakistan's agricultural research and development at the federal level?",o:["PARC","NADRA","SECP","PEMRA"],a:0,e:"Pakistan Agricultural Research Council (PARC) coordinates agricultural research and development."},
+
+{q:"What does PARC stand for?",o:["Pakistan Agricultural Research Council","Pakistan Agriculture Revenue Commission","Public Agricultural Regulatory Council","Pakistan Agro Research Corporation"],a:0,e:"PARC stands for Pakistan Agricultural Research Council."},
+
+{q:"Which institution provides deposit protection to eligible bank depositors in Pakistan?",o:["FBR","Deposit Protection Corporation","NADRA","PSX"],a:1,e:"The Deposit Protection Corporation, a subsidiary of SBP, provides protection to eligible depositors within prescribed limits."},
+
+{q:"What is the primary function of commercial banks?",o:["Printing currency notes","Accepting deposits and providing loans","Making national laws","Collecting customs duties"],a:1,e:"Commercial banks accept deposits, provide financing and facilitate payments."},
+
+{q:"What is a bank overdraft?",o:["A fixed deposit","A facility allowing withdrawals beyond the available account balance up to an approved limit","A tax refund","A foreign exchange reserve"],a:1,e:"An overdraft allows an account holder to withdraw more than the available balance within an agreed limit."},
+
+{q:"What is monetary policy?",o:["Government policy on education","Central bank policy controlling money supply and monetary conditions","Policy on agricultural land ownership","Foreign trade agreement"],a:1,e:"Monetary policy uses tools such as policy rates and liquidity management to influence economic and price conditions."},
+
+{q:"What is fiscal policy?",o:["Central bank currency printing","Government policy regarding taxation and public expenditure","Bank account management","Private investment policy"],a:1,e:"Fiscal policy concerns government revenue, taxation, borrowing and expenditure."},
+
+{q:"Which body approves the federal budget of Pakistan?",o:["State Bank of Pakistan","Parliament","Supreme Court","Election Commission"],a:1,e:"The federal budget is presented to Parliament and requires approval through the constitutional budgetary process."},
+
+{q:"What is a subsidy?",o:["A penalty imposed on exporters","Financial assistance provided by the government to reduce costs or support an activity","A type of foreign loan","A commercial bank deposit"],a:1,e:"A subsidy is government financial support intended to reduce costs or encourage particular economic activities."},
+
+{q:"What is public debt?",o:["Loans taken only by private companies","Money borrowed by the government","Savings held by individuals","Foreign investment in factories"],a:1,e:"Public debt consists of outstanding government borrowing from domestic and external sources."},
+
+{q:"What is privatization in the context of state-owned enterprises?",o:["Increasing government ownership","Transfer of ownership or control to private entities","Increasing public-sector employment","Cancelling all business licences"],a:1,e:"Privatization transfers ownership or control of state-owned enterprises to private entities."},
+
+{q:"Which organization promotes economic cooperation among South Asian countries?",o:["ASEAN","SAARC","OPEC","NATO"],a:1,e:"SAARC promotes regional cooperation among South Asian countries."},
+
+{q:"What does SAARC stand for?",o:["South Asian Association for Regional Cooperation","South African Association for Regional Commerce","South Asian Agency for Revenue Collection","Strategic Asian Alliance for Regional Cooperation"],a:0,e:"SAARC stands for South Asian Association for Regional Cooperation."},
+
+{q:"Where is the headquarters of SAARC located?",o:["Islamabad","New Delhi","Kathmandu","Dhaka"],a:2,e:"The SAARC Secretariat is located in Kathmandu, Nepal."},
+
+{q:"What is the main purpose of OPEC?",o:["Regulating international banking","Coordinating petroleum policies among member countries","Promoting global education","Managing international taxation"],a:1,e:"OPEC coordinates petroleum policies among its member countries."}
+
+];
 
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
@@ -4943,7 +5153,10 @@ subject==='Urdu Grammar & Literature' ? urduGrammarBank :
 subject==='Election Act, 2017 (Pakistan)' ? electionActBank :
 subject==='Environmental Science' ? environmentalScienceBank :
 subject==='Everyday Science' ? everydayScienceBank :
+subject==="Pakistan's Economy & Banking" ? pakEconomyBank :
 bank;
+
+
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
