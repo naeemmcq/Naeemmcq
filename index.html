@@ -335,12 +335,16 @@ Start Mock Test
 Start Mock Test
 </button>
 </div>
-<!-- UPCOMING MOCK TESTS -->
 
-<div class="card">
-<h3>Computer Applications & IT Fundamentals – Full Mock Test</h3>
-<p>Coming Soon</p>
+ <div class="card">
+<h3>Computer Applications & IT Fundamental – Full Mock Test</h3>
+<p>100 questions | 25 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Computer Applications & IT Fundamental')">
+Start Mock Test
+</button>
 </div>
+  
+<!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
 <h3>Human Rights & International Law – Full Mock Test</h3>
@@ -446,7 +450,8 @@ const readySubjects=[
 'Environmental Science',
 'Everyday Science',
 "Pakistan's Economy & Banking",
- 'Public Administration'
+ 'Public Administration',
+'Computer Applications & IT Fundamental' 
 ];
 
 subjects.forEach((s,i)=>{
@@ -5281,6 +5286,217 @@ const publicAdministrationBank = [
 
 ];
 
+  const computerApplicationsITBank = [
+
+{q:"What is a computer?",o:["An electronic device that processes data","A mechanical calculator only","A communication cable","A storage container"],a:0,e:"A computer is an electronic device that accepts data, processes it and produces meaningful information."},
+
+{q:"What does CPU stand for?",o:["Central Processing Unit","Computer Processing Utility","Central Program Unit","Control Processing User"],a:0,e:"CPU stands for Central Processing Unit, the main processing component of a computer."},
+
+{q:"Which component is known as the brain of the computer?",o:["Monitor","Keyboard","CPU","Mouse"],a:2,e:"The CPU performs instructions and controls major processing operations."},
+
+{q:"Who is known as the father of the computer?",o:["Alan Turing","Charles Babbage","Bill Gates","John von Neumann"],a:1,e:"Charles Babbage is known as the father of the computer for designing the Analytical Engine."},
+
+{q:"Who is known as the first computer programmer?",o:["Ada Lovelace","Grace Hopper","Marie Curie","Margaret Hamilton"],a:0,e:"Ada Lovelace wrote an algorithm intended for Charles Babbage's Analytical Engine."},
+
+{q:"Which was the first general-purpose electronic digital computer?",o:["UNIVAC","ENIAC","IBM PC","EDVAC"],a:1,e:"ENIAC was an early general-purpose electronic digital computer."},
+
+{q:"What does ENIAC stand for?",o:["Electronic Numerical Integrator and Computer","Electronic Network Information and Control","Electrical Numerical Internet and Calculator","Electronic National Integrated Automatic Computer"],a:0,e:"ENIAC stands for Electronic Numerical Integrator and Computer."},
+
+{q:"Which generation of computers used vacuum tubes?",o:["First generation","Second generation","Third generation","Fourth generation"],a:0,e:"First-generation computers used vacuum tubes for electronic circuitry."},
+
+{q:"Which technology was used in second-generation computers?",o:["Vacuum tubes","Transistors","Microprocessors","Artificial intelligence"],a:1,e:"Second-generation computers used transistors instead of vacuum tubes."},
+
+{q:"Integrated circuits were introduced in which generation of computers?",o:["First generation","Second generation","Third generation","Fourth generation"],a:2,e:"Third-generation computers used integrated circuits (ICs)."}, 
+
+{q:"Which technology is associated with fourth-generation computers?",o:["Vacuum tubes","Transistors","Integrated circuits only","Microprocessors"],a:3,e:"Fourth-generation computers are characterized by microprocessor technology."},
+
+{q:"Which generation is commonly associated with artificial intelligence?",o:["First generation","Second generation","Third generation","Fifth generation"],a:3,e:"Fifth-generation computing is commonly associated with artificial intelligence and advanced processing."},
+
+{q:"What is the smallest unit of data in a computer?",o:["Byte","Bit","Kilobyte","Megabyte"],a:1,e:"A bit is the smallest unit of digital data and represents either 0 or 1."},
+
+{q:"How many bits are there in one byte?",o:["4","8","16","32"],a:1,e:"One byte consists of eight bits."},
+
+{q:"Which number system is used internally by computers?",o:["Decimal","Binary","Octal","Roman"],a:1,e:"Computers use binary digits, 0 and 1, to represent and process information."},
+
+{q:"What is the decimal equivalent of binary number 1010?",o:["8","9","10","12"],a:2,e:"Binary 1010 equals decimal 10."},
+
+{q:"Which of the following is volatile memory?",o:["ROM","Hard disk","RAM","DVD"],a:2,e:"RAM is volatile memory because its contents are normally lost when power is switched off."},
+
+{q:"What does RAM stand for?",o:["Read Access Memory","Random Access Memory","Rapid Application Memory","Run Active Memory"],a:1,e:"RAM stands for Random Access Memory."},
+
+{q:"What does ROM stand for?",o:["Read Only Memory","Random Operating Memory","Run Only Module","Read Output Memory"],a:0,e:"ROM stands for Read Only Memory and is used to store persistent instructions or data."},
+
+{q:"Which memory is generally faster than RAM?",o:["Hard disk","Optical disk","CPU cache","USB flash drive"],a:2,e:"CPU cache is a small, high-speed memory that stores frequently needed data and instructions."},
+
+{q:"Which of the following is a secondary storage device?",o:["RAM","CPU register","Cache memory","Hard disk"],a:3,e:"A hard disk provides non-volatile secondary storage for data and programs."},
+
+{q:"Which device is primarily used to enter text into a computer?",o:["Monitor","Keyboard","Printer","Speaker"],a:1,e:"A keyboard is an input device used to enter text, numbers and commands."},
+
+{q:"Which of the following is an output device?",o:["Mouse","Scanner","Monitor","Keyboard"],a:2,e:"A monitor displays visual information generated by a computer."},
+
+{q:"Which device is used to convert printed documents into digital form?",o:["Printer","Scanner","Speaker","Plotter"],a:1,e:"A scanner captures printed documents or images and converts them into digital data."},
+
+{q:"Which device is used to produce hard copies?",o:["Scanner","Monitor","Printer","Mouse"],a:2,e:"A printer produces physical copies of digital documents."},
+
+{q:"Which device is used to control the pointer on a computer screen?",o:["Keyboard","Mouse","Printer","Microphone"],a:1,e:"A mouse is a pointing device used to control the cursor and select items."},
+
+{q:"Which of the following is system software?",o:["MS Word","Operating system","PowerPoint","Photoshop"],a:1,e:"An operating system is system software that manages hardware and software resources."},
+
+{q:"Which of the following is an operating system?",o:["Microsoft Excel","Windows 11","Google Chrome","Adobe Photoshop"],a:1,e:"Windows 11 is an operating system developed by Microsoft."},
+
+{q:"Which operating system is open-source?",o:["Microsoft Windows","macOS","Linux","iOS"],a:2,e:"Linux is an open-source operating system."},
+
+{q:"What is the primary function of an operating system?",o:["Creating websites only","Managing computer resources","Printing documents only","Designing images"],a:1,e:"An operating system manages hardware, software, memory, files and processes."},
+
+{q:"Which of the following is application software?",o:["Linux","Windows","MS Word","BIOS"],a:2,e:"MS Word is application software used for word processing."},
+
+{q:"What does GUI stand for?",o:["General User Internet","Graphical User Interface","Global Utility Integration","General Utility Interface"],a:1,e:"GUI stands for Graphical User Interface, allowing users to interact through visual elements."},
+
+{q:"Which company developed Microsoft Windows?",o:["Apple","Google","Microsoft","IBM"],a:2,e:"Microsoft developed the Windows operating system."},
+
+{q:"Which software is primarily used for word processing?",o:["MS Excel","MS Word","MS Access","MS PowerPoint"],a:1,e:"Microsoft Word is used to create, edit and format text documents."},
+
+{q:"What is the default file extension of modern Microsoft Word documents?",o:[".xlsx",".pptx",".docx",".txt"],a:2,e:"Modern Microsoft Word documents generally use the .docx extension."},
+
+{q:"What is the default file extension of modern Microsoft Excel workbooks?",o:[".docx",".xlsx",".pptx",".accdb"],a:1,e:"Modern Microsoft Excel workbooks generally use the .xlsx extension."},
+
+{q:"What is the default file extension of modern PowerPoint presentations?",o:[".pptx",".xlsx",".docx",".pdf"],a:0,e:"Modern Microsoft PowerPoint presentations generally use the .pptx extension."},
+
+{q:"Which Microsoft Office application is used for spreadsheets?",o:["MS Word","MS Access","MS Excel","MS Outlook"],a:2,e:"Microsoft Excel is a spreadsheet application used for calculations and data analysis."},
+
+{q:"In MS Excel, a formula generally begins with which symbol?",o:["#","@","=","&"],a:2,e:"Excel formulas generally begin with an equal sign (=)."}, 
+
+{q:"Which Excel function is used to calculate the sum of values?",o:["COUNT","SUM","AVERAGE","MAX"],a:1,e:"The SUM function adds numbers in selected cells or ranges."},
+
+{q:"Which Excel function calculates the arithmetic mean?",o:["SUM","COUNT","AVERAGE","MIN"],a:2,e:"The AVERAGE function calculates the arithmetic mean of selected numeric values."},
+
+{q:"What is the intersection of a row and a column in Excel called?",o:["Table","Cell","Worksheet","Workbook"],a:1,e:"A cell is formed where a row and a column intersect."},
+
+{q:"What is a collection of worksheets in Excel called?",o:["Workbook","Document","Slide","Database"],a:0,e:"An Excel workbook is a file that can contain one or more worksheets."},
+
+{q:"Which Microsoft Office application is used to create presentations?",o:["MS Word","MS Excel","MS PowerPoint","MS Access"],a:2,e:"Microsoft PowerPoint is used to create slide-based presentations."},
+
+{q:"What is a single page of a PowerPoint presentation called?",o:["Worksheet","Slide","Document","Cell"],a:1,e:"A slide is an individual page in a PowerPoint presentation."},
+
+{q:"Which keyboard shortcut is commonly used to save a document?",o:["Ctrl + C","Ctrl + V","Ctrl + S","Ctrl + X"],a:2,e:"Ctrl + S is the standard keyboard shortcut for saving a document."},
+
+{q:"Which keyboard shortcut is used to copy selected text or files?",o:["Ctrl + X","Ctrl + C","Ctrl + Z","Ctrl + P"],a:1,e:"Ctrl + C copies the selected content to the clipboard."},
+
+{q:"Which keyboard shortcut is used to paste copied content?",o:["Ctrl + V","Ctrl + A","Ctrl + S","Ctrl + F"],a:0,e:"Ctrl + V pastes content from the clipboard."},
+
+{q:"Which keyboard shortcut is used to undo the last action?",o:["Ctrl + Y","Ctrl + Z","Ctrl + U","Ctrl + N"],a:1,e:"Ctrl + Z reverses the most recent action in many applications."},
+
+{q:"Which keyboard shortcut selects all content in most applications?",o:["Ctrl + A","Ctrl + B","Ctrl + D","Ctrl + E"],a:0,e:"Ctrl + A selects all content in the active document or field."},
+
+{q:"What does PDF stand for?",o:["Portable Document Format","Personal Data File","Printed Document Folder","Public Digital Format"],a:0,e:"PDF stands for Portable Document Format, a file format designed to preserve document layout."},
+
+{q:"Which company developed the PDF format?",o:["Microsoft","Adobe","Google","IBM"],a:1,e:"Adobe developed the Portable Document Format (PDF)."},
+
+{q:"What does WWW stand for?",o:["World Wide Web","World Web Window","Wide World Website","Web World Wide"],a:0,e:"WWW stands for World Wide Web, a system of interlinked documents and resources accessible through the Internet."},
+
+{q:"Who invented the World Wide Web?",o:["Bill Gates","Steve Jobs","Tim Berners-Lee","Charles Babbage"],a:2,e:"Tim Berners-Lee invented the World Wide Web in 1989."},
+
+{q:"What is the Internet?",o:["A single computer","A global network of interconnected networks","A word processing program","An operating system"],a:1,e:"The Internet is a worldwide network connecting computers and other devices."},
+
+{q:"Which of the following is a web browser?",o:["Microsoft Excel","Google Chrome","MS Word","Adobe Photoshop"],a:1,e:"Google Chrome is a web browser used to access websites."},
+
+{q:"Which of the following is a search engine?",o:["Windows","Google","Linux","PowerPoint"],a:1,e:"Google is a search engine used to find information on the Internet."},
+
+{q:"What does URL stand for?",o:["Uniform Resource Locator","Universal Reference Link","United Resource Language","Uniform Reading Location"],a:0,e:"URL stands for Uniform Resource Locator, the address of a resource on the Internet."},
+
+{q:"What does HTTP stand for?",o:["Hypertext Transfer Protocol","High Transfer Text Program","Hyperlink Transmission Technology","Host Text Transfer Process"],a:0,e:"HTTP stands for Hypertext Transfer Protocol, used for communication between web browsers and servers."},
+
+{q:"What does HTTPS indicate?",o:["A website without security","Secure HTTP communication using encryption","A computer operating system","A type of search engine"],a:1,e:"HTTPS uses encryption, commonly through TLS, to protect communication between a browser and a website."},
+
+{q:"What does IP stand for in computer networking?",o:["Internet Protocol","Internal Program","Information Process","Integrated Platform"],a:0,e:"IP stands for Internet Protocol, which provides addressing and routing of data across networks."},
+
+{q:"How many bits are in an IPv4 address?",o:["16 bits","32 bits","64 bits","128 bits"],a:1,e:"An IPv4 address consists of 32 bits."},
+
+{q:"How many bits are in an IPv6 address?",o:["32 bits","64 bits","128 bits","256 bits"],a:2,e:"An IPv6 address consists of 128 bits."},
+
+{q:"What does LAN stand for?",o:["Large Area Network","Local Area Network","Long Access Network","Linked Application Network"],a:1,e:"LAN stands for Local Area Network, connecting devices within a limited geographical area."},
+
+{q:"What does WAN stand for?",o:["Wide Area Network","Wireless Access Node","World Application Network","Web Area Number"],a:0,e:"WAN stands for Wide Area Network, which connects networks over large geographical distances."},
+
+{q:"Which device connects different networks and forwards data packets?",o:["Keyboard","Router","Monitor","Scanner"],a:1,e:"A router forwards data packets between different networks."},
+
+{q:"Which device connects multiple devices within a LAN?",o:["Switch","Printer","Scanner","Plotter"],a:0,e:"A network switch connects devices within a local area network and forwards frames to the appropriate ports."},
+
+{q:"What does Wi-Fi refer to?",o:["A wired network only","Wireless networking technology","A computer virus","A programming language"],a:1,e:"Wi-Fi enables devices to connect wirelessly to a local area network."},
+
+{q:"What is Bluetooth mainly used for?",o:["Long-distance satellite communication","Short-range wireless communication","Creating databases","Operating computer processors"],a:1,e:"Bluetooth enables short-range wireless communication between electronic devices."},
+
+{q:"What does ISP stand for?",o:["Internet Service Provider","Internal System Program","Information Security Protocol","Internet Software Package"],a:0,e:"An Internet Service Provider provides Internet connectivity to individuals and organizations."},
+
+{q:"What is cloud computing?",o:["Computing without electricity","Delivery of computing services over the Internet","Storing data only on CDs","Using computers without software"],a:1,e:"Cloud computing provides resources such as storage, servers and software over the Internet."},
+
+{q:"Which of the following is an example of cloud storage?",o:["Google Drive","Calculator","Notepad","BIOS"],a:0,e:"Google Drive is a cloud storage service that allows users to store and access files online."},
+
+{q:"What does DBMS stand for?",o:["Database Management System","Digital Backup Management Software","Data Binary Monitoring System","Database Memory Service"],a:0,e:"DBMS stands for Database Management System, software used to create, manage and organize databases."},
+
+{q:"Which of the following is a DBMS?",o:["MS Paint","MySQL","PowerPoint","Google Chrome"],a:1,e:"MySQL is a relational database management system."},
+
+{q:"What is a database?",o:["A collection of organized data","A computer monitor","A programming keyboard","A type of printer"],a:0,e:"A database is an organized collection of data that can be stored, managed and retrieved."},
+
+{q:"What does SQL stand for?",o:["Structured Query Language","Standard Question Logic","System Quality Language","Sequential Quick Link"],a:0,e:"SQL stands for Structured Query Language, used to manage and query relational databases."},
+
+{q:"Which SQL command is used to retrieve data from a database?",o:["INSERT","UPDATE","SELECT","DELETE"],a:2,e:"The SELECT statement retrieves data from database tables."},
+
+{q:"Which SQL command is used to add new records to a table?",o:["INSERT","DELETE","DROP","SELECT"],a:0,e:"The INSERT statement adds new records to a database table."},
+
+{q:"What is a primary key in a database?",o:["A field that uniquely identifies each record","A field containing duplicate values","A password for the database","A backup copy of a table"],a:0,e:"A primary key uniquely identifies each record in a database table."},
+
+{q:"What is a computer virus?",o:["A hardware component","A malicious program that can infect files or systems","A type of monitor","A computer network"],a:1,e:"A computer virus is malicious code that can replicate by infecting files or programs."},
+
+{q:"What is antivirus software?",o:["Software used to create viruses","Software designed to detect and remove malware","A spreadsheet application","A web browser"],a:1,e:"Antivirus software detects, blocks and removes malicious software."},
+
+{q:"What is phishing?",o:["A method of printing documents","A fraudulent attempt to obtain sensitive information","A method of data compression","A computer programming technique"],a:1,e:"Phishing uses deceptive messages or websites to steal passwords and other sensitive information."},
+
+{q:"What is a firewall?",o:["A device used for printing","A security system that monitors and controls network traffic","A computer storage device","A type of operating system"],a:1,e:"A firewall filters incoming and outgoing network traffic according to security rules."},
+
+{q:"What does malware mean?",o:["Management software","Malicious software","Memory language","Manual hardware"],a:1,e:"Malware is a general term for software designed to harm, disrupt or gain unauthorized access to systems."},
+
+{q:"What is ransomware?",o:["Software used for accounting","Malware that encrypts or locks data and demands payment","A type of search engine","A data backup application"],a:1,e:"Ransomware is malicious software that blocks access to data or systems and demands a ransom."},
+
+{q:"What is a strong password?",o:["123456","Your name only","A long, unique combination of characters","Your date of birth"],a:2,e:"A strong password is long, unique and difficult to guess; a password manager can help generate and store it."},
+
+{q:"What does two-factor authentication (2FA) provide?",o:["Two usernames","An additional layer of account security","Two operating systems","Double Internet speed"],a:1,e:"2FA requires an additional verification factor beyond the password."},
+
+{q:"What is encryption?",o:["Deleting all computer files","Converting information into coded form to protect it","Printing confidential documents","Increasing monitor brightness"],a:1,e:"Encryption converts readable information into ciphertext that can only be understood with the appropriate decryption key."},
+
+{q:"What is a backup?",o:["A duplicate copy of data for recovery","A computer virus","A method of deleting files","A type of processor"],a:0,e:"A backup is a separate copy of data that can be used to restore information after loss or damage."},
+
+{q:"What does USB stand for?",o:["Universal Serial Bus","United System Board","Universal Software Backup","User Storage Block"],a:0,e:"USB stands for Universal Serial Bus, a standard for connecting devices and transferring data."},
+
+{q:"Which of the following is an optical storage medium?",o:["RAM","CD-ROM","SSD","USB flash drive"],a:1,e:"CD-ROM uses optical technology to read stored information using a laser."},
+
+{q:"What does SSD stand for?",o:["Solid State Drive","System Storage Device","Serial Software Disk","Secure System Drive"],a:0,e:"SSD stands for Solid State Drive, a storage device that uses flash memory."},
+
+{q:"Which storage device generally has no moving mechanical parts?",o:["HDD","SSD","Floppy disk","Magnetic tape"],a:1,e:"An SSD uses electronic flash memory and has no moving mechanical parts."},
+
+{q:"What is the function of a motherboard?",o:["Displaying images","Connecting and allowing communication between computer components","Printing documents","Scanning photographs"],a:1,e:"The motherboard is the main circuit board that connects major computer components."},
+
+{q:"What does BIOS stand for?",o:["Basic Input/Output System","Binary Internet Operating Software","Basic Integrated Online Service","Built-in Information Output System"],a:0,e:"BIOS stands for Basic Input/Output System and traditionally initializes hardware during startup."},
+
+{q:"What is booting?",o:["Deleting computer files","Starting a computer and loading its operating system","Printing a document","Installing a keyboard"],a:1,e:"Booting is the process of starting a computer and loading the operating system."},
+
+{q:"What is an algorithm?",o:["A computer hardware component","A step-by-step procedure for solving a problem","A type of printer","An Internet connection"],a:1,e:"An algorithm is a finite sequence of well-defined steps used to solve a problem."},
+
+{q:"What is a programming language?",o:["A language used only for speaking","A formal language used to write computer instructions","A computer storage device","A networking cable"],a:1,e:"Programming languages allow developers to write instructions that computers can execute."},
+
+{q:"Which of the following is a programming language?",o:["Python","Windows","Google Chrome","MS Excel"],a:0,e:"Python is a high-level programming language widely used in software development and data science."},
+
+{q:"What is HTML primarily used for?",o:["Managing computer hardware","Structuring content on web pages","Creating operating systems","Managing network routers"],a:1,e:"HTML stands for HyperText Markup Language and is used to structure web page content."},
+
+{q:"What does CSS stand for?",o:["Computer Style System","Cascading Style Sheets","Central Software Service","Creative System Syntax"],a:1,e:"CSS stands for Cascading Style Sheets and controls the presentation and layout of web pages."},
+
+{q:"What is artificial intelligence (AI)?",o:["The ability of machines to perform tasks associated with human intelligence","A type of computer keyboard","A physical storage device","A method of printing documents"],a:0,e:"Artificial intelligence enables machines to perform tasks such as learning, reasoning and language processing."},
+
+{q:"What is machine learning?",o:["A method of repairing hardware","A branch of AI that enables systems to learn patterns from data","A type of computer virus","A word processing technique"],a:1,e:"Machine learning is a branch of AI in which systems learn patterns from data to make predictions or decisions."},
+
+{q:"What does ICT stand for?",o:["Information and Communication Technology","Integrated Computer Training","International Computing Technique","Internet Control Technology"],a:0,e:"ICT stands for Information and Communication Technology, covering technologies used to handle and communicate information."}
+
+];
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
 ...englishVocabularyBankPart2
@@ -5387,8 +5603,8 @@ subject==='Environmental Science' ? environmentalScienceBank :
 subject==='Everyday Science' ? everydayScienceBank :
 subject==="Pakistan's Economy & Banking" ? pakEconomyBank :
 subject==='Public Administration' ? publicAdministrationBank :
+subject==='Computer Applications & IT Fundamental' ? computerApplicationsITBank :
 bank;
-
 
 
 
