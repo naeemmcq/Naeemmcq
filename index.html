@@ -447,24 +447,41 @@ const readySubjects=[
 "Pakistan's Economy & Banking"
 ];
 
-
-
 subjects.forEach((s,i)=>{
 const active=readySubjects.includes(s);
 
 const div=document.createElement('div');
 div.className='subject';
 
-div.innerHTML=`
-<h3>${s}</h3>
-<p>${active?'Conceptual MCQs and timed practice tests.':'Question bank is being prepared.'}</p>
-<button class="btn ${active?'':'coming'}" ${active?`onclick="startTest('${s}')"`:'disabled'}>
-${active?'Start Test':'Coming Soon'}
-</button>`;
+const heading=document.createElement('h3');
+heading.textContent=s;
+
+const description=document.createElement('p');
+description.textContent=active
+?'Conceptual MCQs and timed practice tests.'
+:'Question bank is being prepared.';
+
+const button=document.createElement('button');
+button.className='btn '+(active?'':'coming');
+button.textContent=active?'Start Test':'Coming Soon';
+
+if(active){
+button.addEventListener('click',()=>{
+startTest(s);
+});
+}else{
+button.disabled=true;
+}
+
+div.appendChild(heading);
+div.appendChild(description);
+div.appendChild(button);
 
 grid.appendChild(div);
 });
 }
+
+
 
 const bank=[
 {q:"Which Quranic principle establishes that human honour is based on righteousness rather than lineage?",o:["Wealth","Taqwa","Tribe","Nationality"],a:1,e:"The Quran identifies righteousness (taqwa) as the basis of honour."},
