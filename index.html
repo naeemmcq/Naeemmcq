@@ -312,6 +312,14 @@ Start Mock Test
 </button>
 </div>
 
+<div class="card">
+<h3>Everyday Science – Full Mock Test</h3>
+<p>20 questions | 5 minutes | Automatic submission</p>
+<button class="btn" onclick="startTest('Everyday Science')">
+Start Mock Test
+</button>
+</div>
+
 <!-- UPCOMING MOCK TESTS -->
 
 <div class="card">
@@ -520,7 +528,8 @@ const readySubjects=[
   'Current Affairs',
 'Urdu Grammar & Literature',
   'Election Act, 2017 (Pakistan)',
-  'Environmental Science'
+  'Environmental Science',
+  'Everyday Science'
 ];
 
 subjects.forEach((s,i)=>{
@@ -4760,6 +4769,166 @@ const environmentalScienceBank = [
 
 ];
 
+const everydayScienceBank = [
+
+{q:"What is the basic structural and functional unit of life?",o:["Atom","Cell","Tissue","Organ"],a:1,e:"The cell is the basic structural and functional unit of all living organisms."},
+
+{q:"Which organ pumps blood throughout the human body?",o:["Lungs","Liver","Heart","Kidneys"],a:2,e:"The heart is a muscular organ that pumps blood through the circulatory system."},
+
+{q:"How many chambers are present in the human heart?",o:["Two","Three","Four","Five"],a:2,e:"The human heart has four chambers: two atria and two ventricles."},
+
+{q:"Which blood cells are responsible for transporting oxygen?",o:["White blood cells","Red blood cells","Platelets","Plasma cells"],a:1,e:"Red blood cells contain haemoglobin, which transports oxygen throughout the body."},
+
+{q:"Which component of blood helps in clotting?",o:["Red blood cells","White blood cells","Platelets","Plasma"],a:2,e:"Platelets help form blood clots and prevent excessive bleeding."},
+
+{q:"Which is the largest organ of the human body?",o:["Liver","Brain","Skin","Lungs"],a:2,e:"The skin is the largest organ of the human body and provides protection."},
+
+{q:"Which is the largest internal organ of the human body?",o:["Heart","Liver","Kidney","Stomach"],a:1,e:"The liver is the largest internal organ and performs many metabolic functions."},
+
+{q:"Which organ is primarily responsible for filtering blood and producing urine?",o:["Lungs","Kidneys","Pancreas","Stomach"],a:1,e:"The kidneys filter blood, remove waste products and regulate fluid balance."},
+
+{q:"How many bones are normally present in an adult human skeleton?",o:["201","206","212","220"],a:1,e:"An adult human skeleton normally contains 206 bones."},
+
+{q:"Which is the longest bone in the human body?",o:["Tibia","Humerus","Femur","Fibula"],a:2,e:"The femur, or thigh bone, is the longest and strongest bone in the human body."},
+
+{q:"Which is the smallest bone in the human body?",o:["Stapes","Malleus","Incus","Patella"],a:0,e:"The stapes, located in the middle ear, is the smallest bone in the human body."},
+
+{q:"Which part of the human brain controls balance and coordination?",o:["Cerebrum","Cerebellum","Medulla","Hypothalamus"],a:1,e:"The cerebellum coordinates voluntary movements, balance and posture."},
+
+{q:"Which part of the brain controls involuntary activities such as breathing and heartbeat?",o:["Cerebrum","Cerebellum","Medulla oblongata","Hippocampus"],a:2,e:"The medulla oblongata regulates vital involuntary functions such as breathing and heart rate."},
+
+{q:"Which vitamin is produced in the skin in the presence of sunlight?",o:["Vitamin A","Vitamin B12","Vitamin C","Vitamin D"],a:3,e:"Sunlight enables the skin to synthesize vitamin D, which helps maintain healthy bones."},
+
+{q:"Deficiency of vitamin C causes which disease?",o:["Rickets","Scurvy","Night blindness","Beriberi"],a:1,e:"Vitamin C deficiency causes scurvy, characterized by bleeding gums and poor wound healing."},
+
+{q:"Deficiency of vitamin D in children causes which disease?",o:["Scurvy","Rickets","Pellagra","Anaemia"],a:1,e:"Vitamin D deficiency can cause rickets, a condition that weakens and softens growing bones."},
+
+{q:"Which vitamin is essential for normal blood clotting?",o:["Vitamin A","Vitamin C","Vitamin E","Vitamin K"],a:3,e:"Vitamin K is required for the synthesis of several proteins involved in blood clotting."},
+
+{q:"Which vitamin is important for normal vision?",o:["Vitamin A","Vitamin B1","Vitamin C","Vitamin D"],a:0,e:"Vitamin A is essential for the formation of visual pigments and maintaining healthy eyesight."},
+
+{q:"Which blood group is known as the universal red-cell donor?",o:["A positive","AB positive","O negative","B negative"],a:2,e:"O-negative red blood cells lack A, B and Rh(D) antigens and are commonly used for emergency transfusions."},
+
+{q:"Which blood group is known as the universal red-cell recipient?",o:["O negative","A positive","B positive","AB positive"],a:3,e:"AB-positive individuals can generally receive red blood cells from all ABO and Rh blood groups."},
+
+{q:"What is the normal average body temperature of a healthy adult?",o:["35°C","37°C","39°C","40°C"],a:1,e:"Approximately 37°C is the traditional average normal human body temperature, although it varies among individuals."},
+
+{q:"Which gas is essential for human respiration?",o:["Nitrogen","Carbon dioxide","Oxygen","Hydrogen"],a:2,e:"Oxygen is used by cells during aerobic respiration to release energy from nutrients."},
+
+{q:"Which gas is released by humans during normal respiration?",o:["Oxygen","Carbon dioxide","Nitrogen","Helium"],a:1,e:"Carbon dioxide is produced during cellular respiration and removed from the body through the lungs."},
+
+{q:"Which organ is primarily responsible for exchanging oxygen and carbon dioxide?",o:["Heart","Liver","Lungs","Kidneys"],a:2,e:"Gas exchange occurs in the alveoli of the lungs, where oxygen enters the blood and carbon dioxide leaves it."},
+
+{q:"Which substance gives blood its red colour?",o:["Melanin","Haemoglobin","Insulin","Keratin"],a:1,e:"Haemoglobin is an iron-containing protein in red blood cells that gives blood its red colour."},
+
+{q:"What is the chemical formula of water?",o:["CO2","H2O","O2","NaCl"],a:1,e:"A water molecule contains two hydrogen atoms and one oxygen atom."},
+
+{q:"What is the chemical formula of common table salt?",o:["KCl","NaCl","CaCO3","NaOH"],a:1,e:"Common table salt is sodium chloride, with the chemical formula NaCl."},
+
+{q:"Which gas is commonly used in fire extinguishers?",o:["Oxygen","Hydrogen","Carbon dioxide","Nitrogen dioxide"],a:2,e:"Carbon dioxide extinguishes many fires by displacing oxygen around the burning material."},
+
+{q:"Which gas is filled in electric bulbs to protect the filament?",o:["Oxygen","Argon","Carbon dioxide","Chlorine"],a:1,e:"Argon is an inert gas commonly used in incandescent bulbs to reduce oxidation of the tungsten filament."},
+
+{q:"Which metal is liquid at ordinary room temperature?",o:["Iron","Copper","Mercury","Aluminium"],a:2,e:"Mercury is a metal that remains liquid at ordinary room temperature."},
+
+{q:"Which non-metal is liquid at ordinary room temperature?",o:["Sulphur","Bromine","Carbon","Phosphorus"],a:1,e:"Bromine is the only non-metal that is liquid at ordinary room temperature."},
+
+{q:"What is the hardest naturally occurring substance?",o:["Iron","Quartz","Diamond","Graphite"],a:2,e:"Diamond is the hardest naturally occurring material on the Mohs scale of mineral hardness."},
+
+{q:"Which metal is the best conductor of electricity?",o:["Copper","Aluminium","Silver","Iron"],a:2,e:"Silver has the highest electrical conductivity among metals."},
+
+{q:"Which metal is commonly used in electrical wiring?",o:["Lead","Copper","Mercury","Zinc"],a:1,e:"Copper is widely used in electrical wiring because of its high conductivity and ductility."},
+
+{q:"What is the approximate speed of light in a vacuum?",o:["300,000 km/s","150,000 km/s","30,000 km/s","3,000 km/s"],a:0,e:"Light travels in a vacuum at approximately 300,000 kilometres per second."},
+
+{q:"Which instrument is used to measure atmospheric pressure?",o:["Thermometer","Barometer","Hygrometer","Anemometer"],a:1,e:"A barometer measures atmospheric pressure."},
+
+{q:"Which instrument measures temperature?",o:["Barometer","Thermometer","Altimeter","Ammeter"],a:1,e:"A thermometer is used to measure temperature."},
+
+{q:"Which instrument measures humidity in the atmosphere?",o:["Hygrometer","Speedometer","Voltmeter","Seismograph"],a:0,e:"A hygrometer measures the amount of moisture or humidity in the air."},
+
+{q:"Which instrument measures wind speed?",o:["Barometer","Anemometer","Hygrometer","Thermometer"],a:1,e:"An anemometer measures wind speed."},
+
+{q:"Which instrument records earthquakes?",o:["Telescope","Seismograph","Microscope","Periscope"],a:1,e:"A seismograph records ground motion produced by earthquakes and other seismic events."},
+
+{q:"Which instrument is used to observe distant objects in space?",o:["Microscope","Telescope","Stethoscope","Endoscope"],a:1,e:"A telescope collects electromagnetic radiation to observe distant celestial objects."},
+
+{q:"Which instrument is used to observe very small objects?",o:["Telescope","Microscope","Periscope","Barometer"],a:1,e:"A microscope magnifies small objects that cannot be seen clearly with the naked eye."},
+
+{q:"What is the SI unit of force?",o:["Joule","Watt","Newton","Pascal"],a:2,e:"The newton (N) is the SI unit of force."},
+
+{q:"What is the SI unit of energy?",o:["Watt","Joule","Newton","Ampere"],a:1,e:"The joule (J) is the SI unit of energy and work."},
+
+{q:"What is the SI unit of electric current?",o:["Volt","Ohm","Ampere","Watt"],a:2,e:"The ampere (A) is the SI base unit of electric current."},
+
+{q:"What is the SI unit of power?",o:["Joule","Watt","Newton","Pascal"],a:1,e:"The watt (W) is the SI unit of power, equivalent to one joule per second."},
+
+{q:"Which law states that every action has an equal and opposite reaction?",o:["Newton's First Law","Newton's Second Law","Newton's Third Law","Law of Gravitation"],a:2,e:"Newton's Third Law states that every action has an equal and opposite reaction."},
+
+{q:"What is the approximate acceleration due to gravity on Earth's surface?",o:["4.9 m/s²","9.8 m/s²","15.6 m/s²","20 m/s²"],a:1,e:"The average acceleration due to gravity near Earth's surface is approximately 9.8 m/s²."},
+
+{q:"Which type of energy is possessed by a moving object?",o:["Potential energy","Kinetic energy","Chemical energy","Nuclear energy"],a:1,e:"Kinetic energy is the energy possessed by an object due to its motion."},
+
+{q:"Which form of heat transfer does not require a material medium?",o:["Conduction","Convection","Radiation","All of these"],a:2,e:"Radiation transfers heat through electromagnetic waves and does not require a material medium."},
+
+{q:"Which planet is known as the Red Planet?",o:["Venus","Mars","Jupiter","Mercury"],a:1,e:"Mars appears reddish because its surface contains iron oxide (rust)."},
+{q:"Which is the largest planet in our solar system?",o:["Earth","Saturn","Jupiter","Neptune"],a:2,e:"Jupiter is the largest planet in the solar system."},
+{q:"Which planet is closest to the Sun?",o:["Venus","Earth","Mercury","Mars"],a:2,e:"Mercury is the closest planet to the Sun."},
+{q:"Which planet is known as Earth's twin because of its similar size?",o:["Mars","Venus","Jupiter","Mercury"],a:1,e:"Venus is often called Earth's twin because of its similar size and mass."},
+{q:"Which planet has the most prominent ring system?",o:["Mars","Earth","Saturn","Mercury"],a:2,e:"Saturn is famous for its extensive and prominent ring system."},
+{q:"What is the natural satellite of Earth?",o:["Mars","Moon","Venus","Sun"],a:1,e:"The Moon is Earth's only natural permanent satellite."},
+{q:"What is the approximate time taken by sunlight to reach Earth?",o:["8 minutes 20 seconds","2 minutes","30 minutes","1 hour"],a:0,e:"Sunlight takes approximately 8 minutes and 20 seconds to reach Earth."},
+{q:"Which star is closest to Earth?",o:["Sirius","Polaris","Sun","Alpha Centauri"],a:2,e:"The Sun is the closest star to Earth."},
+{q:"What is the shape of Earth's orbit around the Sun?",o:["Perfect circle","Elliptical","Square","Triangular"],a:1,e:"Earth follows an elliptical orbit around the Sun."},
+{q:"How long does Earth take to complete one revolution around the Sun?",o:["24 hours","30 days","365.25 days","12 hours"],a:2,e:"Earth takes approximately 365.25 days to complete one revolution around the Sun."},
+
+{q:"Which scientist is known for the law of universal gravitation?",o:["Albert Einstein","Isaac Newton","Galileo Galilei","Nikola Tesla"],a:1,e:"Isaac Newton formulated the law of universal gravitation."},
+{q:"Who developed the theory of relativity?",o:["Isaac Newton","Albert Einstein","James Watt","Michael Faraday"],a:1,e:"Albert Einstein developed the special and general theories of relativity."},
+{q:"Who discovered penicillin?",o:["Louis Pasteur","Alexander Fleming","Edward Jenner","Robert Koch"],a:1,e:"Alexander Fleming discovered penicillin in 1928."},
+{q:"Who is known as the father of modern chemistry?",o:["John Dalton","Antoine Lavoisier","Dmitri Mendeleev","Robert Boyle"],a:1,e:"Antoine Lavoisier is widely regarded as the father of modern chemistry."},
+{q:"Who developed the periodic table?",o:["John Dalton","Dmitri Mendeleev","Niels Bohr","Ernest Rutherford"],a:1,e:"Dmitri Mendeleev developed the periodic table in 1869."},
+{q:"Who discovered the electron?",o:["Ernest Rutherford","J.J. Thomson","James Chadwick","Niels Bohr"],a:1,e:"J.J. Thomson discovered the electron in 1897 through cathode-ray experiments."},
+{q:"Who discovered the neutron?",o:["J.J. Thomson","James Chadwick","John Dalton","Max Planck"],a:1,e:"James Chadwick discovered the neutron in 1932."},
+{q:"Who is credited with inventing the telephone?",o:["Thomas Edison","Alexander Graham Bell","Guglielmo Marconi","James Watt"],a:1,e:"Alexander Graham Bell is traditionally credited with inventing and patenting the telephone."},
+{q:"Who invented the practical incandescent electric light bulb?",o:["Isaac Newton","Thomas Alva Edison","Albert Einstein","Galileo"],a:1,e:"Thomas Edison developed a commercially practical incandescent light bulb."},
+{q:"Who is commonly credited with inventing the radio?",o:["Alexander Fleming","Guglielmo Marconi","Michael Faraday","Louis Pasteur"],a:1,e:"Guglielmo Marconi is widely credited with developing practical radio communication."},
+
+{q:"Which microorganism is responsible for malaria?",o:["Virus","Bacterium","Plasmodium","Fungus"],a:2,e:"Malaria is caused by Plasmodium parasites and transmitted through infected female Anopheles mosquitoes."},
+{q:"Which mosquito transmits dengue fever?",o:["Anopheles","Aedes aegypti","Culex","Mansonia"],a:1,e:"Dengue is primarily transmitted by infected Aedes aegypti mosquitoes."},
+{q:"Which microorganism causes tuberculosis?",o:["Plasmodium","Mycobacterium tuberculosis","Vibrio cholerae","Salmonella typhi"],a:1,e:"Tuberculosis is caused by the bacterium Mycobacterium tuberculosis."},
+{q:"Which microorganism causes cholera?",o:["Vibrio cholerae","Plasmodium vivax","Mycobacterium tuberculosis","HIV"],a:0,e:"Cholera is an intestinal infection caused by Vibrio cholerae."},
+{q:"Which disease is caused by a deficiency of iodine?",o:["Rickets","Goitre","Scurvy","Beriberi"],a:1,e:"Iodine deficiency can cause enlargement of the thyroid gland, known as goitre."},
+{q:"Which mineral is essential for the formation of haemoglobin?",o:["Calcium","Iron","Sodium","Iodine"],a:1,e:"Iron is an essential component of haemoglobin, which carries oxygen in red blood cells."},
+{q:"Which hormone regulates blood glucose levels?",o:["Thyroxine","Insulin","Adrenaline","Oestrogen"],a:1,e:"Insulin, produced by pancreatic beta cells, helps regulate blood glucose levels."},
+{q:"Which gland is commonly called the master gland?",o:["Thyroid","Pituitary","Adrenal","Pancreas"],a:1,e:"The pituitary gland is called the master gland because it regulates several other endocrine glands."},
+{q:"Which organ produces insulin?",o:["Liver","Kidney","Pancreas","Spleen"],a:2,e:"Insulin is produced by beta cells in the islets of Langerhans of the pancreas."},
+{q:"Which part of the eye controls the amount of light entering it?",o:["Retina","Iris","Cornea","Optic nerve"],a:1,e:"The iris controls pupil size and regulates the amount of light entering the eye."},
+
+{q:"Which acid is present in lemon juice?",o:["Acetic acid","Citric acid","Lactic acid","Sulphuric acid"],a:1,e:"Citric acid is the principal organic acid responsible for the sour taste of lemons."},
+{q:"Which acid is present in vinegar?",o:["Citric acid","Acetic acid","Formic acid","Hydrochloric acid"],a:1,e:"Vinegar contains dilute acetic acid, usually around 4–8%."},
+{q:"What is the pH value of pure water at 25°C?",o:["3","5","7","10"],a:2,e:"Pure water is neutral at 25°C, with a pH of approximately 7."},
+{q:"Which gas is commonly known as laughing gas?",o:["Carbon dioxide","Nitrous oxide","Sulphur dioxide","Methane"],a:1,e:"Nitrous oxide (N2O) is commonly known as laughing gas and is also used as a medical anaesthetic."},
+{q:"Which element is essential for the production of thyroid hormones?",o:["Iron","Iodine","Calcium","Zinc"],a:1,e:"Iodine is required by the thyroid gland to synthesize thyroid hormones."},
+{q:"Which metal is used in the manufacture of aircraft because of its low density?",o:["Lead","Aluminium","Mercury","Gold"],a:1,e:"Aluminium is lightweight, strong when alloyed and resistant to corrosion, making it useful in aircraft manufacturing."},
+{q:"Which gas is commonly used in balloons to make them float?",o:["Oxygen","Nitrogen","Helium","Carbon dioxide"],a:2,e:"Helium is lighter than air and non-flammable, making it suitable for floating balloons."},
+{q:"Which substance is used in pencils for writing?",o:["Lead","Graphite","Charcoal","Sulphur"],a:1,e:"Pencil cores are made of graphite mixed with clay, not metallic lead."},
+{q:"Which phenomenon explains why the sky appears blue?",o:["Reflection","Refraction","Rayleigh scattering","Diffraction"],a:2,e:"Rayleigh scattering causes shorter blue wavelengths of sunlight to scatter more strongly in the atmosphere."},
+{q:"Why does a rainbow appear after rainfall?",o:["Magnetic attraction","Reflection, refraction and dispersion of sunlight in water droplets","Earth's rotation","Evaporation only"],a:1,e:"Water droplets refract, internally reflect and disperse sunlight into different colours."},
+
+{q:"Which planet is known for rotating on its side?",o:["Jupiter","Uranus","Mars","Mercury"],a:1,e:"Uranus has an extreme axial tilt of approximately 98 degrees, making it appear to rotate on its side."},
+{q:"Which is the hottest planet in the solar system?",o:["Mercury","Venus","Mars","Jupiter"],a:1,e:"Venus is the hottest planet because its dense carbon dioxide atmosphere creates an intense greenhouse effect."},
+{q:"What is the main gas present in Earth's atmosphere?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:1,e:"Nitrogen makes up approximately 78% of Earth's atmosphere."},
+{q:"Which layer of the atmosphere contains most of the ozone layer?",o:["Troposphere","Stratosphere","Mesosphere","Exosphere"],a:1,e:"Most atmospheric ozone is concentrated in the stratosphere, where it absorbs harmful ultraviolet radiation."},
+{q:"What is the approximate freezing point of water on the Celsius scale?",o:["0°C","10°C","32°C","100°C"],a:0,e:"Water freezes at 0°C under standard atmospheric pressure."},
+{q:"At what temperature does water boil at standard atmospheric pressure?",o:["50°C","75°C","100°C","120°C"],a:2,e:"Pure water boils at 100°C at standard atmospheric pressure of one atmosphere."},
+{q:"Which device converts electrical energy into mechanical energy?",o:["Generator","Electric motor","Transformer","Battery"],a:1,e:"An electric motor converts electrical energy into mechanical energy."},
+{q:"Which device converts mechanical energy into electrical energy?",o:["Electric motor","Generator","Transformer","Resistor"],a:1,e:"An electrical generator converts mechanical energy into electrical energy through electromagnetic induction."},
+{q:"Which type of lens is used to correct short-sightedness (myopia)?",o:["Convex lens","Concave lens","Cylindrical lens only","Bifocal lens"],a:1,e:"A concave or diverging lens corrects myopia by moving the focal point onto the retina."},
+{q:"Which type of lens is commonly used to correct long-sightedness (hypermetropia)?",o:["Concave lens","Convex lens","Plane glass","Prism"],a:1,e:"A convex or converging lens helps focus nearby objects onto the retina in people with hypermetropia."}
+
+];
+
+
   const englishVocabularyCompositionBank = [
 ...englishVocabularyBank,
 ...englishVocabularyBankPart2
@@ -4863,10 +5032,8 @@ subject==='Current Affairs' ? currentAffairsBank :
 subject==='Urdu Grammar & Literature' ? urduGrammarBank :
 subject==='Election Act, 2017 (Pakistan)' ? electionActBank :
 subject==='Environmental Science' ? environmentalScienceBank :
+subject==='Everyday Science' ? everydayScienceBank :
 bank;
-
-
-
 
 selected=[...currentBank].sort(()=>Math.random()-0.5).slice(0,20);
 
